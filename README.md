@@ -1,6 +1,6 @@
 # UW–Madison Dining Menu Feed
 
-This repository fetches dinner menus for locations published by UW–Madison Housing Dining in Nutrislice. It uses the public JSON API directly; it does not require an account, paid API, or always-on computer.
+This repository fetches dinner menus every day and lunch menus on Fridays and weekends for locations published by UW–Madison Housing Dining in Nutrislice. It uses the public JSON API directly; it does not require an account, paid API, or always-on computer.
 
 ## Run locally
 
@@ -10,13 +10,13 @@ Requires Python 3.9+ (no third-party packages):
 python fetch_menus.py
 ```
 
-By default it fetches today plus the next seven calendar days in `America/Chicago`. For a reproducible historical/future check:
+By default it fetches today plus the next seven calendar days in `America/Chicago`: Dinner every day, plus Lunch on Fridays, Saturdays, and Sundays. For a reproducible historical/future check:
 
 ```bash
 python fetch_menus.py --start-date 2026-12-01
 ```
 
-The script retries failed requests, validates exact returned dates, distinguishes closed / unpublished / no-menu / fetch-error states, and records the API's last-update timestamp. It writes a latest JSON and Markdown snapshot plus one archived JSON file per local date under `data/history/`. Each date archive contains all locations' menus for that date; a second run the same day refreshes that day's archive. A failed run does not replace old snapshots; partial failures are labeled in the new snapshot and reported to the workflow log.
+The script retries failed requests, validates exact returned dates and meal types, distinguishes closed / unpublished / no-menu / fetch-error states, and records the API's last-update timestamp. It writes a latest JSON and Markdown snapshot plus one archived JSON file per local date under `data/history/`. Each date archive contains all locations' lunch and dinner menus selected for that date; a second run the same day refreshes that day's archive. A failed run does not replace old snapshots; partial failures are labeled in the new snapshot and reported to the workflow log.
 
 To flag favorite dishes, add their exact names to `favorites.json`. The output adds `favorite_matches` in JSON and a Favorite dish alerts section in Markdown. Matching ignores capitalization and repeated whitespace but is exact on the dish name to avoid noisy false matches. No dishes are configured by default. This generates an alert feed; sending a push notification or email requires choosing and connecting a notification channel.
 
