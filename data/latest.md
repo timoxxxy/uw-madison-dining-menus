@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-01 to 2026-12-08
-Updated: 2026-12-01T10:07:27.701341-06:00 (America/Chicago)
+Updated: 2026-12-01T11:47:18.517478-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -29,7 +29,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
 - **Great Greens / Build Your Own:** Cantaloupe Slices (39 kcal; P 1.0g, C 9.0g, F 0.2g)
 - **Great Greens / Build Your Own:** Watermelon Slices (34 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens / Build Your Own:** Chicken Dumpling Soup (214 kcal; P 15.0g, C 28.0g, F 4.3g)
+- **Great Greens / Build Your Own:** Chicken Noodle Soup (203 kcal; P 14.0g, C 26.0g, F 4.4g)
 - **Great Greens / Build Your Own:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
 - **Great Greens / Build Your Own:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
 - **Great Greens / Build Your Own:** Build Your Own Salad Bar

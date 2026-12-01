@@ -9,8 +9,8 @@
     "start": "2026-12-01",
     "end": "2026-12-08"
   },
-  "generated_at": "2026-12-01T10:07:27.701341-06:00",
-  "last_successful_update": "2026-12-01T10:07:27.701341-06:00",
+  "generated_at": "2026-12-01T11:47:18.517478-06:00",
+  "last_successful_update": "2026-12-01T11:47:18.517478-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -526,11 +526,11 @@
         {
           "section": "Great Greens",
           "station": "Build Your Own",
-          "name": "Chicken Dumpling Soup",
-          "calories_kcal": 214.0,
-          "protein_g": 15.0,
-          "carbohydrates_g": 28.0,
-          "fat_g": 4.3,
+          "name": "Chicken Noodle Soup",
+          "calories_kcal": 203.0,
+          "protein_g": 14.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 4.4,
           "serving_size": {
             "amount": "1",
             "unit": "cup12 oz"
@@ -541,7 +541,7 @@
             "Wheat",
             "Corn"
           ],
-          "ingredients": "Water, Spaetzle Dumpling (Water, enriched wheat flour (wheat flour, malted barley flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), eggs, enriched durum wheat flour (durum wheat flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), wheat gluten, salt, oleoresin turmeric. Contains: egg, wheat.), Diced Chicken (boneless skinless chicken breast, water, sea salt.), White Onion, Carrots, Celery, Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Canola Oil (Canola Oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Xanthan Gum (Xanthan Gum).",
+          "ingredients": "Water, Egg Noodles (water, enriched durum wheat flour (durum wheat flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), enriched wheat flour (wheat flour, malted barley flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), eggs, salt.), Diced Chicken (boneless skinless chicken breast, water, sea salt.), White Onion, Carrots, Celery, Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Canola Oil (Canola Oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Xanthan Gum (Xanthan Gum).",
           "category": "side",
           "featured": false
         },
