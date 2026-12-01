@@ -9,8 +9,8 @@
     "start": "2026-12-01",
     "end": "2026-12-08"
   },
-  "generated_at": "2026-12-01T00:16:02.090500-06:00",
-  "last_successful_update": "2026-12-01T00:16:02.090500-06:00",
+  "generated_at": "2026-12-01T10:07:11.994591-06:00",
+  "last_successful_update": "2026-12-01T10:07:11.994591-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -1359,14 +1359,14 @@
         {
           "section": "Great Greens",
           "station": "Build Your Own",
-          "name": "Chicken Dumpling Soup",
-          "calories_kcal": 214.0,
-          "protein_g": 15.0,
-          "carbohydrates_g": 28.0,
-          "fat_g": 4.3,
+          "name": "Chicken Noodle Soup",
+          "calories_kcal": 96.0,
+          "protein_g": 6.0,
+          "carbohydrates_g": 13.0,
+          "fat_g": 2.1,
           "serving_size": {
             "amount": "1",
-            "unit": "cup12 oz"
+            "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
@@ -1374,8 +1374,8 @@
             "Wheat",
             "Corn"
           ],
-          "ingredients": "Water, Spaetzle Dumpling (Water, enriched wheat flour (wheat flour, malted barley flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), eggs, enriched durum wheat flour (durum wheat flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), wheat gluten, salt, oleoresin turmeric. Contains: egg, wheat.), Diced Chicken (boneless skinless chicken breast, water, sea salt.), White Onion, Carrots, Celery, Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Canola Oil (Canola Oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Xanthan Gum (Xanthan Gum).",
-          "category": "side",
+          "ingredients": "Water, Egg Noodles (water, enriched durum wheat flour (durum wheat flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), enriched wheat flour (wheat flour, malted barley flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), eggs, salt.), Diced Chicken (boneless skinless chicken breast, water, sea salt.), White Onion, Carrots, Celery, Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Canola Oil (Canola Oil), Fresh Parsley, Bowl Paper Soup 8 oz, Lid for 8 oz Soup Bowl, Kosher Salt (Salt, yellow prussiate of soda.), Xanthan Gum (Xanthan Gum).",
+          "category": "other",
           "featured": false
         },
         {
@@ -1639,11 +1639,11 @@
         {
           "section": "Delicious",
           "station": "Build Your Own",
-          "name": "Lemon Pepper Chicken Salad",
-          "calories_kcal": 245.0,
-          "protein_g": 8.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 23.0,
+          "name": "Tuna Salad",
+          "calories_kcal": 204.0,
+          "protein_g": 11.0,
+          "carbohydrates_g": 2.0,
+          "fat_g": 17.0,
           "serving_size": {
             "amount": "1",
             "unit": "serving"
@@ -1652,10 +1652,33 @@
           "dietary_icons": [
             "Egg",
             "Soy",
-            "Corn"
+            "Fish",
+            "Corn",
+            "Halal"
           ],
-          "ingredients": "Diced Chicken (boneless skinless chicken breast, water, sea salt.), Mayonnaise (Soybean oil, whole eggs, vinegar, water, egg yolks, salt, dextrose, sugar, lemon juice, calcium disodium edta, natural flavors.), Celery, Red Onion, Lemon Pepper Seasoning (salt, black pepper, citric acid, onion, sugar, garlic, calcium stearate, silicon dioxide, and calcium silicate (added to make free flowing), celery seed, lemon oil, and fd&c yellow 5 lake.).",
+          "ingredients": "Tuna (albacore tuna (thunnus alalunga) and sea salt), Mayonnaise (Soybean oil, whole eggs, vinegar, water, egg yolks, salt, dextrose, sugar, lemon juice, calcium disodium edta, natural flavors.), Celery, Sweet Pickle Relish (Cucumbers, high fructose corn syrup, water, vinegar, salt, contains less than 2% of spices (contains mustard and celery seed), calcium chloride, xanthan gum, potassium sorbate (preservative), dehydrated red bell peppers, polysorbate 80, alum, natural flavor, turmeric extract (color).), Yellow Mustard (distilled white vinegar, mustard seed, water, salt, turmeric, natural flavor and spices.), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.).",
           "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "Delicious",
+          "station": "Build Your Own",
+          "name": "Homemade Hummus",
+          "calories_kcal": 159.0,
+          "protein_g": 5.0,
+          "carbohydrates_g": 9.0,
+          "fat_g": 12.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "3 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Sesame",
+            "Vegan"
+          ],
+          "ingredients": "Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), Tahini Paste (pure ground sesame seed), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Olive Oil (Extra virgin olive oil), Fresh Cilantro, Fresh Parsley, Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Cumin (Cumin.), Cayenne Pepper, Black Pepper (Black pepper.).",
+          "category": "other",
           "featured": false
         },
         {
