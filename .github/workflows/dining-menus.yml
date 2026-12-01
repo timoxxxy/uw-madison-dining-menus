@@ -1,0 +1,43 @@
+name: Update UW–Madison dinner menus
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 10 * * *'
+      timezone: America/Chicago
+    - cron: '30 16 * * *'
+      timezone: America/Chicago
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dinner-menu-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch current and next seven days
+        run: python fetch_menus.py
+      - name: Commit JSON, Markdown, and history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/latest.md data/history/
+          if git diff --cached --quiet; then
+            echo "No menu data changes to commit."
+          else
+            git commit -m "Update dinner menus $(date -u +%F)"
+            git push
+          fi
+
