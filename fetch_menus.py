@@ -77,12 +77,12 @@ def clean_food(item):
     }
 
 
-def day_entry(day, place, dinner, requested):
+def day_entry(day, place, menu_type, requested):
     date_string = requested.isoformat()
     if day is None:
         return {
             "location": place["name"], "location_slug": place["slug"], "location_id": place["id"],
-            "date": date_string, "meal": "Dinner", "service_time": None,
+            "date": date_string, "meal": menu_type["name"], "service_time": None,
             "status": "no_menu", "reason": "API week response did not include this date",
             "stations": [], "items": [], "source_last_updated": None,
         }
@@ -91,7 +91,7 @@ def day_entry(day, place, dinner, requested):
 
     weekday = requested.strftime("%a").lower()
     schedules = place.get("operating_days_by_menu_type") or []
-    schedule = next((s for s in schedules if s.get("menu_type_id") == dinner["id"]), None)
+    schedule = next((s for s in schedules if s.get("menu_type_id") == menu_type["id"]), None)
     enabled = schedule.get(f"{weekday}_enabled") if schedule else None
     menu_items = day.get("menu_items") or []
     section_names = {}
@@ -116,7 +116,7 @@ def day_entry(day, place, dinner, requested):
 
     if enabled is False:
         status = "closed"
-        reason = "Nutrislice Dinner schedule marks location closed on this weekday"
+        reason = f"Nutrislice {menu_type['name']} schedule marks location closed on this weekday"
     elif day.get("has_unpublished_menus"):
         status = "unpublished"
         reason = "Nutrislice marks one or more menus for this date as unpublished"
@@ -130,7 +130,7 @@ def day_entry(day, place, dinner, requested):
     end = schedule.get(f"{weekday}_end") if schedule else None
     return {
         "location": place["name"], "location_slug": place["slug"], "location_id": place["id"],
-        "date": date_string, "meal": "Dinner",
+        "date": date_string, "meal": menu_type["name"],
         "service_time": {"start": start, "end": end, "timezone": "America/Chicago"} if start and end else None,
         "status": status, "reason": reason, "stations": stations, "items": items,
         "source_last_updated": None,
@@ -145,50 +145,64 @@ def fetch(start: dt.date):
     all_entries = []
     failures = []
     active_count = 0
+    expected_records = 0
     for place in places:
-        dinner = next((m for m in place.get("active_menu_types", [])
-                       if (m.get("name", "").casefold() == "dinner" or m.get("slug", "").casefold() == "dinner")), None)
-        if not dinner:
+        menu_types = place.get("active_menu_types", [])
+        dinner = next((m for m in menu_types
+                       if m.get("name", "").casefold() == "dinner" or m.get("slug", "").casefold() == "dinner"), None)
+        lunch = next((m for m in menu_types
+                      if m.get("name", "").casefold() == "lunch" or m.get("slug", "").casefold() == "lunch"), None)
+        selected_types = [m for m in (dinner, lunch) if m]
+        if not selected_types:
             continue
         active_count += 1
-        by_week = {}
-        for date in dates:
-            # Query one representative date per returned week to minimize calls.
-            # Nutrislice weeks start on Sunday (rather than ISO Monday).
-            key = date - dt.timedelta(days=(date.weekday() + 1) % 7)
-            if key not in by_week:
-                url = f"{API}/menu/api/weeks/school/{place['id']}/menu-type/{dinner['id']}/{date:%Y/%m/%d}/"
-                try:
-                    by_week[key] = get_json(url)
-                except Exception as exc:
-                    by_week[key] = exc
-        for date in dates:
-            key = date - dt.timedelta(days=(date.weekday() + 1) % 7)
-            response = by_week[key]
-            if isinstance(response, Exception):
-                failures.append({"location": place.get("name"), "date": date.isoformat(), "error": str(response)})
-                all_entries.append({"location": place["name"], "location_slug": place["slug"],
-                                    "location_id": place["id"], "date": date.isoformat(), "meal": "Dinner",
-                                    "service_time": None, "status": "fetch_error", "reason": str(response),
-                                    "stations": [], "items": [], "source_last_updated": None})
-                continue
-            if date.isoformat() not in {d.get("date") for d in response.get("days", [])}:
-                failures.append({"location": place.get("name"), "date": date.isoformat(),
-                                 "error": "Requested date absent from API week response"})
-                all_entries.append({"location": place["name"], "location_slug": place["slug"],
-                                    "location_id": place["id"], "date": date.isoformat(), "meal": "Dinner",
-                                    "service_time": None, "status": "fetch_error",
-                                    "reason": "Requested date absent from API week response", "stations": [], "items": [],
-                                    "source_last_updated": response.get("last_updated")})
-                continue
-            day = next(d for d in response["days"] if d.get("date") == date.isoformat())
-            entry = day_entry(day, place, dinner, date)
-            entry["source_last_updated"] = response.get("last_updated")
-            all_entries.append(entry)
+        for menu_type in selected_types:
+            # Keep Dinner every day; add Lunch on Friday, Saturday and Sunday.
+            requested_dates = [date for date in dates
+                               if menu_type is dinner or date.weekday() in (4, 5, 6)]
+            expected_records += len(requested_dates)
+            by_week = {}
+            for date in requested_dates:
+                # Query one representative date per returned week to minimize calls.
+                # Nutrislice weeks start on Sunday (rather than ISO Monday).
+                key = date - dt.timedelta(days=(date.weekday() + 1) % 7)
+                if key not in by_week:
+                    url = f"{API}/menu/api/weeks/school/{place['id']}/menu-type/{menu_type['id']}/{date:%Y/%m/%d}/"
+                    try:
+                        by_week[key] = get_json(url)
+                    except Exception as exc:
+                        by_week[key] = exc
+            for date in requested_dates:
+                key = date - dt.timedelta(days=(date.weekday() + 1) % 7)
+                response = by_week[key]
+                meal = menu_type["name"]
+                if isinstance(response, Exception):
+                    error = str(response)
+                    failures.append({"location": place.get("name"), "date": date.isoformat(),
+                                     "meal": meal, "error": error})
+                    all_entries.append({"location": place["name"], "location_slug": place["slug"],
+                                        "location_id": place["id"], "date": date.isoformat(), "meal": meal,
+                                        "service_time": None, "status": "fetch_error", "reason": error,
+                                        "stations": [], "items": [], "source_last_updated": None})
+                    continue
+                if date.isoformat() not in {d.get("date") for d in response.get("days", [])}:
+                    error = "Requested date absent from API week response"
+                    failures.append({"location": place.get("name"), "date": date.isoformat(),
+                                     "meal": meal, "error": error})
+                    all_entries.append({"location": place["name"], "location_slug": place["slug"],
+                                        "location_id": place["id"], "date": date.isoformat(), "meal": meal,
+                                        "service_time": None, "status": "fetch_error", "reason": error,
+                                        "stations": [], "items": [],
+                                        "source_last_updated": response.get("last_updated")})
+                    continue
+                day = next(d for d in response["days"] if d.get("date") == date.isoformat())
+                entry = day_entry(day, place, menu_type, date)
+                entry["source_last_updated"] = response.get("last_updated")
+                all_entries.append(entry)
     if active_count == 0:
-        raise RuntimeError("No Dinner locations discovered from the public location API")
-    if failures and len(failures) == active_count * len(dates):
-        raise RuntimeError("Every menu request failed; refusing to publish an empty/stale snapshot")
+        raise RuntimeError("No Lunch or Dinner locations discovered from the public location API")
+    if failures and len(failures) == expected_records:
+        raise RuntimeError("Every menu record failed; refusing to publish an empty/stale snapshot")
     now = dt.datetime.now(TZ)
     return {"schema_version": 1, "organization": "UW–Madison Housing Dining", "source": SITE,
             "api_base": API, "timezone": "America/Chicago", "requested_start_date": start.isoformat(),
@@ -198,14 +212,14 @@ def fetch(start: dt.date):
 
 
 def markdown(data):
-    lines = [f"# UW–Madison Dinner Menus: {data['date_range']['start']} to {data['date_range']['end']}",
+    lines = [f"# UW–Madison Lunch & Dinner Menus: {data['date_range']['start']} to {data['date_range']['end']}",
              f"Updated: {data['generated_at']} ({data['timezone']})", "", "Source: official UW–Madison Nutrislice menu API.", ""]
     for date in sorted({m["date"] for m in data["menus"]}):
         lines.extend([f"## {date}", ""])
         for menu in (m for m in data["menus"] if m["date"] == date):
             hours = menu.get("service_time")
             hrs = f" · {hours['start'][:5]}–{hours['end'][:5]}" if hours else ""
-            lines.append(f"### {menu['location']}{hrs} · {menu['status']}")
+            lines.append(f"### {menu['location']} · {menu['meal']}{hrs} · {menu['status']}")
             if menu.get("reason"):
                 lines.append(f"\n_{menu['reason']}_")
             for item in menu.get("items", []):
@@ -275,7 +289,7 @@ def main():
         tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         tmp.replace(path)
     (OUT / "latest.md").write_text(markdown(data), encoding="utf-8")
-    print(f"Updated {len(data['menus'])} location-date records; {len(data['fetch_failures'])} request failures")
+    print(f"Updated {len(data['menus'])} location-date-meal records; {len(data['fetch_failures'])} request failures")
     if data["fetch_failures"]:
         print(json.dumps(data["fetch_failures"], ensure_ascii=False, indent=2), file=sys.stderr)
 
