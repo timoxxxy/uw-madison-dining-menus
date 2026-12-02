@@ -9,8 +9,8 @@
     "start": "2026-12-01",
     "end": "2026-12-08"
   },
-  "generated_at": "2026-12-01T11:47:18.517478-06:00",
-  "last_successful_update": "2026-12-01T11:47:18.517478-06:00",
+  "generated_at": "2026-12-01T18:11:37.406711-06:00",
+  "last_successful_update": "2026-12-01T18:11:37.406711-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -6380,24 +6380,23 @@
         {
           "section": "1849",
           "station": "Build Your Own",
-          "name": "Broccoli w/ Cheese Sauce",
-          "calories_kcal": 140.0,
-          "protein_g": 8.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 8.0,
+          "name": "Caribbean Vegetable Blend",
+          "calories_kcal": 44.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 8.0,
+          "fat_g": 0.0,
           "serving_size": {
             "amount": "1",
-            "unit": "5 oz"
+            "unit": "4 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
-            "Corn",
             "Halal",
-            "Vegetarian"
+            "Vegan",
+            "Top 9 Free"
           ],
-          "ingredients": "Broccoli (Broccoli), Whole Cooking Milk (Milk, vitamin d3.), Shredded American Cheese (Pasteurized Process American Cheese (Milk, Cream, Water, Sodium Citrate, Salt, Cheese Culture, Sorbic Acid [Preservative], Enzymes, Lactic Acid, Color Added), Potato Starch And Powdered Cellulosed Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor).), Unsalted Butter (Pasterized cream, natural flavorings.), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Cayenne Pepper.",
-          "category": "side",
+          "ingredients": "Caribbean Vegetable Blend (Broccoli, green beans, yellow carrots, and red peppers.).",
+          "category": "vegetable",
           "featured": false
         },
         {
@@ -6601,49 +6600,45 @@
         {
           "section": "Fired Up",
           "station": "Build Your Own",
-          "name": "Beyond Brat (VN)",
-          "calories_kcal": 395.0,
-          "protein_g": 22.0,
-          "carbohydrates_g": 34.0,
-          "fat_g": 20.0,
+          "name": "Black Bean Burger (VN)",
+          "calories_kcal": 431.0,
+          "protein_g": 15.0,
+          "carbohydrates_g": 50.0,
+          "fat_g": 22.0,
           "serving_size": {
             "amount": "1",
-            "unit": "each"
+            "unit": "7.5 oz"
           },
           "allergens": null,
           "dietary_icons": [
             "Wheat",
             "Soy",
-            "Sesame",
-            "Coconut",
             "Corn",
             "Halal",
-            "Vegan",
-            "Vegetarian"
+            "Vegan"
           ],
-          "ingredients": "Vegetarian Brat (water, pea protein, refined coconut oil, sunflower oil, natural flavor, contains 2% or less of: rice protein, faba bean protein, potato starch, salt, vegetable juice (for color), apple fiber, methylcellulose, citrus extract (ro protect quality), calcium alginate casing), Hot Dog Bun (Flour (Wheat, Malted Barley), Water, Sugar, Palm Oil, Yeast, Contains less than 2% of each of, the following: Salt, Wheat Gluten, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced lron,, Thiamine Mononitrate, Riboflavin, Folk Acid), Sunflower Lecithin, Ascorbic Acid, Enzymes,, Calcium Sulfate, Calcium Peroxide, Calcium Propionate (preservative)., Topping: Water, Vegetable Protein (Pea), Dextrose, Maltodextrin, Modified Food Starch, Contains: Wheat).",
+          "ingredients": "Chipotle Black Bean Burger (water, cooked black beans, cooked brown rice, canola oil, black bean powder, onions, corn, soy protein concentrate, tomato paste, bell peppers, potato starch, organic cane sugar, methylcellulose, garlic powder, onion powder, sea salt, spices, yeast extract, salt, chipotle chili powder, citric acid, tomato powder, natural flavors, lactic acid, molasses.), Wheat Bun (Water, Whole Wheat Flour. Unbleached Flour (Wheat Flour, Malted Bartey). Wheat Gluten. Sugar. Contains less than 2% of each of the following: Yeast, Soybean Oil, Cultured Wheat Flour. Vinegar. Salt. Guar Gum, Enzymes. Ascorbic Acid, Monoglycerides. Enriched with (Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid). Topping: Water, Vegetable Protein (Pea), Dextrose, Maltodextrin, Modified Food Starch. Contains: Wheat Contains 15.1 g whole wheat flour and 14.5g unenriched flour per 2oz serving), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color).",
           "category": "entree",
           "featured": false
         },
         {
           "section": "Fired Up",
           "station": "Build Your Own",
-          "name": "Pork Bratwurst Sandwich",
-          "calories_kcal": 474.0,
-          "protein_g": 20.0,
-          "carbohydrates_g": 35.0,
-          "fat_g": 29.0,
+          "name": "Pork Italian Sausage",
+          "calories_kcal": 304.0,
+          "protein_g": 14.0,
+          "carbohydrates_g": 3.0,
+          "fat_g": 26.0,
           "serving_size": {
             "amount": "1",
-            "unit": "5.8 oz"
+            "unit": "3 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Wheat",
             "Corn"
           ],
-          "ingredients": "Bratwurst (Pork, Water, Beef, Salt, Contains Less than 2% of Corn Syrup, Potassium Lactate, Spices, Sodium Caseinate, Dextrose, Sodium Phosphate, Sodium Diacetate, Granulated Garlic.), Hot Dog Bun (Flour (Wheat, Malted Barley), Water, Sugar, Palm Oil, Yeast, Contains less than 2% of each of, the following: Salt, Wheat Gluten, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced lron,, Thiamine Mononitrate, Riboflavin, Folk Acid), Sunflower Lecithin, Ascorbic Acid, Enzymes,, Calcium Sulfate, Calcium Peroxide, Calcium Propionate (preservative)., Topping: Water, Vegetable Protein (Pea), Dextrose, Maltodextrin, Modified Food Starch, Contains: Wheat), Sauerkraut (Cabbage, water, salt, sodium benzoate and sodium metabulsifite as preservatives.).",
-          "category": "entree",
+          "ingredients": "Pork, Spices, Water, Salt, Corn Syrup Solids, Dehydrated Red Bell Peppers, Dried Garlic, Lemon Juice Powder (Corn Syrup Solids, Lemon Juice Solid, Lemon Oil), Flavoring, Disodium Inosinate and Disodium Guanylate, Propyl Gallate, BHA, BHT..",
+          "category": "other",
           "featured": false
         },
         {
@@ -11755,7 +11750,7 @@
             "Vegetarian"
           ],
           "ingredients": "Elbow Macaroni Pasta (semolina (wheat), durum wheat flour, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. may contain eggs.), Whole Cooking Milk (Milk, vitamin d3.), Shredded American Cheese (Pasteurized Process American Cheese (Milk, Cream, Water, Sodium Citrate, Salt, Cheese Culture, Sorbic Acid [Preservative], Enzymes, Lactic Acid, Color Added), Potato Starch And Powdered Cellulosed Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor).), Unsalted Butter (pastuerized cream, natural flavorings), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Olive Oil (Extra virgin olive oil), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
-          "category": "entree",
+          "category": "side",
           "featured": false
         },
         {
@@ -11820,7 +11815,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Broccoli Florets.",
-          "category": "other",
+          "category": "side",
           "featured": false
         },
         {
@@ -15729,24 +15724,26 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Hoisin BBQ Glazed Salmon",
-          "calories_kcal": 295.0,
-          "protein_g": 24.0,
-          "carbohydrates_g": 12.0,
-          "fat_g": 15.0,
+          "name": "Cod Nuggets",
+          "calories_kcal": 196.0,
+          "protein_g": 14.0,
+          "carbohydrates_g": 19.0,
+          "fat_g": 6.0,
           "serving_size": {
             "amount": "1",
-            "unit": "serving"
+            "unit": "4 pc"
           },
           "allergens": null,
           "dietary_icons": [
+            "Dairy",
+            "Egg",
             "Wheat",
             "Soy",
             "Fish",
-            "Sesame",
-            "Corn"
+            "Corn",
+            "Halal"
           ],
-          "ingredients": "Fresh Salmon (Salmon), Sweet Rice Wine (Glucose syrup, water, alcohol, rice, corn syrup, salt.), Chili Garlic Sauce (Salted chili peppers (chili peppers, salt), water, sugar, rice vinegar, dehydrated garlic, modified corn starch, acetic acid.), Hoisin Sauce (Sugar, water, fermented soybean paste (water, salt, soybeans, wheat flour), salt, modified food starch, contains less than 2% of sweet potato powder, sesame paste, caramel color, spices, dehydrated garlic, salted chili peppers (chili peppers, salt), acetic acid, FD & C red no. 40, potassium sorbate added as a preservative.                                        Contains Soybeans, Wheat, Sesame), Seasoned Rice Wine Vinegar (rice wine vinegar (reduced with water to 4.5% acidity by volume), sugar, salt, potassium metabisulfite (as a preservative), caramel color), Yellowbird Blue Agave Sriracha Sauce, Gluten Free Soy Sauce (Water, soybean, rice, salt.), Garlic Cloves, Ginger (Ginger and citric acid), Fish Sauce (anchovy extract, water, salt, fructose & hydrolyzed vegetable protein), Black Pepper (Black pepper.), Chives, Sesame Seeds (Sesame seed.).",
+          "ingredients": "Breaded Cod Nugget (cod, water, enriched bleached wheat flour(flour, niacin, reduced iron, thiamine mononitrate,riboflavin, folic acid), wheat flour, yellow corn flour,contains 2% or less of: salt, expeller pressed canola oil,leavening (sodium acid pyrophosphate, sodium aluminumphosphate, sodium bicarbonate), yeast, sugar, guar gum,nonfat milk, eggs, natural flavors, sodiumtripolyphosphate (to retain moisture).), Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
           "category": "entree",
           "featured": false
         },
@@ -15815,6 +15812,26 @@
           ],
           "ingredients": "Green Beans (Green beans), Bacon (bacon (cured with water, salt, sugar, sodium erythorbate, sodium nitrite. may also contain smoke flavoring, dextrose, sodium phosphate, potassium chloride, sodium diacetate, flavoring, honey).), Lawrys Seasoned Salt (salt, sugar, spices, (including paprika and turmeric), onion, cornstarch, garlic, natural flavor, and extractives of paprika), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
           "category": "side",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": null,
+          "name": "Corn Cobbetts 3\" Frozen",
+          "calories_kcal": 56.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 12.0,
+          "fat_g": 0.3,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Corn"
+          ],
+          "ingredients": "Corn on the Cob.",
+          "category": "",
           "featured": false
         },
         {
@@ -15997,44 +16014,23 @@
         {
           "section": "King's Hawaiian",
           "station": "Build Your Own",
-          "name": "Pineapple Pico De Gallo",
-          "calories_kcal": 15.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 4.0,
-          "fat_g": 0.0,
+          "name": "Vegan Hot Dog",
+          "calories_kcal": 343.0,
+          "protein_g": 25.0,
+          "carbohydrates_g": 35.0,
+          "fat_g": 12.0,
           "serving_size": {
             "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Corn"
-          ],
-          "ingredients": "Pineapple, Water, Jalapeno Peppers, Cilantro, Sugar, Salt, Lime Juice Concentrate, Ascorbic Acid (To Maintain Flavor) Dried Chili..",
-          "category": "",
-          "featured": false
-        },
-        {
-          "section": "King's Hawaiian",
-          "station": "Build Your Own",
-          "name": "Beyond Brat (VN)",
-          "calories_kcal": 271.0,
-          "protein_g": 14.0,
-          "carbohydrates_g": 31.0,
-          "fat_g": 11.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "each"
+            "unit": "4.6 oz"
           },
           "allergens": null,
           "dietary_icons": [
             "Wheat",
-            "Coconut",
             "Corn",
-            "Halal",
-            "Vegan"
+            "Vegan",
+            "Vegetarian"
           ],
-          "ingredients": "Hot Dog Bun (Flour (Wheat, Malted Barley), Water, Sugar, Palm Oil, Yeast, Contains less than 2% of each of, the following: Salt, Wheat Gluten, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced lron,, Thiamine Mononitrate, Riboflavin, Folk Acid), Sunflower Lecithin, Ascorbic Acid, Enzymes,, Calcium Sulfate, Calcium Peroxide, Calcium Propionate (preservative)., Topping: Water, Vegetable Protein (Pea), Dextrose, Maltodextrin, Modified Food Starch, Contains: Wheat), Vegetarian Brat (water, pea protein, refined coconut oil, sunflower oil, natural flavor, contains 2% or less of: rice protein, faba bean protein, potato starch, salt, vegetable juice (for color), apple fiber, methylcellulose, citrus extract (ro protect quality), calcium alginate casing).",
+          "ingredients": "Field Roast Veggie Hot Dog (Filtered water, vital wheat gluten, expeller pressed safflower oil, organic expeller pressed palm fruit oil, naturally flavored yeast extract, barley malt, tomato paste, apple cider vinegar, paprika, sea salt, onions, spices, whole wheat flour, garlic, natural liquid smoke, caraway, celery seed, ground mustard seed and paprika oleoresin color.), Hot Dog Bun (Flour (Wheat, Malted Barley), Water, Sugar, Palm Oil, Yeast, Contains less than 2% of each of, the following: Salt, Wheat Gluten, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced lron,, Thiamine Mononitrate, Riboflavin, Folk Acid), Sunflower Lecithin, Ascorbic Acid, Enzymes,, Calcium Sulfate, Calcium Peroxide, Calcium Propionate (preservative)., Topping: Water, Vegetable Protein (Pea), Dextrose, Maltodextrin, Modified Food Starch, Contains: Wheat), Water.",
           "category": "entree",
           "featured": false
         },
@@ -16800,7 +16796,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T02:02:02.527811Z"
+      "source_last_updated": "2026-12-01T23:53:57.584138Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -18031,7 +18027,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T02:02:02.527811Z"
+      "source_last_updated": "2026-12-01T23:53:57.584138Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -18231,7 +18227,7 @@
             "Vegetarian"
           ],
           "ingredients": "Frank's Buffalo Wing Sauce (distilled vinegar, aged cayenne red peppers, salt, water, canola oil, paprika, xanthan gum, sodium benzoate, natural butter type flavor and garlic powder.).",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -19304,7 +19300,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T02:02:02.527811Z"
+      "source_last_updated": "2026-12-01T23:53:57.584138Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -20471,7 +20467,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T02:02:02.527811Z"
+      "source_last_updated": "2026-12-01T23:53:57.584138Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -21588,7 +21584,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T02:02:02.527811Z"
+      "source_last_updated": "2026-12-01T23:53:57.584138Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -22658,7 +22654,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T03:31:03.017668Z"
+      "source_last_updated": "2026-12-01T23:53:57.584658Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -22675,7 +22671,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-01T03:31:03.017668Z"
+      "source_last_updated": "2026-12-01T23:53:57.584658Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -22692,7 +22688,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-01T03:31:03.017668Z"
+      "source_last_updated": "2026-12-01T23:53:57.584658Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -24222,7 +24218,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T16:48:43.254425Z"
+      "source_last_updated": "2026-12-01T22:10:52.514011Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -25756,7 +25752,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T16:48:43.254425Z"
+      "source_last_updated": "2026-12-01T22:10:52.514011Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -25772,7 +25768,6 @@
       "status": "available",
       "reason": null,
       "stations": [
-        "1849",
         "King's Hawaiian",
         "Gordon Que Rico",
         "Eggcetera",
@@ -25783,163 +25778,6 @@
         "Delicious"
       ],
       "items": [
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Steamed Broccoli",
-          "calories_kcal": 60.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 10.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "6 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
-          ],
-          "ingredients": "Broccoli (Broccoli).",
-          "category": "side",
-          "featured": false
-        },
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Chicken Drumstick Mango Habanero",
-          "calories_kcal": 295.0,
-          "protein_g": 22.0,
-          "carbohydrates_g": 10.0,
-          "fat_g": 18.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "each"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Corn"
-          ],
-          "ingredients": "Chicken Drumsticks (Chicken.), Mango Habanero Sauce (high fructose corn syrup, water, vinegar, mango puree, orange juice concentrate, modified food starch, contains less than 2% of: salt, aged cayenne pepper, chipotle in adobo (water, chipotle peppers, tomato paste, vinegar, salt, oleoresin paprika, natural flavor, oleoresin capsicum), habanero pepper, spices, red bell pepper, garlic, chili de arbol pepper, natural flavor, potassium sorbate and sodium benzoate as preservatives, paprika (color), xanthan gum, sodium metabisulfite.).",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Cilantro Lime White Rice",
-          "calories_kcal": 42.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "0.25",
-            "unit": "cups"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Top 9 Free"
-          ],
-          "ingredients": "Water, Long Grain White Rice (extra long grain rice enriched with ferric phosphate (iron), niacin, thiamine mononitrate and folic acid), Fresh Lime Juice (100-percent mild lime juice), Cilantro, Kosher Salt (Salt, yellow prussiate of soda.).",
-          "category": "side",
-          "featured": false
-        },
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Spinach & Cheese Empanada",
-          "calories_kcal": 190.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 24.0,
-          "fat_g": 8.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "each"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Wheat",
-            "Soy",
-            "Corn"
-          ],
-          "ingredients": "Ingredients: Enriched Flour (Enriched Flour [Wheat Flour, Niacin, Reduced Iron, Thiamin Mononitrate, Riboflavin, Folic Acid]). Chopped Spinach, Water, Shredded Low-Moisture Mozzarella Cheese (Low-Moisture Mozzarella Cheese [Cultured Pasteurized Whole Milk, Salt, And Enzymes], Powder Cellulose (Anti-Caking Agent]. Natamycin [A Natural Mold Inhibitor]). Diced Onion, Margarine (Vegetable Oil Blend (Palm Oil, Fractionated Palm Oil. Hydrogenated Palm Oil, Soybean Oili. Water, Salt. Emulsifiers (Mono- And Diglycerides. Polyglycerol Esters, Soy Lecithin), Preservative (Potassium Sorbate. Sodium Benzoate. Tbhq]. Artificial And Natural Flavor, Beta-Carotene (Color], Citric acid, Vitamin A. Vitamin D). Ricotta cheese (Milk, Vinegar, And Salt). Contains 2% Or Less Of Sugar, Salt. Potato Starch-Modified, Methylcellulose. Granulated Garlic, Citrus Flour, Spices. Mono-And Diglycerides, Enzymes, Inactive Dry Yeast, Chili Powder Blend (Chili Pepper, Salt. Spices Including Paprika, Canola Oil, Garlic Powder, And Silicon Dioxide (As An Anti-Caking Agent]). Nonfat Dry Milk, And Glaze (Water, Canola Oil, Pea Protein, Sunflower Oil, Dextrose, Maltodextrin, Food Starch, Glucose Syrup).Contains: Wheat, Milk And Soy.",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Jerk Pork Chop",
-          "calories_kcal": 164.0,
-          "protein_g": 14.0,
-          "carbohydrates_g": 4.0,
-          "fat_g": 11.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "each"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Soy",
-            "Corn"
-          ],
-          "ingredients": "Boneless Pork Chop (Water, salt, pork broth, sodium phosphate, sodium citrate, torula yeast, spice.), Green Onions, Habanero Chili Peppers, Red Onion, Water, Apple Cider Vinegar (Made from the juice of apples, diluted with water to a uniform pickling and table strength of 5% (50 grains) acidity.), Fresh Lime Juice (100-percent mild lime juice), Gluten Free Soy Sauce (Water, soybean, rice, salt.), Olive Oil (Extra virgin olive oil), Garlic Cloves, Light Brown Sugar (sugar, molasses), Orange Juice (concentrated orange juice.), Ginger (Ginger and citric acid), Black Pepper (Black pepper.), Cinnamon (Cinnamon.), Cumin (Cumin.), Ground Allspice (Allspice.), Kosher Salt (Salt, yellow prussiate of soda.), Nutmeg (Nutmeg.), Smoked Paprika (paprika), Thyme.",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Quinoa Pilaf",
-          "calories_kcal": 154.0,
-          "protein_g": 5.0,
-          "carbohydrates_g": 23.0,
-          "fat_g": 4.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "4 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Corn",
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
-          ],
-          "ingredients": "Water, Quinoa (Quinoa.), Roasted Red Peppers (Roasted peppers, water, salt, citric acid), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Olive Oil (Extra virgin olive oil), Shallots, Garlic Cloves, Thyme, Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Bay Leaves (Bay leaf.).",
-          "category": "side",
-          "featured": false
-        },
-        {
-          "section": "1849",
-          "station": null,
-          "name": "Calabasita Con Elote",
-          "calories_kcal": 100.0,
-          "protein_g": 4.0,
-          "carbohydrates_g": 15.0,
-          "fat_g": 3.3,
-          "serving_size": {
-            "amount": "1",
-            "unit": "6 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Corn",
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
-          ],
-          "ingredients": "Zucchini, Roma Tomatoes, Sweet Corn (Corn.), Green Onions, Canola Oil (Canola Oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Powder (Dehydrated garlic.), Cumin (Cumin.), Black Pepper (Black pepper.).",
-          "category": "side",
-          "featured": false
-        },
         {
           "section": "King's Hawaiian",
           "station": null,
@@ -27188,7 +27026,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T16:48:43.254921Z"
+      "source_last_updated": "2026-12-01T17:06:41.084063Z"
     },
     {
       "location": "Liz's Market",
@@ -27330,58 +27168,6 @@
           ],
           "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Powdered Sugar (sugar, cornstarch), Light Brown Sugar (sugar, molasses), Unsweetened Applesauce (apples, water,  ascorbic acid (vitamin c).), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Soymilk (Water, organic soybeans, cane sugar, contains 1% or less of: gellan gum, locust bean gum, natural flavor, riboflavin (b2), sea salt, tricalcium phosphate, vitamin a palmitate, vitamin b6, vitamin b12, vitamin d2, vitamin e (d-alpha tocopheryl acetate).), Canola Oil (Canola Oil), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Molasses (Sugarcane molasses.), Water, Ginger (Ginger and citric acid), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Baking Soda (Sodium bicarbonate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Cinnamon (Cinnamon.), Cinnamon Sticks, Nutmeg (Nutmeg.), Whole Cloves, Anise Star, Vanilla Bean Paste (Cane Sugar, Water, Vanilla Extract, Vanilla Bean Seeds, Gum Tragacanth (a natural thickener).).",
           "category": "",
-          "featured": false
-        },
-        {
-          "section": "Buckingham Bakery",
-          "station": null,
-          "name": "Cookie Lemon White Choc(Veg) 1.5 oz - UM",
-          "calories_kcal": 198.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 25.0,
-          "fat_g": 11.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "each"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Egg",
-            "Wheat",
-            "Soy",
-            "Corn",
-            "Vegetarian"
-          ],
-          "ingredients": "Lemon White Chocolate Chip Cookie (Sugar, White Chocolate Chips (Sugar, Cocoa Butter, Milk, Soy Lecithin, Vanilla), Wheat Flour (Bleached & Enriched With Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Wheat Flour (Unbleached, Enriched With Thiamine Mononitrate, Riboflavin, Folic Acid), Margarine (Partially Hydrogenated Soybean Oil, Water, Salt, Milk Powder, Soy Lecithin, Mono & Diglycerides, Potassium Sorbate, Beta Carotene For Color, Artificial Flavor, Vitamin A Palmitate), Vegetable Oil Blend ([Soybean, Palm & Olive Oils], Water, Salt, Milk, Mono & Diglycerides, Soy Lecithin, Sodium Benzoate, Natural & Artificial Flavors, Vitamin A Palmitate, Beta Carotene For Color), Unsalted Butter, Pasteurized Whole Eggs, Brown Sugar, Invert Sugar, Salt, All Natural Lemon Oil, Baking Soda contains: Eggs, Milk, Soy, Wheat).",
-          "category": "dessert",
-          "featured": false
-        },
-        {
-          "section": "Buckingham Bakery",
-          "station": null,
-          "name": "Cookie M&M",
-          "calories_kcal": 188.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 26.0,
-          "fat_g": 9.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "1.5 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Egg",
-            "Wheat",
-            "Soy",
-            "Coconut",
-            "Corn",
-            "Vegetarian",
-            "Disclaimer"
-          ],
-          "ingredients": "M&M Choc Chip Cookie Dough (Sugar, enriched wheat flour wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid, chocolate chips sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor, mm'sa candies milk chocolate [sugar, chocolate, skim milk, cocoa butter, lactose, milkfat, soy lecithin, salt, artificial and natural flavors], sugar, cornstarch, less than 1 - corn syrup, dextrin, coloring [includes blue 1 lake, yellow 6, red 40, yellow 5, blue 1, yellow 6 lake, red 40 lake, yellow 5 lake, blue 2 lake, blue 2], carnauba wax, gum acacia, shortening palm oil, wheat flour, margarine palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate, water, molasses, contains less than 2 of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
-          "category": "dessert",
           "featured": false
         },
         {
@@ -33445,7 +33231,7 @@
             "Vegetarian"
           ],
           "ingredients": "Elbow Macaroni Pasta (semolina (wheat), durum wheat flour, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. may contain eggs.), Whole Cooking Milk (Milk, vitamin d3.), Shredded American Cheese (Pasteurized Process American Cheese (Milk, Cream, Water, Sodium Citrate, Salt, Cheese Culture, Sorbic Acid [Preservative], Enzymes, Lactic Acid, Color Added), Potato Starch And Powdered Cellulosed Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor).), Unsalted Butter (pastuerized cream, natural flavorings), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Olive Oil (Extra virgin olive oil), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
-          "category": "entree",
+          "category": "side",
           "featured": false
         },
         {
@@ -33499,21 +33285,25 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Southern Style Pork Spare Ribs",
-          "calories_kcal": 402.0,
-          "protein_g": 27.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 27.0,
+          "name": "Shepherds Pie",
+          "calories_kcal": 645.0,
+          "protein_g": 36.0,
+          "carbohydrates_g": 25.0,
+          "fat_g": 43.0,
           "serving_size": {
             "amount": "1",
-            "unit": "6 oz"
+            "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
+            "Dairy",
+            "Wheat",
+            "Soy",
+            "Fish",
             "Corn"
           ],
-          "ingredients": "Pork Ribs (Pork back ribs.), Sweet Baby Ray's BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch, Contains Less Than 2% of Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spice, Caramel Color, Molasses, Sodium Benzoate (Preservative), Garlic,* Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed. *Dried), Turbinado Sugar (Turbinado Sugar), Kosher Salt (Salt, yellow prussiate of soda.), Smoked Paprika (paprika), Chili Powder (chili pepper, spices, salt, silicon dioxide (added to make free flowing), and garlic), Black Pepper (Black pepper.), Cumin (Cumin.), Dry Mustard (Mustard Flour (No Wheat flour or starch)), Granulated Garlic, Granulated Onion (Dehydrated onion.), Oregano, Thyme.",
-          "category": "entree",
+          "ingredients": "Water, Beef Ground Bulk Fresh 80/20, Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Mashed Potatoes (Idaho® potatoes, salt, sunflower oil, nonfat dry milk, monoglycerides, calcium stearoyl lactylate, spice, artificial color, natural and artificial flavors. Freshness preserved by sodium acid pyrophosphate, sodium bisulfite, citric acid and mixed tocopherols.), Sweet Peas (peas), Unsalted Butter (Pasterized cream, natural flavorings.), Carrots, White Onion, Green Onion, Celery, Beef Stock (beef stock, salt, yeast extract, sugar, natural flavors, beef fat, beef extract, caramel color, xanthan gum), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Butter (pasterized cream (milk), salt), Worcestershire Sauce (distilled white vinegar, water, molasses, high fructose corn syrup, salt, soy sauce (water, salt, hydrolyzed soy protein, corn syrup, caramel coloring), natural flavoring, caramel coloring, anchovies, polysorbate 80, soy flour, garlic extract.), Canola Oil (Canola Oil), Garlic Cloves, Celery Salt (Celery seeds, salt.), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Thyme, Marjoram.",
+          "category": "other",
           "featured": false
         },
         {
@@ -34152,11 +33942,11 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Portabella Mushroom Ravioli Plain",
-          "calories_kcal": 148.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 22.0,
-          "fat_g": 4.1,
+          "name": "Beef Ravioli Plain",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
             "unit": "3 each"
@@ -34167,10 +33957,9 @@
             "Egg",
             "Wheat",
             "Soy",
-            "Corn",
-            "Vegetarian"
+            "Corn"
           ],
-          "ingredients": "Portabella Mushroom Ravioli (semolina flour, portabella mushrooms, water, ricotta cheese (pasteurized whey, pasteurized milk, vinegar carrageenan), parmesan cheese (pasteurized part-skim milk, cheese cultures, salt, enzymes), eggs, contains less than 2 % of: bread crumbs (enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], sugar, soybean oil, yeast), mushroom base (baked mushrooms including juices, salt, potato flour, dry whey, unsalted butter [cream, flavorings], sugar, autolyzed yeast extract, flavorings, potassium sorbate, disodium inosinate, disodium guanylate), garlic, dehydrated onion, dehydrated mushroom, porcini mushroom powder, modified food starch, spices, oleoresin carrot (color)), Olive Oil (Extra virgin olive oil).",
+          "ingredients": "Beef Ravioli (Enriched semolina flour (semolina wheat flour [niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid]), water, cooked seasoned beef (beef, water, enriched semolina flour [semolina wheat flour ], salt, garlic powder), ricotta cheese (whey [milk], vinegar, salt), bread crumbs (wheat flour, dextrose, less than 2% of each of the following: yeast, salt), marinara sauce (fresh vine ripened california tomatoes, sugar, sea salt, extra virgin olive oil, sunflower oil, onion powder, garlic powder, spices, natural flavor, citric acid), pasteurized eggs, romano cheese (pasteurized cows and/or sheep's milk, cheese culture, salt, enzymes), textured soy protein concentrate (with added caramel color), salt, beef base (oven roasted beef with natural juices, salt, maltodextrin [from corn], sugar, yeast extract, onion powder, caramel color, vegetable oil [corn, soy, canola], natural flavoring), caramel color, garlic powder, onion powder, beta carotene (color), stabilizers), Canola Oil (Canola Oil).",
           "category": "entree",
           "featured": false
         },
@@ -34193,7 +33982,7 @@
             "Vegetarian"
           ],
           "ingredients": "Whole Cooking Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Green Pepper, Red Pepper, White Onion, Dijon Mustard (water, vinegar, mustard seed, salt, white wine, fruit pectin, citric acid, tartaric acid sugar, spice), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Olive Oil (Extra virgin olive oil), Fresh Shredded Parmesan Cheese (Pasteurized skim milk, cheese culture, salt, enzymes, powdered cellulose added to prevent caking), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Waxy Maize (modified corn starch), Unsalted Butter (Pasterized cream, natural flavorings.), Garlic Cloves, Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder), Shredded Asiago Cheese (pasteurized cow's milk, cheese cultures, salt, enzymes, powdered cellulose.), Kosher Salt (Salt, yellow prussiate of soda.), Paprika (paprika and silicon dioxide (added to make free flowing).), Garlic Powder (Dehydrated garlic.), Onion Powder (Dehydrated onion.), Black Pepper (Black pepper.), Cayenne Pepper, Thyme, White Pepper (White pepper), Nutmeg (Nutmeg.).",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -34451,28 +34240,6 @@
         {
           "section": "Fired Up",
           "station": "Build Your Own",
-          "name": "Italian Sausage w/ Pepper & Onions",
-          "calories_kcal": 273.0,
-          "protein_g": 10.0,
-          "carbohydrates_g": 25.0,
-          "fat_g": 15.0,
-          "serving_size": {
-            "amount": "0.5",
-            "unit": "sandwich"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Wheat",
-            "Corn"
-          ],
-          "ingredients": "Italian Pork Sausage (pork, water and less than 2% of the following: salt, potassium and sodium lactate, modified food starch, spices, sodium caseinate (from milk), deheated mustard, dehydrated red & green bell pepper, isolated oat product, sodium phosphate, monosodium glutamate, paprika, sodium diacetate, spice extractives, collagen casing), French Roll (Flour (Wheat Flour. Malted Barley) Water, Contains less than 2% of each of the following: Yeast, Salt, Palm Oil, Sugar., , Enriched Wheat Flour (Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Sunflower Lecithin, Ascorbic Acid, Enzymes. Calcium Propionate (Preservative)., , Contains: Wheat), Green Pepper, White Onion, Olive Oil (Extra virgin olive oil).",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "Fired Up",
-          "station": "Build Your Own",
           "name": "Crispy Chik'n Sandwich (VN)",
           "calories_kcal": 446.0,
           "protein_g": 23.0,
@@ -34514,6 +34281,29 @@
           ],
           "ingredients": "Roma Tomatoes, Pickle Chips, Iceberg Lettuce, Sliced Red Onion, Gluten Free Hamburger Bun (Water, gluten-free flour blend (modified tapioca starch, potato starch, brown rice flour), sunflower oil, dextrose, psyllium husk, cane sugar, yeast, pea fiber, modified cellulose, vinegar, salt, rice bran, cultured cane sugar, cellulose gum.).",
           "category": "other",
+          "featured": false
+        },
+        {
+          "section": "Fired Up",
+          "station": "Build Your Own",
+          "name": "Chicken Drummies",
+          "calories_kcal": 419.0,
+          "protein_g": 24.0,
+          "carbohydrates_g": 6.0,
+          "fat_g": 32.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "3 wing"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn"
+          ],
+          "ingredients": "Honey Chicken Wingettes (Chicken 1st And 2nd Wing Sections, Water, Isolated Soy Protein With Less Than 2% Soy Lecithin,Salt, Sodium Phosphates. Battered And Predusted With Water, Bleached Wheat Flour, Yellow Corn Flour,Vital Wheat Gluten, Corn Starch, Salt, Egg White, Sucrose, Leavening (Sodium Acid Pyrophosphate, Sodiumbicarbonate), Sodium Alginate, Soy Flour, Dextrose, Spice, Honey Powder (Corn Syrup Solids, Honey, Wheatstarch, Soy Flour, Calcium Stearate, Lecithin), Natural Flavor, Paprika Extract (Color).), Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
+          "category": "entree",
           "featured": false
         },
         {
@@ -34686,7 +34476,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T00:34:30.340849Z"
+      "source_last_updated": "2026-12-01T21:55:40.519049Z"
     },
     {
       "location": "Rheta's Market",
@@ -35332,7 +35122,7 @@
             "Corn"
           ],
           "ingredients": "Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), Ground Beef (Ground beef), Tomato Paste, Water, White Onion, Garlic Cloves, Fresh Basil (Basil), Olive Oil (Extra virgin olive oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), Black Pepper (Black pepper.), Oregano.",
-          "category": "other",
+          "category": "condiment",
           "featured": false
         },
         {
@@ -36018,7 +35808,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T00:34:30.340849Z"
+      "source_last_updated": "2026-12-01T21:55:40.519049Z"
     },
     {
       "location": "Rheta's Market",
@@ -37330,7 +37120,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T00:34:30.340849Z"
+      "source_last_updated": "2026-12-01T21:55:40.519049Z"
     },
     {
       "location": "Rheta's Market",
@@ -38093,7 +37883,7 @@
             "Vegetarian"
           ],
           "ingredients": "Cheese Stuffed Pasta Shell, Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), White Onion, Fresh Basil (Basil), Garlic Cloves, Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.).",
-          "category": "other",
+          "category": "entree",
           "featured": false
         },
         {
@@ -38655,7 +38445,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T00:34:30.340849Z"
+      "source_last_updated": "2026-12-01T21:55:40.519049Z"
     },
     {
       "location": "Rheta's Market",
@@ -38671,10 +38461,7 @@
       "status": "closed",
       "reason": "Nutrislice Dinner schedule marks location closed on this weekday",
       "stations": [
-        "1849",
-        "Buona Cucina",
         "Capital City Pizza",
-        "Fired Up",
         "Global Kitchen",
         "Que Rico"
       ],
@@ -38698,7 +38485,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T00:34:30.340849Z"
+      "source_last_updated": "2026-12-01T21:55:40.519049Z"
     },
     {
       "location": "Rheta's Market",
@@ -39962,7 +39749,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T03:21:32.467152Z"
+      "source_last_updated": "2026-12-01T21:55:40.519432Z"
     },
     {
       "location": "Rheta's Market",
@@ -39979,7 +39766,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-01T03:21:32.467152Z"
+      "source_last_updated": "2026-12-01T21:55:40.519432Z"
     },
     {
       "location": "Rheta's Market",
@@ -39996,7 +39783,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-01T03:21:32.467152Z"
+      "source_last_updated": "2026-12-01T21:55:40.519432Z"
     },
     {
       "location": "Rheta's Market",
