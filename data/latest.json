@@ -9,8 +9,8 @@
     "start": "2026-12-02",
     "end": "2026-12-09"
   },
-  "generated_at": "2026-12-02T11:46:36.403974-06:00",
-  "last_successful_update": "2026-12-02T11:46:36.403974-06:00",
+  "generated_at": "2026-12-02T18:29:27.870820-06:00",
+  "last_successful_update": "2026-12-02T18:29:27.870820-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -8423,7 +8423,7 @@
             "Corn"
           ],
           "ingredients": "FujiSan Spicy California Roll (Sushi Rice (Rice, Water, Seasoned Vinegar [Sugar, Water, Rice Vinegar, Salt, Citric Acid, Brown Sugar]), Spicy Surimi Mix (Imitation Crabmeat [Alaska Pollock, Water, Wheat Starch, Sugar, Potato Starch, Contain 2% Or Less Of: Canola Oil, Mirin Wine {Sake, Sugar, Salt, Water, Yeast Extract}, Salt, Natural Crab Flavor{Swimming Crab, Snow Crab}, Modified Potato Starch, Potassium Chloride, Citric Acid, Paprika Oleoresin, Lycopene, Color Added], Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}], Sriracha Sauce [Chili, Garlic, Sugar, Salt, Modified Tapioca Starch, Acetic Acid, Xanthan Gum, Ribotide, Sodium Benzoate As Preservative]), Avocado, Cucumber, Spicy Mayo (Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}], Sriracha Sauce [Chili, Garlic, Sugar, Salt, Modified Tapioca Starch, Acetic Acid, Xanthan Gum, Ribotide, Sodium Benzoate As Preservative], Seasoned Vinegar [Sugar, Water, Rice Vinegar, Salt, Citric Acid, Brown Sugar]), Sesame Seeds, Seaweed. Contains: Egg, Alaska Pollock, Snow Crab, Swimming Crab, Wheat, Sesame).",
-          "category": "",
+          "category": "entree",
           "featured": false
         },
         {
@@ -12271,6 +12271,7 @@
       "stations": [
         "1849",
         "Gordon Que Rico",
+        "Gordon Eggcetera",
         "King's Hawaiian",
         "Great Greens",
         "Capital City Pizza",
@@ -12304,23 +12305,24 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Steamed Broccoli",
+          "name": "Mixed Vegetables",
           "calories_kcal": 60.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 10.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 13.0,
           "fat_g": 0.0,
           "serving_size": {
             "amount": "1",
-            "unit": "6 oz"
+            "unit": "4 oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Corn",
             "Halal",
             "Vegan",
             "Vegetarian",
             "Top 9 Free"
           ],
-          "ingredients": "Broccoli (Broccoli).",
+          "ingredients": "Vegetable Mix (Carrots, whole kernel corn, green beans, peas).",
           "category": "side",
           "featured": false
         },
@@ -12564,6 +12566,78 @@
           "allergens": null,
           "dietary_icons": [],
           "ingredients": null,
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Gordon Eggcetera",
+          "station": "Build Your Own",
+          "name": "California Roll - FujiSan",
+          "calories_kcal": 134.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 23.0,
+          "fat_g": 3.1,
+          "serving_size": {
+            "amount": "1",
+            "unit": "3 piece"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Egg",
+            "Wheat",
+            "Fish",
+            "Sesame",
+            "Corn"
+          ],
+          "ingredients": "FujiSan California Roll (Sushi Rice ( Rice, Water, Vinegar [Sugar, Rice Vinegar, Salt, Citric Acid, Water, Brown Sugar]), Surimi Mix (Imitation Crabmeat [Alaska Pollock, Water, Wheat Starch, Sugar, Potato Starch, Contain 2% Or Less Of: Canola Oil, Mirin Wine {Sake, Sugar, Salt, Water, Yeast Extract}, Salt, Natural Crab Flavor{Swimming Crab, Snow Crab}, Modified Potato Starch, Potassium Chloride, Citric Acid, Paprika Oleoresin, Lycopene, Color Added], Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}]), Avocado, Cucumber, Seaweed, Sesame Seed. Contains: Egg, Alaska Pollock, Snow Crab, Swimming Crab, Wheat, Sesame).",
+          "category": "other",
+          "featured": false
+        },
+        {
+          "section": "Gordon Eggcetera",
+          "station": "Build Your Own",
+          "name": "Cucumber Avocado Roll - FujiSan",
+          "calories_kcal": 119.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 21.0,
+          "fat_g": 3.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "3 piece"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Sesame",
+            "Corn",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "FujiSan Cucumber Avocado Roll (Sushi Rice (Rice, Water, Vinegar [Sugar, Rice Vinegar, Salt, Citric Acid, Water, Brown Sugar]), Cucumber, Avocado, Sesame Seed, Seaweed. Contains: Sesame).",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Gordon Eggcetera",
+          "station": "Build Your Own",
+          "name": "Tempura Roll - FujiSan",
+          "calories_kcal": 174.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 6.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "3 piece"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Fish",
+            "Shellfish",
+            "Corn"
+          ],
+          "ingredients": "FujiSan Sushi Bulk Tempura Roll (Sushi Rice (Rice, Water, Seasoned Vinegar [Sugar, Water, Rice Vinegar, Salt, Citric Acid, Brown Sugar]), Spicy Surimi Mix (Imitation Crabmeat [Alaska Pollock, Water, Wheat Starch, Sugar, Potato Starch, Contain 2% Or Less Of: Canola Oil, Mirin Wine {Sake, Sugar, Salt, Water, Yeast Extract}, Salt, Natural Crab Flavor{Swimming Crab, Snow Crab}, Modified Potato Starch, Potassium Chloride, Citric Acid, Paprika Oleoresin, Lycopene, Color Added], Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}], Sriracha Sauce [Chili, Garlic, Sugar, Salt, Modified Tapioca Starch, Acetic Acid, Xanthan Gum, Ribotide, Sodium Benzoate As Preservative]), Avocado, Cucumber, Tempura Crunch (Tempura Crunch [Wheat Flour, Corn Starch, Rice Flour, Pea Protein, Soybean Oil, Salt, Water], Paprika Oleoresin [Oleoresin Paprika, Refined Sunflower Oil]), Spicy Mayo (Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}], Sriracha Sauce [Chili, Garlic, Sugar, Salt, Modified Tapioca Starch, Acetic Acid, Xanthan Gum, Ribotide, Sodium Benzoate As Preservative], Seasoned Vinegar [Sugar, Water, Rice Vinegar, Salt, Citric Acid, Brown Sugar]), Unagi Sauce (Rice Wine [Corn Syrup, Fermented Rice Extract {Rice, Alcohol, Salt, Citric Acid}, Water, Salt], Brown Sugar, Water, Soy Sauce [Water, Soybeans, Wheat, Salt], Modified Corn Starch, Caramel Color), Seaweed. Contains: Egg, Alaska Pollock, Snow Crab, Swimming Crab, Wheat, Soy).",
           "category": "",
           "featured": false
         },
@@ -13106,78 +13180,6 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "California Roll - FujiSan",
-          "calories_kcal": 134.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 23.0,
-          "fat_g": 3.1,
-          "serving_size": {
-            "amount": "1",
-            "unit": "3 piece"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Egg",
-            "Wheat",
-            "Fish",
-            "Sesame",
-            "Corn"
-          ],
-          "ingredients": "FujiSan California Roll (Sushi Rice ( Rice, Water, Vinegar [Sugar, Rice Vinegar, Salt, Citric Acid, Water, Brown Sugar]), Surimi Mix (Imitation Crabmeat [Alaska Pollock, Water, Wheat Starch, Sugar, Potato Starch, Contain 2% Or Less Of: Canola Oil, Mirin Wine {Sake, Sugar, Salt, Water, Yeast Extract}, Salt, Natural Crab Flavor{Swimming Crab, Snow Crab}, Modified Potato Starch, Potassium Chloride, Citric Acid, Paprika Oleoresin, Lycopene, Color Added], Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}]), Avocado, Cucumber, Seaweed, Sesame Seed. Contains: Egg, Alaska Pollock, Snow Crab, Swimming Crab, Wheat, Sesame).",
-          "category": "",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Cucumber Avocado Roll - FujiSan",
-          "calories_kcal": 119.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 21.0,
-          "fat_g": 3.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "3 piece"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Sesame",
-            "Corn",
-            "Vegan",
-            "Vegetarian"
-          ],
-          "ingredients": "FujiSan Cucumber Avocado Roll (Sushi Rice (Rice, Water, Vinegar [Sugar, Rice Vinegar, Salt, Citric Acid, Water, Brown Sugar]), Cucumber, Avocado, Sesame Seed, Seaweed. Contains: Sesame).",
-          "category": "",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Tempura Roll - FujiSan",
-          "calories_kcal": 174.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 26.0,
-          "fat_g": 6.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "3 piece"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Egg",
-            "Wheat",
-            "Soy",
-            "Fish",
-            "Shellfish",
-            "Corn"
-          ],
-          "ingredients": "FujiSan Sushi Bulk Tempura Roll (Sushi Rice (Rice, Water, Seasoned Vinegar [Sugar, Water, Rice Vinegar, Salt, Citric Acid, Brown Sugar]), Spicy Surimi Mix (Imitation Crabmeat [Alaska Pollock, Water, Wheat Starch, Sugar, Potato Starch, Contain 2% Or Less Of: Canola Oil, Mirin Wine {Sake, Sugar, Salt, Water, Yeast Extract}, Salt, Natural Crab Flavor{Swimming Crab, Snow Crab}, Modified Potato Starch, Potassium Chloride, Citric Acid, Paprika Oleoresin, Lycopene, Color Added], Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}], Sriracha Sauce [Chili, Garlic, Sugar, Salt, Modified Tapioca Starch, Acetic Acid, Xanthan Gum, Ribotide, Sodium Benzoate As Preservative]), Avocado, Cucumber, Tempura Crunch (Tempura Crunch [Wheat Flour, Corn Starch, Rice Flour, Pea Protein, Soybean Oil, Salt, Water], Paprika Oleoresin [Oleoresin Paprika, Refined Sunflower Oil]), Spicy Mayo (Mayonnaise [Soybean Oil, Egg Yolks, Distilled Vinegar, High Fructose Corn Syrup, Egg Whites, Water, Contains 2% Or Less: Salt, Spice, Calcium Disodium Edta {Protect Flavor}], Sriracha Sauce [Chili, Garlic, Sugar, Salt, Modified Tapioca Starch, Acetic Acid, Xanthan Gum, Ribotide, Sodium Benzoate As Preservative], Seasoned Vinegar [Sugar, Water, Rice Vinegar, Salt, Citric Acid, Brown Sugar]), Unagi Sauce (Rice Wine [Corn Syrup, Fermented Rice Extract {Rice, Alcohol, Salt, Citric Acid}, Water, Salt], Brown Sugar, Water, Soy Sauce [Water, Soybeans, Wheat, Salt], Modified Corn Starch, Caramel Color), Seaweed. Contains: Egg, Alaska Pollock, Snow Crab, Swimming Crab, Wheat, Soy).",
-          "category": "",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
           "name": "Long Grain Rice (VN)",
           "calories_kcal": 148.0,
           "protein_g": 3.0,
@@ -13484,7 +13486,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T01:51:13.533770Z"
+      "source_last_updated": "2026-12-02T23:38:44.505489Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -13662,7 +13664,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Sweet Baby Ray's BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch, Contains Less Than 2% of Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spice, Caramel Color, Molasses, Sodium Benzoate (Preservative), Garlic,* Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed. *Dried).",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -13684,7 +13686,7 @@
             "Vegetarian"
           ],
           "ingredients": "Frank's Buffalo Wing Sauce (distilled vinegar, aged cayenne red peppers, salt, water, canola oil, paprika, xanthan gum, sodium benzoate, natural butter type flavor and garlic powder.).",
-          "category": "other",
+          "category": "condiment",
           "featured": false
         },
         {
@@ -13707,7 +13709,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Sweet Chili Sauce (Water, sugar, jalapeno peppers, distilled vinegar, modified corn starch, salt, contains 2% or less of dehydrated garlic and red pepper, calcium chloride, acetic acid.).",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -13734,7 +13736,7 @@
             "Disclaimer"
           ],
           "ingredients": "Chick'n Nuggets (Ingredients: Water, Texturized Protein (soy, wheat gluten, wheat starch), Lipi TM (sunflower oil, natural flavoring), Coconut Oil, Thickener (methylcellulose), Oat Fiber, Coating Ingredients: Maize Flour, Wheat Flour, Modified Starches, Breadcrumb (wheat flour, salt, yeast), Wheat Starch, Salt, Tapioca Starch,, Sunflower Oil, White pepper, Dextrose, Raising Agents (E450, E500), Gelling Agent (methylcellulose). Produced in a facility that also processes milk and egg products.).",
-          "category": "entree",
+          "category": "other",
           "featured": false
         },
         {
@@ -14757,7 +14759,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T01:51:13.533770Z"
+      "source_last_updated": "2026-12-02T23:38:44.505489Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -15924,7 +15926,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T01:51:13.533770Z"
+      "source_last_updated": "2026-12-02T23:38:44.505489Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -17041,7 +17043,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T01:51:13.533770Z"
+      "source_last_updated": "2026-12-02T23:38:44.505489Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -17217,7 +17219,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Normandy Vegetable Blend (Broccoli, cauliflower, carrots, zucchini, yellow squash.), Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
-          "category": "side",
+          "category": "vegetable",
           "featured": false
         },
         {
@@ -18111,7 +18113,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T01:51:13.534236Z"
+      "source_last_updated": "2026-12-02T23:38:44.505756Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -19078,7 +19080,7 @@
             "Vegetarian"
           ],
           "ingredients": "Yakisoba Noodle (Enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, wheat gluten, salt, potassium carbonate, fd&c yellow 5 & 6, soybean oil.), Canola Oil (Canola Oil).",
-          "category": "side",
+          "category": "other",
           "featured": false
         },
         {
@@ -19557,7 +19559,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T01:51:13.534236Z"
+      "source_last_updated": "2026-12-02T23:38:44.505756Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -19574,7 +19576,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-02T01:51:13.534236Z"
+      "source_last_updated": "2026-12-02T23:38:44.505756Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -19591,7 +19593,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-02T01:51:13.534236Z"
+      "source_last_updated": "2026-12-02T23:38:44.505756Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -24268,6 +24270,55 @@
             "Disclaimer"
           ],
           "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Granulated Beet Sugar, Canola Oil (Canola Oil), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Rainbow Mix Sprinkles (Sugar, Corn Starch, Vegetable Oil Soybean, Cottonseed, Soy Lecithin, Confectioner's Glaze, Red 40 Lake, Yellow 5 Lake, Blue 1 Powder, Red 3 Powder, Yellow 6 Lake, Natural And Artificial Flavor, Carnauba Wax), Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), Extract Vanilla (water, propylene glycol, vanillin, ethyl vanillin and sodium benzoate (preservative)), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Baking Soda (Sodium bicarbonate.), Cotton Candy Extract (Natural Cotton Candy Flavor (flavor contains vegetable glycerin)).",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": null,
+          "name": "Cookie Smore's (Veg) 1.5 oz - UM",
+          "calories_kcal": 178.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 8.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn"
+          ],
+          "ingredients": "S'mores Cookie (Enriched Wheat Flour (Wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Chocolate Chunks (Sugar, Chocolate Liquor, Cocoa Butter, Soy Lecithin, Vanilla, Salt), Brown Sugar, Marshmallow Bits (Dextrose, Sugar, Palm Oil, Wheat Flour, Titanium Dioxide[Color], Natural And Artificial Flavor, Cellulose Gum, Water, Maltodextrin), Sugar, Margarine (Vegetable Oil Blend [Palm Fruit, Soybean And Olive Oils], Water, Salt, Non-Fat Dry Milk, Soy Lecithin, Monoglycerides, Natural Flavor, Vitamin A Palmitate, Beta Carotene Color), Butter, Eggs, Graham Crackers (Enriched Flour (Wheat, Niacin, Iron, Thiamin, Riboflavin, Folic Acid), Sugar, Whole Wheat Flour, Canola Oil, High Fructose Corn Syrup, Honey, Baking Soda, Calcium Phosphate, Salt, Artificial Flavor, Soy Lecithin, Cornstarch), Hershey's Milk Chocolate Kisses (Sugar, Chocolate, Skim Milk, Cocoa Butter, Milk Fat, Soy Lecithin, Natural Flavor), Marshmallows (Tapioca Syrup, Sugar, Water, Tapioca Starch, Carrageenan, Soy Protein, Natural Vanilla Flavor), Cocoa Processed With Alkali, Marshmallow Creme (Corn Syrup, Sugar, Water, Egg Whites, Cream Of Tartar, Xanthan Gum), Invert Sugar, Molasses, Salt, Baking Soda, Artificial Vanilla Flavor.).",
+          "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": null,
+          "name": "M&M Choc Chip",
+          "calories_kcal": 188.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 9.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Coconut",
+            "Corn"
+          ],
+          "ingredients": "Sugar, enriched wheat flour wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid, chocolate chips sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor, mm'sa candies milk chocolate [sugar, chocolate, skim milk, cocoa butter, lactose, milkfat, soy lecithin, salt, artificial and natural flavors], sugar, cornstarch, less than 1 - corn syrup, dextrin, coloring [includes blue 1 lake, yellow 6, red 40, yellow 5, blue 1, yellow 6 lake, red 40 lake, yellow 5 lake, blue 2 lake, blue 2], carnauba wax, gum acacia, shortening palm oil, wheat flour, margarine palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate, water, molasses, contains less than 2 of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum *manufactured on equipment that also processes products containing peanuts/tree nuts..",
           "category": "",
           "featured": false
         },
@@ -30852,7 +30903,7 @@
             "Corn"
           ],
           "ingredients": "Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), Ground Beef (Ground beef), Tomato Paste, Water, White Onion, Garlic Cloves, Fresh Basil (Basil), Olive Oil (Extra virgin olive oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), Black Pepper (Black pepper.), Oregano.",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -30950,11 +31001,11 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Cheese Tortellini",
-          "calories_kcal": 246.0,
-          "protein_g": 10.0,
-          "carbohydrates_g": 39.0,
-          "fat_g": 7.0,
+          "name": "Cheese Jumbo Ravioli Plain",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
             "unit": "4 oz"
@@ -30964,12 +31015,11 @@
             "Dairy",
             "Egg",
             "Wheat",
-            "Soy",
             "Corn",
             "Vegetarian"
           ],
-          "ingredients": "Cheese Tortellini (Enriched Durum Flour (Wheat Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Water, Ricotta Cheese (Pasteurized Whey, Pasteurized Milk, Distilled Vinegar, Salt), Imported Parmesan Cheese And Cheese Whey Blend (Imported Parmesan Cheese [Pasteurized Part Skim Cow's Milk, Cultures, Salt, Enzymes], Cheese Whey, Salt), Bread Crumbs (Wheat Flour, Dextrose, Salt, Yeast, Soybean Oil), Domestic And Imported Romano Cheese And Whey Blend (Domestic Romano Cheese [Pasteurized Cow's Milk, Cheese Cultures, Salt, Enzymes], Imported Romano Cheese [Pasteurized Sheep's Milk, Cultures, Salt, Enzymes], Cheese Whey, Salt), Eggs, Contains Less Than 2% Of: Spices, Parmesan Cheese Flavor (Enzyme Modified Cheese [Parmesan Cheese {Pasteurized Part Skim Milk, Salt, Cheese Culture, Calcium Chloride, Enzymes}], Modified Corn Starch, Salt, Enzymes, Xanthan Gum, Modified Corn Starch, Corn Syrup, [Cheddar Cheese {Milk, Starter Cultures, Salt, Enzymes}], Water, Salt, Disodium Phosphate), Cheddar Cheese Flavor (Cheddar Cheese [Pasteurized Milk, Salt, Cheese Culture, Enzymes], Whey, Natural Flavor, Maltodextrin, Modified Food Starch, Salt, Citric Acid, Autolyzed Yeast Extract, Sodium Phosphate, Sunflower Oil), Salt, Beta Carotene (Color)), Canola Oil (Canola Oil).",
-          "category": "entree",
+          "ingredients": "Cheese Ravioli (Ricotta Cheese (Pasteurized Whey, Pasteurized, Milk, Vinegar, Carrageenan [Stabilizer]),, Semolina Flour, Water, Asiago Cheese, (Pasteurized Milk, Cheese Cultures, Salt,, Enzymes), Mozzarella Cheese (Pasteurized, Milk, Cheese Cultures, Salt, Enzymes),, Parmesan Cheese (Pasteurized Part Skim Milk,, Cheese Cultures, Salt, Enzymes), Contains Less, Than 2% Of: Eggs, Bleached Wheat Flour,, Imported Pecorino Romano Cheese, (Pasteurized Sheep's Milk, Cheese Cultures,, Salt, Enzymes), Dried Egg Whites, Spice,, Dehydrated Garlic, Parsley, Oleoresin Carrot, (Color), Salt. CONTAINS: MILK, WHEAT, EGG), Olive Oil (Extra virgin olive oil).",
+          "category": "other",
           "featured": false
         },
         {
@@ -31012,7 +31062,7 @@
             "Vegetarian"
           ],
           "ingredients": "Whole Cooking Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Fresh Shredded Parmesan Cheese (Pasteurized skim milk, cheese culture, salt, enzymes, powdered cellulose added to prevent caking), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Waxy Maize (modified corn starch), Unsalted Butter (Pasterized cream, natural flavorings.), Shredded Asiago Cheese (pasteurized cow's milk, cheese cultures, salt, enzymes, powdered cellulose.), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, White Pepper (White pepper), Nutmeg (Nutmeg.).",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -34192,7 +34242,6 @@
       "reason": "Nutrislice Dinner schedule marks location closed on this weekday",
       "stations": [
         "1849",
-        "Buona Cucina",
         "Capital City Pizza",
         "Fired Up",
         "Global Kitchen",
@@ -34861,7 +34910,7 @@
             "Vegetarian"
           ],
           "ingredients": "French Bistro Roll (enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, yeast, salt, contains 1 percent or less of: dough conditioner (wheat flour, cellulose gum, dextrose, datem, guar gum, malted barley flour, ascorbic acid, enzymes), egg powder, soy lecithin, nonfat dry milk (milk protein concentrate, nonfat dry milk, lactose).), Butter (pasterized cream (milk), salt), Garlic Cloves.",
-          "category": "grain",
+          "category": "side",
           "featured": false
         },
         {
@@ -36100,7 +36149,7 @@
             "Corn"
           ],
           "ingredients": "Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), Ground Beef (Ground beef), Tomato Paste, Water, White Onion, Garlic Cloves, Fresh Basil (Basil), Olive Oil (Extra virgin olive oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), Black Pepper (Black pepper.), Oregano.",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -37627,7 +37676,7 @@
             "Vegetarian"
           ],
           "ingredients": "Cheese Stuffed Pasta Shell, Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), White Onion, Fresh Basil (Basil), Garlic Cloves, Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.).",
-          "category": "other",
+          "category": "entree",
           "featured": false
         },
         {
@@ -38181,7 +38230,6 @@
       "reason": "Nutrislice Lunch schedule marks location closed on this weekday",
       "stations": [
         "1849",
-        "Buona Cucina",
         "Capital City Pizza",
         "Fired Up",
         "Que Rico"

@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-02 to 2026-12-09
-Updated: 2026-12-02T11:46:36.403974-06:00 (America/Chicago)
+Updated: 2026-12-02T18:29:27.870820-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -60,7 +60,7 @@ _Nutrislice returned the requested date but no menu items_
 
 ### Gordon Avenue Market · Dinner · 16:00–20:30 · available
 - **1849:** Buttermilk Biscuit (263 kcal; P 5.0g, C 35.0g, F 11.0g)
-- **1849:** Steamed Broccoli (60 kcal; P 6.0g, C 10.0g, F 0.0g)
+- **1849:** Mixed Vegetables (60 kcal; P 3.0g, C 13.0g, F 0.0g)
 - **1849:** Chicken Pot Pie w/Biscuit (420 kcal; P 14.0g, C 43.0g, F 21.0g)
 - **1849:** Miso Cod (275 kcal; P 21.0g, C 37.0g, F 1.8g)
 - **1849:** Garbanzos w/ Tomato Sauce (67 kcal; P 3.0g, C 11.0g, F 1.7g)
@@ -72,6 +72,9 @@ _Nutrislice returned the requested date but no menu items_
 - **Gordon Que Rico:** Spanish Rice (47 kcal; P 1.0g, C 9.0g, F 0.7g)
 - **Gordon Que Rico:** Vegan Chorizo Crumbles (106 kcal; P 9.0g, C 6.0g, F 8.0g)
 - **Gordon Que Rico / Build Your Own:** Build Your Own Que Rico
+- **Gordon Eggcetera / Build Your Own:** California Roll - FujiSan (134 kcal; P 3.0g, C 23.0g, F 3.1g)
+- **Gordon Eggcetera / Build Your Own:** Cucumber Avocado Roll - FujiSan (119 kcal; P 2.0g, C 21.0g, F 3.0g)
+- **Gordon Eggcetera / Build Your Own:** Tempura Roll - FujiSan (174 kcal; P 3.0g, C 26.0g, F 6.0g)
 - **King's Hawaiian / Build Your Own:** Seasoned Curly Fries (189 kcal; P 1.0g, C 21.0g, F 11.0g)
 - **King's Hawaiian / Build Your Own:** King's Hawaiian Sand Grilled Cheese (256 kcal; P 8.0g, C 17.0g, F 17.0g)
 - **King's Hawaiian / Build Your Own:** Vegan Grilled Cheese Sandwich (255 kcal; P 4.0g, C 31.0g, F 12.0g)
@@ -97,9 +100,6 @@ _Nutrislice returned the requested date but no menu items_
 - **Capital City Pizza / Build Your Own:** Pepperoni Pizza Slice (400 kcal; P 19.0g, C 43.0g, F 17.0g)
 - **Global Kitchen / Build Your Own:** Sesame Chicken (240 kcal; P 7.0g, C 25.0g, F 12.0g)
 - **Global Kitchen / Build Your Own:** Plant Based Sesame Chicken (AYCTE) (VN) (235 kcal; P 9.0g, C 26.0g, F 11.0g)
-- **Global Kitchen / Build Your Own:** California Roll - FujiSan (134 kcal; P 3.0g, C 23.0g, F 3.1g)
-- **Global Kitchen / Build Your Own:** Cucumber Avocado Roll - FujiSan (119 kcal; P 2.0g, C 21.0g, F 3.0g)
-- **Global Kitchen / Build Your Own:** Tempura Roll - FujiSan (174 kcal; P 3.0g, C 26.0g, F 6.0g)
 - **Global Kitchen / Build Your Own:** Long Grain Rice (VN) (148 kcal; P 3.0g, C 32.0g, F 0.3g)
 - **Buona Cucina / Build Your Own:** Beef & Chicken Meatballs (128 kcal; P 9.0g, C 3.0g, F 9.0g)
 - **Buona Cucina / Build Your Own:** Italian Meat Sauce (78 kcal; P 4.0g, C 6.0g, F 4.1g)
@@ -123,6 +123,8 @@ _Nutrislice returned the requested date but no menu items_
 - **1849:** Italian Barley (VN) (123 kcal; P 3.0g, C 25.0g, F 1.5g)
 - **1849:** Kielbasa with Pierogis (395 kcal; P 13.0g, C 24.0g, F 26.0g)
 - **Buckingham Bakery:** Birthday Cake Cookies (278 kcal; P 3.0g, C 38.0g, F 13.0g)
+- **Buckingham Bakery:** Cookie Smore's (Veg) 1.5 oz - UM (178 kcal; P 2.0g, C 26.0g, F 8.0g)
+- **Buckingham Bakery:** M&M Choc Chip (188 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery:** Ice Cream (13 kcal; P 0.0g, C 1.0g, F 0.7g)
 - **Buckingham Bakery:** Chocolate Oreo Mousse (189 kcal; P 1.0g, C 17.0g, F 14.0g)
 - **Buckingham Bakery:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
@@ -190,7 +192,7 @@ _Nutrislice returned the requested date but no menu items_
 - **Buona Cucina / Build Your Own:** Pasta (230 kcal; P 7.0g, C 41.0g, F 3.3g)
 - **Buona Cucina / Build Your Own:** Whole Grain Pasta (VN) (305 kcal; P 6.0g, C 62.0g, F 4.6g)
 - **Buona Cucina / Build Your Own:** Gluten Free Rotini (222 kcal; P 5.0g, C 51.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Cheese Tortellini (246 kcal; P 10.0g, C 39.0g, F 7.0g)
+- **Buona Cucina / Build Your Own:** Cheese Jumbo Ravioli Plain
 - **Buona Cucina / Build Your Own:** Italian Pork Sausage (304 kcal; P 14.0g, C 3.0g, F 26.0g)
 - **Buona Cucina / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
 - **Buona Cucina / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
