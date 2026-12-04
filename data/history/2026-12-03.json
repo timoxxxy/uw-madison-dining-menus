@@ -9,8 +9,8 @@
     "start": "2026-12-03",
     "end": "2026-12-10"
   },
-  "generated_at": "2026-12-03T11:54:48.456733-06:00",
-  "last_successful_update": "2026-12-03T11:54:48.456733-06:00",
+  "generated_at": "2026-12-03T18:18:44.196829-06:00",
+  "last_successful_update": "2026-12-03T18:18:44.196829-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -1132,7 +1132,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-11-24T03:31:04.108554Z"
+      "source_last_updated": "2026-12-03T21:52:52.126624Z"
     },
     {
       "location": "Four Lakes Market",
@@ -1701,21 +1701,20 @@
         {
           "section": "1849",
           "station": "Build Your Own",
-          "name": "Herb Crusted Pork Loin",
-          "calories_kcal": 123.0,
-          "protein_g": 16.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 7.0,
+          "name": "Blackened Salmon",
+          "calories_kcal": 238.0,
+          "protein_g": 23.0,
+          "carbohydrates_g": 4.0,
+          "fat_g": 15.0,
           "serving_size": {
-            "amount": "3",
-            "unit": "oz"
+            "amount": "1",
+            "unit": "4.4 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Soy",
-            "Corn"
+            "Fish"
           ],
-          "ingredients": "Pork Loin (Pork, water, potassium lactate, sodium phosphates, salt, sodium diacetate.), Thyme, Sage, Oregano, Rosemary, Black Pepper (Black pepper.), Chardonnay, Dijon Mustard (water, vinegar, mustard seed, salt, white wine, fruit pectin, citric acid, tartaric acid sugar, spice), Fresh Basil (Basil), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Garlic Cloves, Ginger (Ginger and citric acid), Gluten Free Soy Sauce (Water, soybean, rice, salt.), Lemon Zest (Chopped lemon peels, cane sugar, natural lemon flavor.), Olive Oil (Extra virgin olive oil).",
+          "ingredients": "Fresh Salmon (Salmon), Paprika (paprika and silicon dioxide (added to make free flowing).), Garlic Powder (Dehydrated garlic.), Kosher Salt (Salt, yellow prussiate of soda.), Onion Powder (Dehydrated onion.), Black Pepper (Black pepper.), Cayenne Pepper, Thyme.",
           "category": "entree",
           "featured": false
         },
@@ -2045,23 +2044,22 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Tomato Cream Sauce",
-          "calories_kcal": 153.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 8.0,
-          "fat_g": 13.0,
+          "name": "Roasted Red Pepper Alfredo Sauce",
+          "calories_kcal": 132.0,
+          "protein_g": 0.0,
+          "carbohydrates_g": 6.0,
+          "fat_g": 12.0,
           "serving_size": {
             "amount": "1",
-            "unit": "3 oz"
+            "unit": "4 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
+            "Coconut",
             "Corn",
-            "Halal",
             "Vegetarian"
           ],
-          "ingredients": "Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), White Onion, Whole Cooking Milk (Milk, vitamin d3.), Fresh Basil (Basil), Garlic Cloves, Waxy Maize (modified corn starch), Lemon Zest (Chopped lemon peels, cane sugar, natural lemon flavor.), Olive Oil (Extra virgin olive oil), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Crushed Red Pepper (crushed red pepper).",
+          "ingredients": "Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Roasted Red Peppers (Roasted peppers, water, salt, citric acid), Water, Olive Oil (Extra virgin olive oil), Corn Starch (Corn Starch), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Whole Sweet Basil (Basil leaves.).",
           "category": "other",
           "featured": false
         },
@@ -2436,7 +2434,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Sweet Baby Ray's BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch, Contains Less Than 2% of Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spice, Caramel Color, Molasses, Sodium Benzoate (Preservative), Garlic,* Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed. *Dried).",
-          "category": "other",
+          "category": "condiment",
           "featured": false
         },
         {
@@ -2458,7 +2456,7 @@
             "Vegetarian"
           ],
           "ingredients": "Frank's Buffalo Wing Sauce (distilled vinegar, aged cayenne red peppers, salt, water, canola oil, paprika, xanthan gum, sodium benzoate, natural butter type flavor and garlic powder.).",
-          "category": "condiment",
+          "category": "other",
           "featured": false
         },
         {
@@ -2481,7 +2479,28 @@
             "Top 9 Free"
           ],
           "ingredients": "Sweet Chili Sauce (Water, sugar, jalapeno peppers, distilled vinegar, modified corn starch, salt, contains 2% or less of dehydrated garlic and red pepper, calcium chloride, acetic acid.).",
-          "category": "other",
+          "category": "condiment",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": null,
+          "name": "Chicken Wings Boneless (CN)",
+          "calories_kcal": 321.0,
+          "protein_g": 22.0,
+          "carbohydrates_g": 32.0,
+          "fat_g": 12.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "5 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Soy",
+            "Corn"
+          ],
+          "ingredients": "Boneless Chicken Wings (Boneless skinless chicken breast, water, marinade (potato starch, yeast extract, sea salt, maltodextrin, citrus extract, white distilled vinegar), food starch (unmodified). predusted and battered with: water, rice flour, tapioca starch, dextrin, corn starch, whole grain yellow corn flour, salt, contains two percent or less of each of the following: leavening (cream of tartar, sodium bicarbonate), yeast extract, dextrose, pea protein , xanthan gum, natural flavor. breaded with: rice flour, tapioca starch, dextrin, salt, leavening (cream of tartar, sodium bicarbonate), contains two percent or less of each of the following: xanthan gum, cane sugar, pea protein, soybean oil (processing aid), yeast extract, yeast, spice, dextrose, natural flavor. breading set in soybean oil.).",
+          "category": "entree",
           "featured": false
         },
         {
@@ -2508,7 +2527,7 @@
             "Disclaimer"
           ],
           "ingredients": "Chick'n Nuggets (Ingredients: Water, Texturized Protein (soy, wheat gluten, wheat starch), Lipi TM (sunflower oil, natural flavoring), Coconut Oil, Thickener (methylcellulose), Oat Fiber, Coating Ingredients: Maize Flour, Wheat Flour, Modified Starches, Breadcrumb (wheat flour, salt, yeast), Wheat Starch, Salt, Tapioca Starch,, Sunflower Oil, White pepper, Dextrose, Raising Agents (E450, E500), Gelling Agent (methylcellulose). Produced in a facility that also processes milk and egg products.).",
-          "category": "other",
+          "category": "entree",
           "featured": false
         },
         {
@@ -3531,7 +3550,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-02T23:38:44.505489Z"
+      "source_last_updated": "2026-12-03T22:08:40.497381Z"
     },
     {
       "location": "Liz's Market",
@@ -3621,24 +3640,24 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Roasted Brussels Sprouts",
-          "calories_kcal": 57.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 7.0,
-          "fat_g": 2.7,
+          "name": "Barley & Mushroom Hotdish (entree) (VN)",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
             "unit": "4 oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Wheat",
             "Halal",
             "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
+            "Vegetarian"
           ],
-          "ingredients": "Brussel Sprout, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Kosher Salt (Salt, yellow prussiate of soda.).",
-          "category": "side",
+          "ingredients": "Barley Pearls, Celery, Mushrooms, White Onion, Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Black Pepper (Black pepper.), Thyme.",
+          "category": "entree",
           "featured": false
         },
         {
@@ -4525,31 +4544,6 @@
         {
           "section": "Capital City Pizza",
           "station": "Build Your Own",
-          "name": "Loaded Potato Bacon (Pork) Pizza Slice",
-          "calories_kcal": 497.0,
-          "protein_g": 21.0,
-          "carbohydrates_g": 47.0,
-          "fat_g": 26.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "slice"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Egg",
-            "Wheat",
-            "Soy",
-            "Corn",
-            "Disclaimer"
-          ],
-          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Potato Cubes (potatoes, vegetable oil (contains one or more of the following oils: canola, soybean, cottonseed, sunflower, corn), bleached enriched wheat flour (flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid). contains 2% or less of annatto (color), baking soda, dextrin, dextrose, extractives of capsicum, extractives of paprika (color), garlic powder, onion powder, paprika (color), salt, sodium acid pyrophosphate (maintains natural color & leavening), spices, tapioca starch, tapioca starch - modified, xanthan gum.), Homestyle Ranch Dressing (soybean oil, water, cultured buttermilk, egg yolk, distilled vinegar, contains less than 2% of salt, monosodium glutamate, modified corn starch, buttermilk solids, sugar, dried garlic, xanthan gum, spice, citric acid, dried onion, sorbic acid (preservative), calcium disodium edta (to protect flavor), milk, natural flavor, egg whites.), Bacon (bacon (cured with water, salt, sugar, sodium erythorbate, sodium nitrite. may also contain smoke flavoring, dextrose, sodium phosphate, potassium chloride, sodium diacetate, flavoring, honey).), Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, Annatto, Powdered Cellulose (Anti Caking Agent).), Green Onions, Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "Capital City Pizza",
-          "station": "Build Your Own",
           "name": "Pepperoni Pizza Slice",
           "calories_kcal": 400.0,
           "protein_g": 19.0,
@@ -4903,7 +4897,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T21:55:40.519049Z"
+      "source_last_updated": "2026-12-03T21:35:07.460995Z"
     }
   ],
   "favorites_configured": true,

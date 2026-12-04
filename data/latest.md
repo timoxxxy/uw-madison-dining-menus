@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-03 to 2026-12-10
-Updated: 2026-12-03T11:54:48.456733-06:00 (America/Chicago)
+Updated: 2026-12-03T18:18:44.196829-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -83,7 +83,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Hummus (26 kcal; P 1.0g, C 1.0g, F 2.1g)
 - **1849 / Build Your Own:** Corn O'Brien (118 kcal; P 3.0g, C 22.0g, F 2.2g)
-- **1849 / Build Your Own:** Herb Crusted Pork Loin (123 kcal; P 16.0g, C 1.0g, F 7.0g)
+- **1849 / Build Your Own:** Blackened Salmon (238 kcal; P 23.0g, C 4.0g, F 15.0g)
 - **1849 / Build Your Own:** Mashed Potatoes (67 kcal; P 2.0g, C 14.0g, F 0.4g)
 - **1849 / Build Your Own:** Country Fried Steak (378 kcal; P 17.0g, C 26.0g, F 23.0g)
 - **1849 / Build Your Own:** Pan Seared Swiss Chard (VN) (81 kcal; P 2.0g, C 4.0g, F 7.0g)
@@ -98,7 +98,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Global Kitchen / Build Your Own:** Gluten Free Rotini (222 kcal; P 5.0g, C 51.0g, F 1.2g)
 - **Global Kitchen / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
 - **Global Kitchen / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
-- **Global Kitchen / Build Your Own:** Tomato Cream Sauce (153 kcal; P 1.0g, C 8.0g, F 13.0g)
+- **Global Kitchen / Build Your Own:** Roasted Red Pepper Alfredo Sauce (132 kcal; P 0.0g, C 6.0g, F 12.0g)
 - **Global Kitchen / Build Your Own:** Beef (206 kcal; P 16.0g, C 0.0g, F 15.0g)
 - **Global Kitchen / Build Your Own:** Fried Tofu (76 kcal; P 5.0g, C 2.0g, F 4.4g)
 - **Global Kitchen / Build Your Own:** Veg Mix Roasted for Buona Cucina (VN) (35 kcal; P 1.0g, C 4.0g, F 1.6g)
@@ -119,6 +119,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **1849:** BBQ Wing Sauce (882 kcal; P 0.0g, C 227.0g, F 0.0g)
 - **1849:** Buffalo Wing Sauce (0 kcal; P 0.0g, C 0.0g, F 0.0g)
 - **1849:** Sweet Chili Wing Sauce (92 kcal; P 0.0g, C 23.0g, F 0.0g)
+- **1849:** Chicken Wings Boneless (CN) (321 kcal; P 22.0g, C 32.0g, F 12.0g)
 - **1849 / Build Your Own:** Plant-Based Nuggets (146 kcal; P 10.0g, C 10.0g, F 8.0g)
 - **Gordon Que Rico / Build Your Own:** Refried Beans (108 kcal; P 5.0g, C 17.0g, F 1.8g)
 - **Gordon Que Rico / Build Your Own:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
@@ -173,7 +174,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Delicious / Build Your Own:** Build Your Own Sandwich
 
 ### Rheta's Market · Dinner · 16:00–20:00 · available
-- **1849:** Roasted Brussels Sprouts (57 kcal; P 3.0g, C 7.0g, F 2.7g)
+- **1849:** Barley & Mushroom Hotdish (entree) (VN)
 - **1849:** Roasted Brussel Sprouts (66 kcal; P 4.0g, C 10.0g, F 2.5g)
 - **1849:** Dill Carrots (88 kcal; P 1.0g, C 9.0g, F 6.0g)
 - **1849:** Chicken Piece Seasoned Baked (292 kcal; P 24.0g, C 0.0g, F 22.0g)
@@ -214,7 +215,6 @@ Source: official UW–Madison Nutrislice menu API.
 - **Buona Cucina / Build Your Own:** Zucchini Noodles (26 kcal; P 2.0g, C 5.0g, F 0.0g)
 - **Capital City Pizza / Build Your Own:** Pizza Slice 10" Plant Protein Parm (266 kcal; P 7.0g, C 47.0g, F 4.6g)
 - **Capital City Pizza / Build Your Own:** Cheese Pizza Slice (Veg) (298 kcal; P 15.0g, C 36.0g, F 11.0g)
-- **Capital City Pizza / Build Your Own:** Loaded Potato Bacon (Pork) Pizza Slice (497 kcal; P 21.0g, C 47.0g, F 26.0g)
 - **Capital City Pizza / Build Your Own:** Pepperoni Pizza Slice (400 kcal; P 19.0g, C 43.0g, F 17.0g)
 - **Delicious / Build Your Own:** Lemon Pepper Chicken Salad (245 kcal; P 8.0g, C 1.0g, F 23.0g)
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
