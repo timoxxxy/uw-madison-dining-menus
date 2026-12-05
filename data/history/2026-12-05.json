@@ -9,8 +9,8 @@
     "start": "2026-12-05",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-05T10:43:15.763598-06:00",
-  "last_successful_update": "2026-12-05T10:43:15.763598-06:00",
+  "generated_at": "2026-12-05T17:15:38.150263-06:00",
+  "last_successful_update": "2026-12-05T17:15:38.150263-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -95,14 +95,14 @@
         {
           "section": "Buckingham Bakery",
           "station": null,
-          "name": "Chocolate Chip Cookie",
+          "name": "Cookie M&M",
           "calories_kcal": 188.0,
           "protein_g": 2.0,
           "carbohydrates_g": 26.0,
           "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
-            "unit": "each"
+            "unit": "1.5 oz"
           },
           "allergens": null,
           "dietary_icons": [
@@ -115,7 +115,7 @@
             "Vegetarian",
             "Disclaimer"
           ],
-          "ingredients": "Chocolate Chip Cookie Dough (Sugar, chocolate chips (sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor), enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate, riboflavin, folic acid), shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses, contains less than 2% of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder (sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum) *manufactured on equipment that also processes products containing peanuts/tree nuts.*).",
+          "ingredients": "M&M Choc Chip Cookie Dough (Sugar, enriched wheat flour wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid, chocolate chips sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor, mm'sa candies milk chocolate [sugar, chocolate, skim milk, cocoa butter, lactose, milkfat, soy lecithin, salt, artificial and natural flavors], sugar, cornstarch, less than 1 - corn syrup, dextrin, coloring [includes blue 1 lake, yellow 6, red 40, yellow 5, blue 1, yellow 6 lake, red 40 lake, yellow 5 lake, blue 2 lake, blue 2], carnauba wax, gum acacia, shortening palm oil, wheat flour, margarine palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate, water, molasses, contains less than 2 of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
           "category": "dessert",
           "featured": false
         },
@@ -141,6 +141,104 @@
             "Vegetarian"
           ],
           "ingredients": "Lemon White Chocolate Chip Cookie (Sugar, White Chocolate Chips (Sugar, Cocoa Butter, Milk, Soy Lecithin, Vanilla), Wheat Flour (Bleached & Enriched With Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Wheat Flour (Unbleached, Enriched With Thiamine Mononitrate, Riboflavin, Folic Acid), Margarine (Partially Hydrogenated Soybean Oil, Water, Salt, Milk Powder, Soy Lecithin, Mono & Diglycerides, Potassium Sorbate, Beta Carotene For Color, Artificial Flavor, Vitamin A Palmitate), Vegetable Oil Blend ([Soybean, Palm & Olive Oils], Water, Salt, Milk, Mono & Diglycerides, Soy Lecithin, Sodium Benzoate, Natural & Artificial Flavors, Vitamin A Palmitate, Beta Carotene For Color), Unsalted Butter, Pasteurized Whole Eggs, Brown Sugar, Invert Sugar, Salt, All Natural Lemon Oil, Baking Soda contains: Eggs, Milk, Soy, Wheat).",
+          "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": null,
+          "name": "Brookies",
+          "calories_kcal": 156.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 20.0,
+          "fat_g": 8.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian",
+            "Disclaimer"
+          ],
+          "ingredients": "Light Brown Sugar (sugar, molasses), Eggs (Whole eggs, citric acid, 0.15% water as citric acid carrier.), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Unsalted Butter (Pasterized cream, natural flavorings.), Chocolate Chips (sugar, chocolate liquor, cocoa butter, butterfat (milk), soy lecithin, and vanilla), Powdered Sugar (sugar, cornstarch), Bittersweet Chocolate (Unsweetened chocolate, sugar, cocoa butter, soy lecithin, natural vanilla flavor, milk.), Milk Chocolate (Semi-finished milk and cocoa product - milk discs. Sugar, vegetable fats (palm kernel), skimmed milk powder (19.5%), fat reduced cocoa powder (4%), concentrated butter, emulsifier (lecithins), natural vanilla flavouring. *May contain nuts.), Cocoa Powder (Cocoa powder.), Chocolate Liquor Pieces (unsweetened chocolate processed with alkali), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.).",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": null,
+          "name": "Dirty Chai Cupcake",
+          "calories_kcal": 291.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 33.0,
+          "fat_g": 17.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Soy",
+            "Coconut",
+            "Corn",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Light Brown Sugar (sugar, molasses), Canola Oil (Canola Oil), Unsweetened Applesauce (apples, water,  ascorbic acid (vitamin c).), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Soymilk (Water, organic soybeans, cane sugar, contains 1% or less of: gellan gum, locust bean gum, natural flavor, riboflavin (b2), sea salt, tricalcium phosphate, vitamin a palmitate, vitamin b6, vitamin b12, vitamin d2, vitamin e (d-alpha tocopheryl acetate).), Powdered Sugar (sugar, cornstarch), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Granulated Beet Sugar, Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Dark Roast Coffee (Water, Coffee), Ginger (Ginger and citric acid), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Cinnamon (Cinnamon.), Ginger (Ground ginger.), Ground Cardamom, Cloves, Coriander.",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": null,
+          "name": "-Mint Mocha Cupcake",
+          "calories_kcal": 222.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 29.0,
+          "fat_g": 11.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn"
+          ],
+          "ingredients": "Devils Food Cake Mix (sugar, enriched flour bleached (wheat flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid), cocoa processed with alkali, soybean oil, palm oil, egg white, eggs with sodium silicoaluminate, leavening (baking soda, sodium aluminum phosphate, monocalcium phosphate), carob powder, dextrose, modified corn starch, rice starch, propylene glycol mono and diesters, salt, dicalcium phosphate, polyglycerol esters of fatty acids, mono and diglycerides, tetrasodium pyrophosphate, xanthan gum, calcium acetate, guar gum, cellulose gum, polysorbate 80, natural and artificial flavor, red 40, soy flour, nonfat milk.), Water, Powdered Sugar (sugar, cornstarch), Canola Oil (Canola Oil), Unsalted Butter (Pasterized cream, natural flavorings.), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Dark Roast Coffee (Water, Coffee), Cocoa Powder (Cocoa powder.), Brown Sprinkles (sugar, corn starch, partially hydrogenated vegetable oil (cottonseed and/or soybean), cocoa (processed with alkali), soy lecithin, dextrin, confectioner's glaze, natural and artificial flavor, carnauba wax), Light Green Sprinkles (sugar, corn starch, palm oil, artificial colors (fd&c yellow no 6 aluminum lake, titanium dioxide, and mica), citric acid, and potassium sorbate as preservative. may contain: wheat, milk, and egg.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Peppermint Extract (alcohol, water, and oil peppermint).",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": null,
+          "name": "Peach Crumb Bar",
+          "calories_kcal": 159.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 25.0,
+          "fat_g": 6.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian"
+          ],
+          "ingredients": "Peach Slices (Peaches, ascorbic acid, citric acid, natural flavoring.), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Waxy Maize (modified corn starch), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Ginger (Ground ginger.), Cinnamon (Cinnamon.).",
           "category": "dessert",
           "featured": false
         },
@@ -213,18 +311,20 @@
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Diced Chicken",
-          "calories_kcal": 30.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 0.5,
+          "name": "Ham",
+          "calories_kcal": 522.0,
+          "protein_g": 91.0,
+          "carbohydrates_g": 5.0,
+          "fat_g": 16.0,
           "serving_size": {
             "amount": "1",
-            "unit": "oz"
+            "unit": "lbs"
           },
           "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "boneless skinless chicken breast, water, sea salt..",
+          "dietary_icons": [
+            "Corn"
+          ],
+          "ingredients": "ham meat, water, salt, contains 2% or less of modified potato starch, potassium lactate, brown sugar, sugar, dextrose, sodium phosphates, sodium erythorbate, vinegar, corn syrup, sodium diacetate, sodium nitrite..",
           "category": "other",
           "featured": false
         },
@@ -337,24 +437,23 @@
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Minestrone Soup",
-          "calories_kcal": 313.0,
-          "protein_g": 11.0,
-          "carbohydrates_g": 55.0,
-          "fat_g": 6.0,
+          "name": "Garden Vegetable Soup",
+          "calories_kcal": 111.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 15.0,
+          "fat_g": 5.0,
           "serving_size": {
             "amount": "1",
-            "unit": "cup  12 oz"
+            "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Wheat",
             "Corn",
             "Vegan",
             "Vegetarian",
-            "Disclaimer"
+            "Top 9 Free"
           ],
-          "ingredients": "Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomato Sauce (Tomatoes, salt, garlic powder, onion powder, red pepper, extractive of cellery, citric acid.), V8 Vegetable Juice (vegetable juice (water and concentrated juices of tomatoes, carrots, celery, beets, parsley, lettuce, watercress, spinach), salt, vitamin c (ascorbic acid), beta carotene, natural flavoring, citric acid.), Shell Pasta (Durum wheat semolina, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. Manufactured in a facility that uses eggs.), Great Northern Beans (Great northern beans, water, salt, calcium chloride.), Zucchini, Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), White Onion, Carrots, Celery, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Green Pepper, Green Beans, Olive Oil (Extra virgin olive oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Fresh Basil (Basil), Garlic Cloves, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Xanthan Gum (Xanthan Gum), Oregano, Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder).",
+          "ingredients": "Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomato Puree (tomato puree (water, tomato paste), citric acid), Green Beans, White Onion, Yellow Squash, Zucchini, Carrots, Red Pepper, Sweet Corn, Celery, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Xanthan Gum (Xanthan Gum), Garlic Powder (Dehydrated garlic.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
           "category": "side",
           "featured": false
         },
@@ -799,24 +898,25 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Cheese Manicotti",
-          "calories_kcal": 132.0,
-          "protein_g": 8.0,
-          "carbohydrates_g": 12.0,
-          "fat_g": 5.0,
+          "name": "Portabella Mushroom Ravioli Plain",
+          "calories_kcal": 148.0,
+          "protein_g": 6.0,
+          "carbohydrates_g": 22.0,
+          "fat_g": 4.1,
           "serving_size": {
             "amount": "1",
-            "unit": "2.75 oz"
+            "unit": "3 each"
           },
           "allergens": null,
           "dietary_icons": [
             "Dairy",
             "Egg",
             "Wheat",
+            "Soy",
             "Corn",
             "Vegetarian"
           ],
-          "ingredients": "Cheese Manicotti (Filling: ricotta cheese (whey, milk, cream, vinegar, salt), mozzarella cheese (pasteurized milk, nonfat milk, cheese cultures, salt, enzymes), water, parmesan and romano cheese (milk, cheese cultures, salt, enzymes), salt, spices. Pasta: water, enriched durum wheat flour (durum wheat flour, niacin, ferrous sulfate, thiamine mononitrate, riboflavin, folic acid), eggs. Contains: egg, milk, wheat.).",
+          "ingredients": "Portabella Mushroom Ravioli (semolina flour, portabella mushrooms, water, ricotta cheese (pasteurized whey, pasteurized milk, vinegar carrageenan), parmesan cheese (pasteurized part-skim milk, cheese cultures, salt, enzymes), eggs, contains less than 2 % of: bread crumbs (enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], sugar, soybean oil, yeast), mushroom base (baked mushrooms including juices, salt, potato flour, dry whey, unsalted butter [cream, flavorings], sugar, autolyzed yeast extract, flavorings, potassium sorbate, disodium inosinate, disodium guanylate), garlic, dehydrated onion, dehydrated mushroom, porcini mushroom powder, modified food starch, spices, oleoresin carrot (color)), Olive Oil (Extra virgin olive oil).",
           "category": "entree",
           "featured": false
         },
@@ -1108,18 +1208,20 @@
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Diced Chicken",
-          "calories_kcal": 30.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 0.5,
+          "name": "Ham",
+          "calories_kcal": 522.0,
+          "protein_g": 91.0,
+          "carbohydrates_g": 5.0,
+          "fat_g": 16.0,
           "serving_size": {
             "amount": "1",
-            "unit": "oz"
+            "unit": "lbs"
           },
           "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "boneless skinless chicken breast, water, sea salt..",
+          "dietary_icons": [
+            "Corn"
+          ],
+          "ingredients": "ham meat, water, salt, contains 2% or less of modified potato starch, potassium lactate, brown sugar, sugar, dextrose, sodium phosphates, sodium erythorbate, vinegar, corn syrup, sodium diacetate, sodium nitrite..",
           "category": "other",
           "featured": false
         },
@@ -1232,24 +1334,23 @@
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Minestrone Soup",
-          "calories_kcal": 313.0,
-          "protein_g": 11.0,
-          "carbohydrates_g": 55.0,
-          "fat_g": 6.0,
+          "name": "Garden Vegetable Soup",
+          "calories_kcal": 111.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 15.0,
+          "fat_g": 5.0,
           "serving_size": {
             "amount": "1",
-            "unit": "cup  12 oz"
+            "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Wheat",
             "Corn",
             "Vegan",
             "Vegetarian",
-            "Disclaimer"
+            "Top 9 Free"
           ],
-          "ingredients": "Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomato Sauce (Tomatoes, salt, garlic powder, onion powder, red pepper, extractive of cellery, citric acid.), V8 Vegetable Juice (vegetable juice (water and concentrated juices of tomatoes, carrots, celery, beets, parsley, lettuce, watercress, spinach), salt, vitamin c (ascorbic acid), beta carotene, natural flavoring, citric acid.), Shell Pasta (Durum wheat semolina, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. Manufactured in a facility that uses eggs.), Great Northern Beans (Great northern beans, water, salt, calcium chloride.), Zucchini, Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), White Onion, Carrots, Celery, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Green Pepper, Green Beans, Olive Oil (Extra virgin olive oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Fresh Basil (Basil), Garlic Cloves, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Xanthan Gum (Xanthan Gum), Oregano, Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder).",
+          "ingredients": "Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomato Puree (tomato puree (water, tomato paste), citric acid), Green Beans, White Onion, Yellow Squash, Zucchini, Carrots, Red Pepper, Sweet Corn, Celery, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Xanthan Gum (Xanthan Gum), Garlic Powder (Dehydrated garlic.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
           "category": "side",
           "featured": false
         },
@@ -1398,14 +1499,14 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Chocolate Chip Cookie",
+          "name": "Cookie M&M",
           "calories_kcal": 188.0,
           "protein_g": 2.0,
           "carbohydrates_g": 26.0,
           "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
-            "unit": "each"
+            "unit": "1.5 oz"
           },
           "allergens": null,
           "dietary_icons": [
@@ -1418,7 +1519,7 @@
             "Vegetarian",
             "Disclaimer"
           ],
-          "ingredients": "Chocolate Chip Cookie Dough (Sugar, chocolate chips (sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor), enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate, riboflavin, folic acid), shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses, contains less than 2% of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder (sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum) *manufactured on equipment that also processes products containing peanuts/tree nuts.*).",
+          "ingredients": "M&M Choc Chip Cookie Dough (Sugar, enriched wheat flour wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid, chocolate chips sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor, mm'sa candies milk chocolate [sugar, chocolate, skim milk, cocoa butter, lactose, milkfat, soy lecithin, salt, artificial and natural flavors], sugar, cornstarch, less than 1 - corn syrup, dextrin, coloring [includes blue 1 lake, yellow 6, red 40, yellow 5, blue 1, yellow 6 lake, red 40 lake, yellow 5 lake, blue 2 lake, blue 2], carnauba wax, gum acacia, shortening palm oil, wheat flour, margarine palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate, water, molasses, contains less than 2 of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
           "category": "dessert",
           "featured": false
         },
@@ -1444,6 +1545,104 @@
             "Vegetarian"
           ],
           "ingredients": "Lemon White Chocolate Chip Cookie (Sugar, White Chocolate Chips (Sugar, Cocoa Butter, Milk, Soy Lecithin, Vanilla), Wheat Flour (Bleached & Enriched With Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Wheat Flour (Unbleached, Enriched With Thiamine Mononitrate, Riboflavin, Folic Acid), Margarine (Partially Hydrogenated Soybean Oil, Water, Salt, Milk Powder, Soy Lecithin, Mono & Diglycerides, Potassium Sorbate, Beta Carotene For Color, Artificial Flavor, Vitamin A Palmitate), Vegetable Oil Blend ([Soybean, Palm & Olive Oils], Water, Salt, Milk, Mono & Diglycerides, Soy Lecithin, Sodium Benzoate, Natural & Artificial Flavors, Vitamin A Palmitate, Beta Carotene For Color), Unsalted Butter, Pasteurized Whole Eggs, Brown Sugar, Invert Sugar, Salt, All Natural Lemon Oil, Baking Soda contains: Eggs, Milk, Soy, Wheat).",
+          "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "Brookies",
+          "calories_kcal": 156.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 20.0,
+          "fat_g": 8.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian",
+            "Disclaimer"
+          ],
+          "ingredients": "Light Brown Sugar (sugar, molasses), Eggs (Whole eggs, citric acid, 0.15% water as citric acid carrier.), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Unsalted Butter (Pasterized cream, natural flavorings.), Chocolate Chips (sugar, chocolate liquor, cocoa butter, butterfat (milk), soy lecithin, and vanilla), Powdered Sugar (sugar, cornstarch), Bittersweet Chocolate (Unsweetened chocolate, sugar, cocoa butter, soy lecithin, natural vanilla flavor, milk.), Milk Chocolate (Semi-finished milk and cocoa product - milk discs. Sugar, vegetable fats (palm kernel), skimmed milk powder (19.5%), fat reduced cocoa powder (4%), concentrated butter, emulsifier (lecithins), natural vanilla flavouring. *May contain nuts.), Cocoa Powder (Cocoa powder.), Chocolate Liquor Pieces (unsweetened chocolate processed with alkali), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.).",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "Dirty Chai Cupcake",
+          "calories_kcal": 291.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 33.0,
+          "fat_g": 17.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Soy",
+            "Coconut",
+            "Corn",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Light Brown Sugar (sugar, molasses), Canola Oil (Canola Oil), Unsweetened Applesauce (apples, water,  ascorbic acid (vitamin c).), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Soymilk (Water, organic soybeans, cane sugar, contains 1% or less of: gellan gum, locust bean gum, natural flavor, riboflavin (b2), sea salt, tricalcium phosphate, vitamin a palmitate, vitamin b6, vitamin b12, vitamin d2, vitamin e (d-alpha tocopheryl acetate).), Powdered Sugar (sugar, cornstarch), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Granulated Beet Sugar, Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Dark Roast Coffee (Water, Coffee), Ginger (Ginger and citric acid), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Cinnamon (Cinnamon.), Ginger (Ground ginger.), Ground Cardamom, Cloves, Coriander.",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "-Mint Mocha Cupcake",
+          "calories_kcal": 222.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 29.0,
+          "fat_g": 11.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn"
+          ],
+          "ingredients": "Devils Food Cake Mix (sugar, enriched flour bleached (wheat flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid), cocoa processed with alkali, soybean oil, palm oil, egg white, eggs with sodium silicoaluminate, leavening (baking soda, sodium aluminum phosphate, monocalcium phosphate), carob powder, dextrose, modified corn starch, rice starch, propylene glycol mono and diesters, salt, dicalcium phosphate, polyglycerol esters of fatty acids, mono and diglycerides, tetrasodium pyrophosphate, xanthan gum, calcium acetate, guar gum, cellulose gum, polysorbate 80, natural and artificial flavor, red 40, soy flour, nonfat milk.), Water, Powdered Sugar (sugar, cornstarch), Canola Oil (Canola Oil), Unsalted Butter (Pasterized cream, natural flavorings.), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Dark Roast Coffee (Water, Coffee), Cocoa Powder (Cocoa powder.), Brown Sprinkles (sugar, corn starch, partially hydrogenated vegetable oil (cottonseed and/or soybean), cocoa (processed with alkali), soy lecithin, dextrin, confectioner's glaze, natural and artificial flavor, carnauba wax), Light Green Sprinkles (sugar, corn starch, palm oil, artificial colors (fd&c yellow no 6 aluminum lake, titanium dioxide, and mica), citric acid, and potassium sorbate as preservative. may contain: wheat, milk, and egg.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Peppermint Extract (alcohol, water, and oil peppermint).",
+          "category": "",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "Peach Crumb Bar",
+          "calories_kcal": 159.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 25.0,
+          "fat_g": 6.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian"
+          ],
+          "ingredients": "Peach Slices (Peaches, ascorbic acid, citric acid, natural flavoring.), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Waxy Maize (modified corn starch), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Ginger (Ground ginger.), Cinnamon (Cinnamon.).",
           "category": "dessert",
           "featured": false
         },
@@ -1681,11 +1880,11 @@
         {
           "section": "Delicious",
           "station": "Build Your Own",
-          "name": "Lemon Pepper Chicken Salad",
-          "calories_kcal": 245.0,
-          "protein_g": 8.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 23.0,
+          "name": "Tuna Salad",
+          "calories_kcal": 204.0,
+          "protein_g": 11.0,
+          "carbohydrates_g": 2.0,
+          "fat_g": 17.0,
           "serving_size": {
             "amount": "1",
             "unit": "serving"
@@ -1694,9 +1893,11 @@
           "dietary_icons": [
             "Egg",
             "Soy",
-            "Corn"
+            "Fish",
+            "Corn",
+            "Halal"
           ],
-          "ingredients": "Diced Chicken (boneless skinless chicken breast, water, sea salt.), Mayonnaise (Soybean oil, whole eggs, vinegar, water, egg yolks, salt, dextrose, sugar, lemon juice, calcium disodium edta, natural flavors.), Celery, Red Onion, Lemon Pepper Seasoning (salt, black pepper, citric acid, onion, sugar, garlic, calcium stearate, silicon dioxide, and calcium silicate (added to make free flowing), celery seed, lemon oil, and fd&c yellow 5 lake.).",
+          "ingredients": "Tuna (albacore tuna (thunnus alalunga) and sea salt), Mayonnaise (Soybean oil, whole eggs, vinegar, water, egg yolks, salt, dextrose, sugar, lemon juice, calcium disodium edta, natural flavors.), Celery, Sweet Pickle Relish (Cucumbers, high fructose corn syrup, water, vinegar, salt, contains less than 2% of spices (contains mustard and celery seed), calcium chloride, xanthan gum, potassium sorbate (preservative), dehydrated red bell peppers, polysorbate 80, alum, natural flavor, turmeric extract (color).), Yellow Mustard (distilled white vinegar, mustard seed, water, salt, turmeric, natural flavor and spices.), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.).",
           "category": "entree",
           "featured": false
         },
@@ -2348,7 +2549,53 @@
             "Top 9 Free"
           ],
           "ingredients": "White Basmati Rice, Water.",
+          "category": "other",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": "Build Your Own",
+          "name": "Potato Oven Roasted Red Wedges",
+          "calories_kcal": 80.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 13.0,
+          "fat_g": 2.7,
+          "serving_size": {
+            "amount": "1",
+            "unit": "3 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Halal",
+            "Vegan",
+            "Vegetarian",
+            "Top 9 Free"
+          ],
+          "ingredients": "Red Potato, Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Black Pepper (Black pepper.).",
           "category": "side",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": "Build Your Own",
+          "name": "Zucchini & Squash Saute",
+          "calories_kcal": 63.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 4.0,
+          "fat_g": 5.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "4 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Halal",
+            "Vegan",
+            "Vegetarian",
+            "Top 9 Free"
+          ],
+          "ingredients": "Yellow Squash, Zucchini Squash Whole Fresh DCS Farm, Olive Oil (Extra virgin olive oil), Garlic Cloves, Black Pepper (Black pepper.), Kosher Salt (Salt, yellow prussiate of soda.).",
+          "category": "vegetable",
           "featured": false
         },
         {
@@ -2944,28 +3191,6 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Chocolate Zucchini Bread - gcp",
-          "calories_kcal": 182.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 25.0,
-          "fat_g": 9.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "serving"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Corn"
-          ],
-          "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Zucchini Shredded, Vegan Chocolate Chips (Unsweetened chocolate, sugar, cocoa butter.), Canola Oil (Canola Oil), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Soymilk (Water, organic soybeans, cane sugar, contains 1% or less of: gellan gum, locust bean gum, natural flavor, riboflavin (b2), sea salt, tricalcium phosphate, vitamin a palmitate, vitamin b6, vitamin b12, vitamin d2, vitamin e (d-alpha tocopheryl acetate).), Water, Pumpkin (Pumpkin.), Cocoa Powder (Cocoa powder.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Apple Cider Vinegar (Made from the juice of apples, diluted with water to a uniform pickling and table strength of 5% (50 grains) acidity.), Dark Roast Coffee (Water, Coffee), Cinnamon (Cinnamon.), Baking Soda (Sodium bicarbonate.).",
-          "category": "",
-          "featured": false
-        },
-        {
-          "section": "Buckingham Bakery",
-          "station": "Build Your Own",
           "name": "Cookie Lemon White Choc(Veg) 1.5 oz - UM",
           "calories_kcal": 198.0,
           "protein_g": 2.0,
@@ -2991,26 +3216,26 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Assorted Donuts",
-          "calories_kcal": 384.0,
-          "protein_g": 5.0,
-          "carbohydrates_g": 55.0,
-          "fat_g": 17.0,
+          "name": "-Banana Cake w/ Brown Sugar Frost",
+          "calories_kcal": 210.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 31.0,
+          "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
-            "Egg",
             "Wheat",
             "Soy",
+            "Coconut",
             "Corn",
+            "Vegan",
             "Vegetarian"
           ],
-          "ingredients": "Assorted Donuts (Variety Includes: Chocolate Iced Vanilla Cake Donut, Glazed Old Fashioned Sour Cream, Apple Fritter, Glazed, Chocolate Iced Rings, Bavarian Filled Bismark Chocolate Iced, and Vanilla Iced:                                                                                                        Enriched wheat flour (wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid), bleached enriched flour, wheat starch, cornstarch, modified food starch, sugar, dextrose, corn syrup, corn syrup solids, soybean oil (regular, interesterified, hydrogenated), palm oil, corn oil, nonfat dry milk, whey, sour cream solids (cultured sour cream, maltodextrin, cultured buttermilk, cultured skim milk, whey, lactic acid), dried egg yolks, dried eggs, yeast, sodium bicarbonate, sodium acid pyrophosphate, sodium aluminum phosphate, glucono delta-lactone, sodium stearoyl lactylate, mono- and diglycerides, monoglycerides, DATEM, soy lecithin, propylene glycol mono- and diesters of fatty acids, polysorbate 60, cellulose gum, agar agar, natural and artificial flavor, vanilla extract, cocoa (processed with and without alkali), cinnamon, beta carotene (color), titanium dioxide (color), artificial color, dehydrated apples (sulfured), citric acid, phosphoric acid, lactic acid, sodium propionate, potassium sorbate, sodium benzoate, sodium diacetate, alpha tocopherols (as preservative), enzymes, glycerine, calcium carbonate, and aluminum sulfate.                                                                                                          Allergens present: Wheat, Soy, Egg, Milk.).",
-          "category": "other",
+          "ingredients": "Banana, Powdered Sugar (sugar, cornstarch), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Granulated Beet Sugar, Canola Oil (Canola Oil), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Light Brown Sugar (sugar, molasses), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Molasses (Sugarcane molasses.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Cinnamon (Cinnamon.).",
+          "category": "dessert",
           "featured": false
         },
         {
@@ -3127,6 +3352,31 @@
           ],
           "ingredients": "Peach Slices (Peaches, ascorbic acid, citric acid, natural flavoring.), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Waxy Maize (modified corn starch), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Ginger (Ground ginger.), Cinnamon (Cinnamon.).",
           "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "-Chocolate Chip Banana Cake",
+          "calories_kcal": 9815.0,
+          "protein_g": 119.0,
+          "carbohydrates_g": 1244.0,
+          "fat_g": 525.0,
+          "serving_size": {
+            "amount": "0.5",
+            "unit": "sheet cake"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian"
+          ],
+          "ingredients": "Banana, All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Cream Cheese (Pasteurized Milk And Cream, Cheese Culture, Salt, Guar Gum, Carob Bean Gum, Xanthan Gum.), Powdered Sugar (sugar, cornstarch), Semi-Sweet Chocolate Chips (Semi-Sweet Chocolate (Sugar, Chocolate, Cocoa Butter, Milk Fat, Lecithin (Soy), Natural Flavor.), Unsalted Butter (Pasterized cream, natural flavorings.), Sour Cream (Grade A pasteurized skim milk, cream, milk protein concentrate, pectin, enzymes, live active cultures: s. thermophilus, l. bulgaricus, l. acidophilus, bifidus and l. casei), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Canola Oil (Canola Oil), Eggs (Whole eggs, citric acid, 0.15% water as citric acid carrier.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Dark Semi-Sweet Chocolate (Sugar, unsweetened chocolate, cocoa butter, milkfat, soy lecithin, natural vanilla extract.), Extract Vanilla (water, propylene glycol, vanillin, ethyl vanillin and sodium benzoate (preservative)), Baking Soda (Sodium bicarbonate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Cinnamon (Cinnamon.).",
+          "category": "",
           "featured": false
         },
         {
@@ -3540,7 +3790,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-05T00:22:43.988003Z"
+      "source_last_updated": "2026-12-05T21:59:21.494287Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -4525,28 +4775,6 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Chocolate Zucchini Bread - gcp",
-          "calories_kcal": 182.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 25.0,
-          "fat_g": 9.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "serving"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Corn"
-          ],
-          "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Zucchini Shredded, Vegan Chocolate Chips (Unsweetened chocolate, sugar, cocoa butter.), Canola Oil (Canola Oil), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Soymilk (Water, organic soybeans, cane sugar, contains 1% or less of: gellan gum, locust bean gum, natural flavor, riboflavin (b2), sea salt, tricalcium phosphate, vitamin a palmitate, vitamin b6, vitamin b12, vitamin d2, vitamin e (d-alpha tocopheryl acetate).), Water, Pumpkin (Pumpkin.), Cocoa Powder (Cocoa powder.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Apple Cider Vinegar (Made from the juice of apples, diluted with water to a uniform pickling and table strength of 5% (50 grains) acidity.), Dark Roast Coffee (Water, Coffee), Cinnamon (Cinnamon.), Baking Soda (Sodium bicarbonate.).",
-          "category": "",
-          "featured": false
-        },
-        {
-          "section": "Buckingham Bakery",
-          "station": "Build Your Own",
           "name": "Cookie Lemon White Choc(Veg) 1.5 oz - UM",
           "calories_kcal": 198.0,
           "protein_g": 2.0,
@@ -4572,26 +4800,26 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Assorted Donuts",
-          "calories_kcal": 384.0,
-          "protein_g": 5.0,
-          "carbohydrates_g": 55.0,
-          "fat_g": 17.0,
+          "name": "-Banana Cake w/ Brown Sugar Frost",
+          "calories_kcal": 210.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 31.0,
+          "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
-            "Egg",
             "Wheat",
             "Soy",
+            "Coconut",
             "Corn",
+            "Vegan",
             "Vegetarian"
           ],
-          "ingredients": "Assorted Donuts (Variety Includes: Chocolate Iced Vanilla Cake Donut, Glazed Old Fashioned Sour Cream, Apple Fritter, Glazed, Chocolate Iced Rings, Bavarian Filled Bismark Chocolate Iced, and Vanilla Iced:                                                                                                        Enriched wheat flour (wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid), bleached enriched flour, wheat starch, cornstarch, modified food starch, sugar, dextrose, corn syrup, corn syrup solids, soybean oil (regular, interesterified, hydrogenated), palm oil, corn oil, nonfat dry milk, whey, sour cream solids (cultured sour cream, maltodextrin, cultured buttermilk, cultured skim milk, whey, lactic acid), dried egg yolks, dried eggs, yeast, sodium bicarbonate, sodium acid pyrophosphate, sodium aluminum phosphate, glucono delta-lactone, sodium stearoyl lactylate, mono- and diglycerides, monoglycerides, DATEM, soy lecithin, propylene glycol mono- and diesters of fatty acids, polysorbate 60, cellulose gum, agar agar, natural and artificial flavor, vanilla extract, cocoa (processed with and without alkali), cinnamon, beta carotene (color), titanium dioxide (color), artificial color, dehydrated apples (sulfured), citric acid, phosphoric acid, lactic acid, sodium propionate, potassium sorbate, sodium benzoate, sodium diacetate, alpha tocopherols (as preservative), enzymes, glycerine, calcium carbonate, and aluminum sulfate.                                                                                                          Allergens present: Wheat, Soy, Egg, Milk.).",
-          "category": "other",
+          "ingredients": "Banana, Powdered Sugar (sugar, cornstarch), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Granulated Beet Sugar, Canola Oil (Canola Oil), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Light Brown Sugar (sugar, molasses), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Molasses (Sugarcane molasses.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Cinnamon (Cinnamon.).",
+          "category": "dessert",
           "featured": false
         },
         {
@@ -4708,6 +4936,31 @@
           ],
           "ingredients": "Peach Slices (Peaches, ascorbic acid, citric acid, natural flavoring.), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Waxy Maize (modified corn starch), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Ginger (Ground ginger.), Cinnamon (Cinnamon.).",
           "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "-Chocolate Chip Banana Cake",
+          "calories_kcal": 9815.0,
+          "protein_g": 119.0,
+          "carbohydrates_g": 1244.0,
+          "fat_g": 525.0,
+          "serving_size": {
+            "amount": "0.5",
+            "unit": "sheet cake"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian"
+          ],
+          "ingredients": "Banana, All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Cream Cheese (Pasteurized Milk And Cream, Cheese Culture, Salt, Guar Gum, Carob Bean Gum, Xanthan Gum.), Powdered Sugar (sugar, cornstarch), Semi-Sweet Chocolate Chips (Semi-Sweet Chocolate (Sugar, Chocolate, Cocoa Butter, Milk Fat, Lecithin (Soy), Natural Flavor.), Unsalted Butter (Pasterized cream, natural flavorings.), Sour Cream (Grade A pasteurized skim milk, cream, milk protein concentrate, pectin, enzymes, live active cultures: s. thermophilus, l. bulgaricus, l. acidophilus, bifidus and l. casei), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Canola Oil (Canola Oil), Eggs (Whole eggs, citric acid, 0.15% water as citric acid carrier.), Extract Vanilla (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Dark Semi-Sweet Chocolate (Sugar, unsweetened chocolate, cocoa butter, milkfat, soy lecithin, natural vanilla extract.), Extract Vanilla (water, propylene glycol, vanillin, ethyl vanillin and sodium benzoate (preservative)), Baking Soda (Sodium bicarbonate.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Cinnamon (Cinnamon.).",
+          "category": "",
           "featured": false
         },
         {
