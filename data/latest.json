@@ -9,8 +9,8 @@
     "start": "2026-12-06",
     "end": "2026-12-13"
   },
-  "generated_at": "2026-12-06T10:39:44.710485-06:00",
-  "last_successful_update": "2026-12-06T10:39:44.710485-06:00",
+  "generated_at": "2026-12-06T17:17:46.534998-06:00",
+  "last_successful_update": "2026-12-06T17:17:46.534998-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -639,20 +639,24 @@
         {
           "section": "Fired Up",
           "station": "Build Your Own",
-          "name": "Yellow Saffron Rice",
-          "calories_kcal": 19.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 4.0,
-          "fat_g": 0.0,
+          "name": "Thai Style Red Quinoa & Vegetables",
+          "calories_kcal": 125.0,
+          "protein_g": 4.0,
+          "carbohydrates_g": 18.0,
+          "fat_g": 4.2,
           "serving_size": {
-            "amount": "2",
-            "unit": "oz"
+            "amount": "1",
+            "unit": "4 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Top 9 Free"
+            "Soy",
+            "Corn",
+            "Halal",
+            "Vegan",
+            "Vegetarian"
           ],
-          "ingredients": "Water, White Basmati Rice, Saffron Threads, Kosher Salt (Salt, yellow prussiate of soda.), Turmeric.",
+          "ingredients": "Thai Style Red Quinoa & Vegetable Blend (Cooked brown rice, shelled edamame, carrots, red bell pepper, cooked red quinoa, canola oil, contains 2% or less of brown sugar, dextrose, garlic powder, green onion, lemongrass powder, natural flavor, onion powder, parsley, salt, spices, sugar, turmeric (for spice and color). Contains soy.).",
           "category": "side",
           "featured": false
         },
@@ -5340,23 +5344,18 @@
         {
           "section": "Carson's 1849:  Available Between 11am-2pm",
           "station": null,
-          "name": "Roasted Baby Carrots",
-          "calories_kcal": 114.0,
+          "name": "Riviera Vegetable Blend",
+          "calories_kcal": 41.0,
           "protein_g": 1.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 9.0,
+          "carbohydrates_g": 8.0,
+          "fat_g": 0.0,
           "serving_size": {
             "amount": "1",
             "unit": "4 oz"
           },
           "allergens": null,
-          "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
-          ],
-          "ingredients": "Baby Carrots, Olive Oil (Extra virgin olive oil), Granulated Beet Sugar, Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Thyme.",
+          "dietary_icons": [],
+          "ingredients": "Green Bean, Wax Bean, Carrot Veg Blend (whole green beans, whole wax beans, and whole baby carrots).",
           "category": "side",
           "featured": false
         },
@@ -6611,7 +6610,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-01T03:31:02.932921Z"
+      "source_last_updated": "2026-12-06T19:31:39.908169Z"
     },
     {
       "location": "Carson's Market",
@@ -6628,7 +6627,7 @@
       "reason": "Nutrislice Lunch schedule marks location closed on this weekday",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-01T03:31:02.932921Z"
+      "source_last_updated": "2026-12-06T19:31:39.908169Z"
     },
     {
       "location": "Carson's Market",
@@ -6645,7 +6644,7 @@
       "reason": "Nutrislice Lunch schedule marks location closed on this weekday",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-01T03:31:02.932921Z"
+      "source_last_updated": "2026-12-06T19:31:39.908169Z"
     },
     {
       "location": "Carson's Market",
@@ -6969,44 +6968,46 @@
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Chicken Chili",
-          "calories_kcal": 277.0,
-          "protein_g": 19.0,
-          "carbohydrates_g": 27.0,
-          "fat_g": 10.0,
+          "name": "Beef Chili",
+          "calories_kcal": 300.0,
+          "protein_g": 18.0,
+          "carbohydrates_g": 16.0,
+          "fat_g": 14.0,
           "serving_size": {
             "amount": "1",
-            "unit": "cup  12 oz"
+            "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
             "Corn",
             "Top 9 Free"
           ],
-          "ingredients": "Chicken Tinga (chicken breast with rib meat, dark chicken meat, concentrated crushed tomatoes, water, onions, green anaheim peppers, contains 2% or less of cornstarch, dried chicken stock, garlic, salt, smoked paprika, smoked chipotle chili pepper powder, olive oil, sunflower lecithin, spices, flavoring), White Onion, Great Northern Beans (Great northern beans, water, salt, calcium chloride.), Water, Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), Fire Roasted Tomatoes (vine-ripened unpeeled diced tomatoes, tomato juice, less than 2% of: salt, calcium chloride, citric acid), Green Chile Peppers (green chile peppers, water, salt, citric acid, calcium chloride.), Tomatillos (Whole green tomatoes, water, citric acid, sugar and calcium chloride.), Jalapeno Peppers, Canola Oil (Canola Oil), Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Garlic Cloves, Fresh Cilantro, Chipotle Peppers in Adobo Sauce (Chipotle peppers, tomato puree, onions, vinegar, canola oil, sugar, salt, paprika, garlic.), Kosher Salt (Salt, yellow prussiate of soda.), Chili Powder (chili pepper, spices, salt, silicon dioxide (added to make free flowing), and garlic), Cumin (Cumin.).",
+          "ingredients": "Ground Beef (Ground beef), Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), White Onion, Water, Chili Beans (Pinto beans, water, contains less than 2% of: salt, modified corn starch, tomato paste, spices, corn oil, sugar, garlic powder, onion powder, and extractive of paprika.), Kidney Beans (prepared dark red kidney beans, water, sugar, salt, calcium chloride firming agent, disodium edta.), Tomato Sauce (Tomatoes, salt, garlic powder, onion powder, red pepper, extractive of cellery, citric acid.), Green Pepper, Beef Stock (beef stock, salt, yeast extract, sugar, natural flavors, beef fat, beef extract, caramel color, xanthan gum), Chili Powder (chili pepper, spices, salt, silicon dioxide (added to make free flowing), and garlic), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Guajillo Chile Powder (dried guajillo chiles), Cumin (Cumin.), Paprika (paprika and silicon dioxide (added to make free flowing).).",
           "category": "side",
           "featured": false
         },
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Garden Vegetable Soup",
-          "calories_kcal": 111.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 15.0,
-          "fat_g": 5.0,
+          "name": "Three Bean Chili",
+          "calories_kcal": 232.0,
+          "protein_g": 10.0,
+          "carbohydrates_g": 30.0,
+          "fat_g": 4.1,
           "serving_size": {
             "amount": "1",
-            "unit": "cup  12 oz"
+            "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Soy",
             "Corn",
+            "Halal",
             "Vegan",
             "Vegetarian",
             "Top 9 Free"
           ],
-          "ingredients": "Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomato Puree (tomato puree (water, tomato paste), citric acid), Green Beans, White Onion, Yellow Squash, Zucchini, Carrots, Red Pepper, Sweet Corn, Celery, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Xanthan Gum (Xanthan Gum), Garlic Powder (Dehydrated garlic.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
+          "ingredients": "Black Beans (prepared black beans, water, salt, and calcium chloride.), Kidney Beans (prepared dark red kidney beans, water, sugar, salt, calcium chloride firming agent, disodium edta.), Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Chili Beans (Pinto beans, water, contains less than 2% of: salt, modified corn starch, tomato paste, spices, corn oil, sugar, garlic powder, onion powder, and extractive of paprika.), Green Pepper, Red Pepper, Red Onion, Jalapeno Peppers, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Garlic Cloves, Olive Oil (Extra virgin olive oil), Ancho Chili Sauce (Roasted Pepper Puree, Corn Oil, Onion Puree, Maltodextrin, Sugar, Water, Salt, Chili, Ancho and Chipotle Powder, Palm Oil, Olive Oil, Spices, Dried Onions, 2% or Less of Modified Cornstarch, Garlic, Yeast Extract, Citric Acid), Fresh Lime Juice (100-percent mild lime juice), Guajillo Chile Powder (dried guajillo chiles), Kosher Salt (Salt, yellow prussiate of soda.), Smoked Paprika (paprika), Fresh Cilantro, Cumin (Cumin.), Xanthan Gum (Xanthan Gum), Oregano (Dried ground oregano).",
           "category": "side",
           "featured": false
         },
@@ -7563,11 +7564,11 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Homemade Alfredo Sauce",
-          "calories_kcal": 146.0,
-          "protein_g": 4.0,
-          "carbohydrates_g": 5.0,
-          "fat_g": 12.0,
+          "name": "Sun Dried Tomato Mushroom Sauce",
+          "calories_kcal": 282.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 6.0,
+          "fat_g": 27.0,
           "serving_size": {
             "amount": "1",
             "unit": "3 oz"
@@ -7578,7 +7579,7 @@
             "Corn",
             "Vegetarian"
           ],
-          "ingredients": "Whole Cooking Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Fresh Shredded Parmesan Cheese (Pasteurized skim milk, cheese culture, salt, enzymes, powdered cellulose added to prevent caking), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Waxy Maize (modified corn starch), Unsalted Butter (Pasterized cream, natural flavorings.), Shredded Asiago Cheese (pasteurized cow's milk, cheese cultures, salt, enzymes, powdered cellulose.), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, White Pepper (White pepper), Nutmeg (Nutmeg.).",
+          "ingredients": "Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Chardonnay, Butter (pasterized cream (milk), salt), French Herb Boursin Cheese (pasteurized cultured milk and cream, garlic, salt, white pepper, parsley, chives.), Mushrooms, Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Sun Dried Tomato Strips (Sun dried tomatoes, sulfur dioxide (for color retention), ascorbic acid, salt.), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
           "category": "condiment",
           "featured": false
         },
@@ -12431,44 +12432,46 @@
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Chicken Chili",
-          "calories_kcal": 277.0,
-          "protein_g": 19.0,
-          "carbohydrates_g": 27.0,
-          "fat_g": 10.0,
+          "name": "Beef Chili",
+          "calories_kcal": 300.0,
+          "protein_g": 18.0,
+          "carbohydrates_g": 16.0,
+          "fat_g": 14.0,
           "serving_size": {
             "amount": "1",
-            "unit": "cup  12 oz"
+            "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
             "Corn",
             "Top 9 Free"
           ],
-          "ingredients": "Chicken Tinga (chicken breast with rib meat, dark chicken meat, concentrated crushed tomatoes, water, onions, green anaheim peppers, contains 2% or less of cornstarch, dried chicken stock, garlic, salt, smoked paprika, smoked chipotle chili pepper powder, olive oil, sunflower lecithin, spices, flavoring), White Onion, Great Northern Beans (Great northern beans, water, salt, calcium chloride.), Water, Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), Fire Roasted Tomatoes (vine-ripened unpeeled diced tomatoes, tomato juice, less than 2% of: salt, calcium chloride, citric acid), Green Chile Peppers (green chile peppers, water, salt, citric acid, calcium chloride.), Tomatillos (Whole green tomatoes, water, citric acid, sugar and calcium chloride.), Jalapeno Peppers, Canola Oil (Canola Oil), Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Garlic Cloves, Fresh Cilantro, Chipotle Peppers in Adobo Sauce (Chipotle peppers, tomato puree, onions, vinegar, canola oil, sugar, salt, paprika, garlic.), Kosher Salt (Salt, yellow prussiate of soda.), Chili Powder (chili pepper, spices, salt, silicon dioxide (added to make free flowing), and garlic), Cumin (Cumin.).",
+          "ingredients": "Ground Beef (Ground beef), Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), White Onion, Water, Chili Beans (Pinto beans, water, contains less than 2% of: salt, modified corn starch, tomato paste, spices, corn oil, sugar, garlic powder, onion powder, and extractive of paprika.), Kidney Beans (prepared dark red kidney beans, water, sugar, salt, calcium chloride firming agent, disodium edta.), Tomato Sauce (Tomatoes, salt, garlic powder, onion powder, red pepper, extractive of cellery, citric acid.), Green Pepper, Beef Stock (beef stock, salt, yeast extract, sugar, natural flavors, beef fat, beef extract, caramel color, xanthan gum), Chili Powder (chili pepper, spices, salt, silicon dioxide (added to make free flowing), and garlic), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Guajillo Chile Powder (dried guajillo chiles), Cumin (Cumin.), Paprika (paprika and silicon dioxide (added to make free flowing).).",
           "category": "side",
           "featured": false
         },
         {
           "section": "Great Greens",
           "station": null,
-          "name": "Garden Vegetable Soup",
-          "calories_kcal": 111.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 15.0,
-          "fat_g": 5.0,
+          "name": "Three Bean Chili",
+          "calories_kcal": 232.0,
+          "protein_g": 10.0,
+          "carbohydrates_g": 30.0,
+          "fat_g": 4.1,
           "serving_size": {
             "amount": "1",
-            "unit": "cup  12 oz"
+            "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Soy",
             "Corn",
+            "Halal",
             "Vegan",
             "Vegetarian",
             "Top 9 Free"
           ],
-          "ingredients": "Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomato Puree (tomato puree (water, tomato paste), citric acid), Green Beans, White Onion, Yellow Squash, Zucchini, Carrots, Red Pepper, Sweet Corn, Celery, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Canola Oil (Canola Oil), Black Pepper (Black pepper.), Xanthan Gum (Xanthan Gum), Garlic Powder (Dehydrated garlic.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
+          "ingredients": "Black Beans (prepared black beans, water, salt, and calcium chloride.), Kidney Beans (prepared dark red kidney beans, water, sugar, salt, calcium chloride firming agent, disodium edta.), Water, Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Chili Beans (Pinto beans, water, contains less than 2% of: salt, modified corn starch, tomato paste, spices, corn oil, sugar, garlic powder, onion powder, and extractive of paprika.), Green Pepper, Red Pepper, Red Onion, Jalapeno Peppers, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Garlic Cloves, Olive Oil (Extra virgin olive oil), Ancho Chili Sauce (Roasted Pepper Puree, Corn Oil, Onion Puree, Maltodextrin, Sugar, Water, Salt, Chili, Ancho and Chipotle Powder, Palm Oil, Olive Oil, Spices, Dried Onions, 2% or Less of Modified Cornstarch, Garlic, Yeast Extract, Citric Acid), Fresh Lime Juice (100-percent mild lime juice), Guajillo Chile Powder (dried guajillo chiles), Kosher Salt (Salt, yellow prussiate of soda.), Smoked Paprika (paprika), Fresh Cilantro, Cumin (Cumin.), Xanthan Gum (Xanthan Gum), Oregano (Dried ground oregano).",
           "category": "side",
           "featured": false
         },
@@ -12805,21 +12808,21 @@
         {
           "section": "1849",
           "station": "Build Your Own",
-          "name": "Pork Sausage Links",
-          "calories_kcal": 200.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 20.0,
+          "name": "Pork Sausage Patty",
+          "calories_kcal": 230.0,
+          "protein_g": 7.0,
+          "carbohydrates_g": 1.0,
+          "fat_g": 22.0,
           "serving_size": {
             "amount": "1",
-            "unit": "2 each"
+            "unit": "1"
           },
           "allergens": null,
           "dietary_icons": [
             "Corn",
             "Top 9 Free"
           ],
-          "ingredients": "Pork Sausage Links (pork, water, salt, spices, dextrose, sugar).",
+          "ingredients": "Pork Sausage Patty (Pork, water, salt, spices, dextrose, sugar.).",
           "category": "side",
           "featured": false
         },
@@ -13164,11 +13167,11 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Homemade Alfredo Sauce",
-          "calories_kcal": 146.0,
-          "protein_g": 4.0,
-          "carbohydrates_g": 5.0,
-          "fat_g": 12.0,
+          "name": "Sun Dried Tomato Mushroom Sauce",
+          "calories_kcal": 282.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 6.0,
+          "fat_g": 27.0,
           "serving_size": {
             "amount": "1",
             "unit": "3 oz"
@@ -13179,7 +13182,7 @@
             "Corn",
             "Vegetarian"
           ],
-          "ingredients": "Whole Cooking Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Fresh Shredded Parmesan Cheese (Pasteurized skim milk, cheese culture, salt, enzymes, powdered cellulose added to prevent caking), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Waxy Maize (modified corn starch), Unsalted Butter (Pasterized cream, natural flavorings.), Shredded Asiago Cheese (pasteurized cow's milk, cheese cultures, salt, enzymes, powdered cellulose.), Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, White Pepper (White pepper), Nutmeg (Nutmeg.).",
+          "ingredients": "Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Chardonnay, Butter (pasterized cream (milk), salt), French Herb Boursin Cheese (pasteurized cultured milk and cream, garlic, salt, white pepper, parsley, chives.), Mushrooms, Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Sun Dried Tomato Strips (Sun dried tomatoes, sulfur dioxide (for color retention), ascorbic acid, salt.), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
           "category": "condiment",
           "featured": false
         },
@@ -13613,11 +13616,11 @@
         {
           "section": "Gordon Que Rico",
           "station": null,
-          "name": "Pork Carnita",
-          "calories_kcal": 81.0,
-          "protein_g": 11.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 4.1,
+          "name": "Chicken Tinga",
+          "calories_kcal": 67.0,
+          "protein_g": 7.0,
+          "carbohydrates_g": 2.0,
+          "fat_g": 3.0,
           "serving_size": {
             "amount": "1",
             "unit": "2 oz"
@@ -13627,7 +13630,7 @@
             "Corn",
             "Top 9 Free"
           ],
-          "ingredients": "Pork Carnita (pork marinated up to 10% solution: water, salt, orange juice concentrate, sodium phosphates. rubbed with flavoring, caramel color (added prior to cooking), paprika (for color).).",
+          "ingredients": "Chicken Tinga (chicken breast with rib meat, dark chicken meat, concentrated crushed tomatoes, water, onions, green anaheim peppers, contains 2% or less of cornstarch, dried chicken stock, garlic, salt, smoked paprika, smoked chipotle chili pepper powder, olive oil, sunflower lecithin, spices, flavoring).",
           "category": "other",
           "featured": false
         },
@@ -13699,23 +13702,23 @@
         {
           "section": "King's Hawaiian",
           "station": "Build Your Own",
-          "name": "Seasoned Curly Fries",
-          "calories_kcal": 189.0,
+          "name": "Crinkle Cut French Fries",
+          "calories_kcal": 151.0,
           "protein_g": 1.0,
-          "carbohydrates_g": 21.0,
-          "fat_g": 11.0,
+          "carbohydrates_g": 17.0,
+          "fat_g": 8.0,
           "serving_size": {
             "amount": "1",
             "unit": "3 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Wheat",
             "Soy",
             "Corn",
+            "Halal",
             "Vegan"
           ],
-          "ingredients": "Seasoned French Fries (Potatoes, vegetable oil soybean, canola, cottonseed, and/or sunflower, enriched flour bleached wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid, contains less than 2 of cellulose gum, color paprika oleoresin, turmeric oleoresin, degermed yellow corn meal, dextrose, food starch-modified, garlic powder, onion powder, rice flour, salt, spices, disodium dihydrogen pyrophosphate to maintain natural color), Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
+          "ingredients": "Fries (Potatoes, Vegetable Oil (Soybean, Canola, And/Or Cottonseed Oils), Contains Less Than 2% Of, Dextrose, Disodium Dihydrogen Pyrophosphate (To Maintain Natural Color).), Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
           "category": "side",
           "featured": false
         },
@@ -14182,25 +14185,25 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Oatmeal Raisin Cookie",
-          "calories_kcal": 178.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 26.0,
-          "fat_g": 7.0,
+          "name": "-Banana Cake w/ Brown Sugar Frost",
+          "calories_kcal": 210.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 31.0,
+          "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
-            "Egg",
             "Wheat",
             "Soy",
-            "Vegetarian",
-            "Disclaimer"
+            "Coconut",
+            "Corn",
+            "Vegan",
+            "Vegetarian"
           ],
-          "ingredients": "Oatmeal Raisin Cookie Dough (Sugar, raisins, enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate,riboflavin, folic acid), oats, shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin,sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses,contains less than 2% of baking soda,eggs, natural flavors, salt, soy lecithin, spices *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
+          "ingredients": "Banana, Powdered Sugar (sugar, cornstarch), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Granulated Beet Sugar, Canola Oil (Canola Oil), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Light Brown Sugar (sugar, molasses), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Molasses (Sugarcane molasses.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Cinnamon (Cinnamon.).",
           "category": "dessert",
           "featured": false
         },
@@ -14348,23 +14351,19 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Balsamic Glazed Green Beans",
-          "calories_kcal": 69.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 2.8,
+          "name": "C - Steamed Broccoli",
+          "calories_kcal": null,
+          "protein_g": 6.0,
+          "carbohydrates_g": null,
+          "fat_g": 1.0,
           "serving_size": {
             "amount": "1",
-            "unit": "4 oz"
+            "unit": "cups"
           },
           "allergens": null,
-          "dietary_icons": [
-            "Corn",
-            "Vegan",
-            "Top 9 Free"
-          ],
-          "ingredients": "Whole Green Beans (Green Beans), Sliced Red Onion, Balsamic Vinegar (Wine vinegar (sulfites), concentrated grape must, caramel color.), Olive Oil (Extra virgin olive oil), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Granulated Beet Sugar, Black Pepper (Black pepper.).",
-          "category": "side",
+          "dietary_icons": [],
+          "ingredients": "Broccoli Florets.",
+          "category": "",
           "featured": false
         },
         {
@@ -20230,20 +20229,21 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Chicken Drumstick Mango Habanero",
-          "calories_kcal": 295.0,
-          "protein_g": 22.0,
+          "name": "Huli Huli Chicken",
+          "calories_kcal": 167.0,
+          "protein_g": 23.0,
           "carbohydrates_g": 10.0,
-          "fat_g": 18.0,
+          "fat_g": 2.5,
           "serving_size": {
             "amount": "1",
-            "unit": "each"
+            "unit": "5 oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Soy",
             "Corn"
           ],
-          "ingredients": "Chicken Drumsticks (Chicken.), Mango Habanero Sauce (high fructose corn syrup, water, vinegar, mango puree, orange juice concentrate, modified food starch, contains less than 2% of: salt, aged cayenne pepper, chipotle in adobo (water, chipotle peppers, tomato paste, vinegar, salt, oleoresin paprika, natural flavor, oleoresin capsicum), habanero pepper, spices, red bell pepper, garlic, chili de arbol pepper, natural flavor, potassium sorbate and sodium benzoate as preservatives, paprika (color), xanthan gum, sodium metabisulfite.).",
+          "ingredients": "Chicken Breast (Uncooked Natural Chicken Breast Filets With Rib Meat. Enhanced With Up To 15% Water And Sea Salt - Ice Glazed 4 Oz Portions), Gluten Free Soy Sauce (Water, soybean, rice, salt.), Ketchup (Tomato concentrate, high fructose corn syrup, distilled vinegar, corn syrup, salt, less than 2% of: spice, onion powder, natural flavors.), Light Brown Sugar (sugar, molasses), 100% Pineapple Juice (pineapple juice, ascorbic acid (vitamin c), vitamin e, and vitamin a), Gold Sherry (Grapes (Palomino, Mission, Standard Black, Grenache), Neutral Grape Spirits,), Ginger (Ginger and citric acid), Garlic Cloves.",
           "category": "entree",
           "featured": false
         },
@@ -20502,11 +20502,11 @@
         {
           "section": "Gordon Que Rico",
           "station": null,
-          "name": "Pork Carnita",
-          "calories_kcal": 81.0,
-          "protein_g": 11.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 4.1,
+          "name": "Chicken Tinga",
+          "calories_kcal": 67.0,
+          "protein_g": 7.0,
+          "carbohydrates_g": 2.0,
+          "fat_g": 3.0,
           "serving_size": {
             "amount": "1",
             "unit": "2 oz"
@@ -20516,7 +20516,7 @@
             "Corn",
             "Top 9 Free"
           ],
-          "ingredients": "Pork Carnita (pork marinated up to 10% solution: water, salt, orange juice concentrate, sodium phosphates. rubbed with flavoring, caramel color (added prior to cooking), paprika (for color).).",
+          "ingredients": "Chicken Tinga (chicken breast with rib meat, dark chicken meat, concentrated crushed tomatoes, water, onions, green anaheim peppers, contains 2% or less of cornstarch, dried chicken stock, garlic, salt, smoked paprika, smoked chipotle chili pepper powder, olive oil, sunflower lecithin, spices, flavoring).",
           "category": "other",
           "featured": false
         },
@@ -21200,25 +21200,25 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Oatmeal Raisin Cookie",
-          "calories_kcal": 178.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 26.0,
-          "fat_g": 7.0,
+          "name": "-Banana Cake w/ Brown Sugar Frost",
+          "calories_kcal": 210.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 31.0,
+          "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
-            "Egg",
             "Wheat",
             "Soy",
-            "Vegetarian",
-            "Disclaimer"
+            "Coconut",
+            "Corn",
+            "Vegan",
+            "Vegetarian"
           ],
-          "ingredients": "Oatmeal Raisin Cookie Dough (Sugar, raisins, enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate,riboflavin, folic acid), oats, shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin,sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses,contains less than 2% of baking soda,eggs, natural flavors, salt, soy lecithin, spices *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
+          "ingredients": "Banana, Powdered Sugar (sugar, cornstarch), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Granulated Beet Sugar, Canola Oil (Canola Oil), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Light Brown Sugar (sugar, molasses), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Vegetable Shortening (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, Tbhq And Citric Acid Antioxidants.), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Molasses (Sugarcane molasses.), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.), Baking Powder (Corn starch, sodium bicarbonate, sodium aluminum sulfate, monocalcium phosphate.), Cinnamon (Cinnamon.).",
           "category": "dessert",
           "featured": false
         },
@@ -21293,23 +21293,23 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Balsamic Glazed Green Beans",
-          "calories_kcal": 69.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 2.8,
+          "name": "Broccoli",
+          "calories_kcal": 35.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 7.0,
+          "fat_g": 0.4,
           "serving_size": {
             "amount": "1",
-            "unit": "4 oz"
+            "unit": "0.5 cup"
           },
           "allergens": null,
           "dietary_icons": [
-            "Corn",
             "Vegan",
+            "Vegetarian",
             "Top 9 Free"
           ],
-          "ingredients": "Whole Green Beans (Green Beans), Sliced Red Onion, Balsamic Vinegar (Wine vinegar (sulfites), concentrated grape must, caramel color.), Olive Oil (Extra virgin olive oil), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Granulated Beet Sugar, Black Pepper (Black pepper.).",
-          "category": "side",
+          "ingredients": "Broccoli Florets.",
+          "category": "other",
           "featured": false
         },
         {
@@ -21655,7 +21655,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-06T16:09:27.734720Z"
+      "source_last_updated": "2026-12-06T21:14:37.152443Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -21672,7 +21672,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-06T16:09:27.734720Z"
+      "source_last_updated": "2026-12-06T21:14:37.152443Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -21689,7 +21689,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-06T16:09:27.734720Z"
+      "source_last_updated": "2026-12-06T21:14:37.152443Z"
     },
     {
       "location": "Gordon Avenue Market",
@@ -25380,11 +25380,11 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Chicken Honey Lime w/ rice",
-          "calories_kcal": 431.0,
-          "protein_g": 25.0,
-          "carbohydrates_g": 55.0,
-          "fat_g": 12.0,
+          "name": "BBQ Chicken Breast",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
             "unit": "10.2 oz"
@@ -25392,9 +25392,9 @@
           "allergens": null,
           "dietary_icons": [
             "Corn",
-            "Halal"
+            "Top 9 Free"
           ],
-          "ingredients": "Chicken Breast (Uncooked Natural Chicken Breast Filets With Rib Meat. Enhanced With Up To 15% Water And Sea Salt - Ice Glazed 4 Oz Portions), Water, Honey (Honey), Parboiled Long Grain White Rice (long grain parboiled rice enriched with iron (ferric phosphate), niacin, thiamine mononitrate and folic acid), Fresh Lime Juice (100-percent mild lime juice), Canola Oil (Canola Oil), Yellow Mustard (distilled white vinegar, mustard seed, water, salt, turmeric, natural flavor and spices.), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Sage (Sage.).",
+          "ingredients": "Chicken Breast (Uncooked Natural Chicken Breast Filets With Rib Meat. Enhanced With Up To 15% Water And Sea Salt - Ice Glazed 4 Oz Portions), Sweet Baby Ray's BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch, Contains Less Than 2% of Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spice, Caramel Color, Molasses, Sodium Benzoate (Preservative), Garlic,* Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed. *Dried), Fresh Lime Juice (100-percent mild lime juice), Olive Oil (Extra virgin olive oil), Black Pepper (Black pepper.), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.).",
           "category": "entree",
           "featured": false
         },
@@ -26570,7 +26570,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
@@ -27916,7 +27916,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
@@ -29224,7 +29224,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
@@ -30547,7 +30547,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
@@ -31852,7 +31852,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
@@ -31869,7 +31869,7 @@
       "reason": "Nutrislice returned the requested date but no menu items",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
@@ -31886,7 +31886,7 @@
       "reason": "Nutrislice Dinner schedule marks location closed on this weekday",
       "stations": [],
       "items": [],
-      "source_last_updated": "2026-12-04T00:44:52.079456Z"
+      "source_last_updated": "2026-12-06T21:48:17.919656Z"
     },
     {
       "location": "Rheta's Market",
