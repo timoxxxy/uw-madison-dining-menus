@@ -9,8 +9,8 @@
     "start": "2026-12-07",
     "end": "2026-12-14"
   },
-  "generated_at": "2026-12-07T10:56:47.933933-06:00",
-  "last_successful_update": "2026-12-07T10:56:47.933933-06:00",
+  "generated_at": "2026-12-07T17:30:15.183275-06:00",
+  "last_successful_update": "2026-12-07T17:30:15.183275-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -1640,24 +1640,22 @@
         {
           "section": "Fired Up",
           "station": "Build Your Own",
-          "name": "Crispy Buffalo Chicken Sandwich",
-          "calories_kcal": 454.0,
-          "protein_g": 29.0,
-          "carbohydrates_g": 47.0,
-          "fat_g": 18.0,
+          "name": "Chicken Tenders Breaded",
+          "calories_kcal": 211.0,
+          "protein_g": 17.0,
+          "carbohydrates_g": 21.0,
+          "fat_g": 8.0,
           "serving_size": {
             "amount": "1",
-            "unit": "9.6 oz"
+            "unit": "2 pc"
           },
           "allergens": null,
           "dietary_icons": [
-            "Dairy",
             "Egg",
-            "Wheat",
             "Soy",
             "Corn"
           ],
-          "ingredients": "Breaded Chicken Fillet (Boneless Skinless Chicken Breast with Rib Meat, Water, Seasoning (Salt, Yeast Extract, Chicken Broth, Garlic Powder, Onion Powder, Sugar, Natural Flavors, Not More Than 2% Silicon Dioxide Added to Prevent Caking), Modified Food Starch, Sodium Phosphates. Breaded With:, Bleached Wheat Flour, Modified Wheat Starch, Salt, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Spices (Including Celery Seed), Yeast Extract, Yellow, Corn Flour, Soybean Oil (As A Processing Aid), Yeast, Extractives of Turmeric and Paprika, Natural Flavor, Sugar., Battered With: Water, Wheat Flour, Modified Corn Starch, Sugar, Salt, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate), Yeast Extract, Spices (Including Celery Seed), Yellow Corn Flour, Soybean Oil (As A Processing Aid), Extractives of Turmeric and Paprika, Natural Flavor., Predusted With: Wheat Flour, Yellow Corn Flour, Yeast Extract, Garlic Rowder, Wheat Gluten, Onion Powder, Soybean Oil (As A Processing Aid), Natural Flavor. Breading Set in Vegetable Oil.), Hamburger Bun (Enriched Flour (Wheat, Malted Barley, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Yeast, Soybean Oil, Contains less than 2% of each of the following: Wheat Gluten, Salt, Monoglycerides, Ascorbic Acid, Enriched Wheat Flour {Wheat Flour, Niacin, Reduced Iron. Thiamine Mononitrate, Riboflavin, Folic Acid), Calcium Peroxide, Enzymes, Calcium Propionate (preservative). Topping: Water. Vegetable Protein (Pea), Dextrose, Maltodextrin, Modified Food Starch Contains: Wheat), Frank's Buffalo Wing Sauce (distilled vinegar, aged cayenne red peppers, salt, water, canola oil, paprika, xanthan gum, sodium benzoate, natural butter type flavor and garlic powder.), Provolone Cheese (pasteurized milk, cheese cultures, salt, enzymes), Celery, Red Onion, Roma Tomatoes, Homestyle Ranch Dressing (soybean oil, water, cultured buttermilk, egg yolk, distilled vinegar, contains less than 2% of salt, monosodium glutamate, modified corn starch, buttermilk solids, sugar, dried garlic, xanthan gum, spice, citric acid, dried onion, sorbic acid (preservative), calcium disodium edta (to protect flavor), milk, natural flavor, egg whites.), Black Pepper (Black pepper.), Kosher Salt (Salt, yellow prussiate of soda.).",
+          "ingredients": "Chicken Tenders (Containing up to a 17% solution of: Water, salt, rice flour, vinegar powder, lemon juice concentrate. Battered and breaded with: Rice flour, water, tapioca starch, corn starch, salt, whole grain yellow corn meal, leavening (Cream of Tartar, sodium bicarbonate), natural flavor, pea protein, xanthan gum, dextrose, sugar, yeast, spice, sodium alginate. Breading set in vegetable oil.), Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
           "category": "entree",
           "featured": false
         },
@@ -2204,6 +2202,27 @@
           "featured": false
         },
         {
+          "section": "1849",
+          "station": null,
+          "name": "Blackened Tilapia",
+          "calories_kcal": 180.0,
+          "protein_g": 19.0,
+          "carbohydrates_g": 5.0,
+          "fat_g": 11.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "6.6 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Fish",
+            "Halal"
+          ],
+          "ingredients": "Tilapia Filets (Tilapia.), Olive Oil (Extra virgin olive oil), Paprika (paprika and silicon dioxide (added to make free flowing).), Garlic Powder (Dehydrated garlic.), Kosher Salt (Salt, yellow prussiate of soda.), Onion Powder (Dehydrated onion.), Black Pepper (Black pepper.), Cayenne Pepper, Thyme.",
+          "category": "entree",
+          "featured": false
+        },
+        {
           "section": "Gordon Que Rico",
           "station": null,
           "name": "Beef Taco Meat",
@@ -2445,19 +2464,24 @@
         {
           "section": "Great Greens",
           "station": "Build Your Own",
-          "name": "Baby Carrots",
-          "calories_kcal": 2.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 0.0,
+          "name": "Wheat Bulgar",
+          "calories_kcal": 189.0,
+          "protein_g": 7.0,
+          "carbohydrates_g": 42.0,
+          "fat_g": 0.6,
           "serving_size": {
             "amount": "1",
-            "unit": "carrot"
+            "unit": "lbs"
           },
           "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Carrots baby raw.",
-          "category": "other",
+          "dietary_icons": [
+            "Wheat",
+            "Halal",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "Bulgur Wheat (Coarse bulgur wheat. Contains wheat.), Water, Kosher Salt (Salt, yellow prussiate of soda.).",
+          "category": "side",
           "featured": false
         },
         {
@@ -2725,6 +2749,29 @@
           "featured": false
         },
         {
+          "section": "Great Greens",
+          "station": "Build Your Own",
+          "name": "Quinoa",
+          "calories_kcal": 137.0,
+          "protein_g": 5.0,
+          "carbohydrates_g": 23.0,
+          "fat_g": 1.9,
+          "serving_size": {
+            "amount": "1",
+            "unit": "4 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Corn",
+            "Vegan",
+            "Vegetarian",
+            "Top 9 Free"
+          ],
+          "ingredients": "Water, Quinoa (Quinoa.), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract).",
+          "category": "side",
+          "featured": false
+        },
+        {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
           "name": "Brown Butter Blondie w/ Sea Salt",
@@ -2800,6 +2847,33 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
+          "name": "Chocolate Chip Cookie",
+          "calories_kcal": 188.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 9.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Coconut",
+            "Corn",
+            "Vegetarian",
+            "Disclaimer"
+          ],
+          "ingredients": "Chocolate Chip Cookie Dough (Sugar, chocolate chips (sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor), enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate, riboflavin, folic acid), shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses, contains less than 2% of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder (sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum) *manufactured on equipment that also processes products containing peanuts/tree nuts.*).",
+          "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
           "name": "Chocolate Ice Cream (Soft Serve)",
           "calories_kcal": 168.0,
           "protein_g": 4.0,
@@ -2844,11 +2918,11 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Pudding Coconut Rice - gcp",
-          "calories_kcal": 180.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 21.0,
-          "fat_g": 11.0,
+          "name": "-Coconut Rice Pudding",
+          "calories_kcal": 126.0,
+          "protein_g": 0.0,
+          "carbohydrates_g": 14.0,
+          "fat_g": 8.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
@@ -2856,10 +2930,37 @@
           "allergens": null,
           "dietary_icons": [
             "Coconut",
-            "Corn"
+            "Corn",
+            "Vegan",
+            "Vegetarian"
           ],
           "ingredients": "Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Water, Granulated Beet Sugar, Jasmine Rice (jasmine rice), Coconut Puree (Coconut cream, cane sugar, ÿltered water, natural ˜avor, fruit pectin, and titanium dioxide (color).), Coconut (Coconut), Cup Fiber Souffle 4 oz, Cinnamon Sticks, Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Rose Water (water, rose flavor), Green Cardamom Pods.",
-          "category": "",
+          "category": "dessert",
+          "featured": false
+        },
+        {
+          "section": "Buckingham Bakery",
+          "station": "Build Your Own",
+          "name": "Oatmeal Raisin Cookie",
+          "calories_kcal": 178.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 7.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Vegetarian",
+            "Disclaimer"
+          ],
+          "ingredients": "Oatmeal Raisin Cookie Dough (Sugar, raisins, enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate,riboflavin, folic acid), oats, shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin,sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses,contains less than 2% of baking soda,eggs, natural flavors, salt, soy lecithin, spices *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
+          "category": "dessert",
           "featured": false
         },
         {
@@ -2961,29 +3062,6 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Steamed Broccoli",
-          "calories_kcal": 60.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 10.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "6 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
-          ],
-          "ingredients": "Broccoli (Broccoli).",
-          "category": "side",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
           "name": "Coconut Tofu w/Red Curry Sauce",
           "calories_kcal": 86.0,
           "protein_g": 4.0,
@@ -3048,242 +3126,6 @@
           ],
           "ingredients": "Shrimp (Shrimp, water, sodium phosphates, sodium citrate (to retain moisture), salt.), Curry Sauce (Water, Onions, Tomato Paste, Canola Oil, Ginger, Garlic, Spices, Jalapeno Pepper, Salt, Turmeric, Dried Fenugreek Leaves), Cilantro.",
           "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Bean Sprouts",
-          "calories_kcal": 30.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 6.0,
-          "fat_g": 0.2,
-          "serving_size": {
-            "amount": "0.12",
-            "unit": "cups"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Bean sprouts raw soybean or mung.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Carrots",
-          "calories_kcal": 6.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "0.12",
-            "unit": "cups"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Carrots raw.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Mushrooms",
-          "calories_kcal": 4.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 0.1,
-          "serving_size": {
-            "amount": "0.25",
-            "unit": "cups"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Mushrooms white raw.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Noodles Yakisoba (VN)",
-          "calories_kcal": 315.0,
-          "protein_g": 12.0,
-          "carbohydrates_g": 58.0,
-          "fat_g": 4.3,
-          "serving_size": {
-            "amount": "1",
-            "unit": "4 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Halal",
-            "Vegan",
-            "Vegetarian"
-          ],
-          "ingredients": "Yakisoba Noodle (Enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, wheat gluten, salt, potassium carbonate, fd&c yellow 5 & 6, soybean oil.), Canola Oil (Canola Oil).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "White Onion",
-          "calories_kcal": 11.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 3.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Onions raw.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Green Pepper",
-          "calories_kcal": 5.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 1.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "0.25",
-            "unit": "cups"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Peppers sweet green raw.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Rice Basmati White Unit (VN) - Base",
-          "calories_kcal": 148.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 32.0,
-          "fat_g": 0.3,
-          "serving_size": {
-            "amount": "1",
-            "unit": "4 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
-          ],
-          "ingredients": "White Basmati Rice, Water.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Sauce Sweet & Sour - gcp",
-          "calories_kcal": 2394.0,
-          "protein_g": 5.0,
-          "carbohydrates_g": 611.0,
-          "fat_g": 0.3,
-          "serving_size": {
-            "amount": "1",
-            "unit": "hpn5#"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Soy",
-            "Corn"
-          ],
-          "ingredients": "Pineapple (pineapple, pineapple juice, clarified pineapple juice from concentrate (water, clarified pineapple juice concentrate)), Granulated Beet Sugar, Water, Apple Cider Vinegar (Made from the juice of apples, diluted with water to a uniform pickling and table strength of 5% (50 grains) acidity.), Green Pepper, Ketchup (Tomato concentrate, high fructose corn syrup, distilled vinegar, corn syrup, salt, less than 2% of: spice, onion powder, natural flavors.), Corn Starch (Corn Starch), 100% Pineapple Juice (pineapple juice, ascorbic acid (vitamin c), vitamin e, and vitamin a), Gluten Free Soy Sauce (Water, soybean, rice, salt.), Red Food Coloring (Water, propylene glycol, red 40, red 3, and propylparaben (preservative).).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Shelled Edamame",
-          "calories_kcal": 1334.0,
-          "protein_g": 133.0,
-          "carbohydrates_g": 107.0,
-          "fat_g": 60.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "2.5 #"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Soy"
-          ],
-          "ingredients": "Edamame.",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Chicken",
-          "calories_kcal": 229.0,
-          "protein_g": 23.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 15.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "4 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Halal"
-          ],
-          "ingredients": "Chicken (Halal Chicken), Canola Oil (Canola Oil).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Beef",
-          "calories_kcal": 40.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 1.9,
-          "serving_size": {
-            "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Beef Strip (beef).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Tofu",
-          "calories_kcal": 60.0,
-          "protein_g": 5.0,
-          "carbohydrates_g": 2.0,
-          "fat_g": 2.7,
-          "serving_size": {
-            "amount": "2",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Soy"
-          ],
-          "ingredients": "Water, non-GMO soybeans, calcium sulfate, glucono delta-lactone. Contains: Soy.",
-          "category": "other",
           "featured": false
         },
         {
@@ -3401,7 +3243,7 @@
             "Vegetarian"
           ],
           "ingredients": "Whole Grain Penne Pasta (whole grain durum wheat flour. may contain eggs.), Oil Canola Olive Blend 90/10 (Canola oil, extra virgin olive oil.), Kosher Salt (Salt, yellow prussiate of soda.), Water.",
-          "category": "other",
+          "category": "side",
           "featured": false
         },
         {
@@ -3543,23 +3385,21 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Sweet Potato Noodles",
-          "calories_kcal": 153.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 34.0,
-          "fat_g": 0.0,
+          "name": "Andouille Sausage",
+          "calories_kcal": 254.0,
+          "protein_g": 9.0,
+          "carbohydrates_g": 1.0,
+          "fat_g": 23.0,
           "serving_size": {
             "amount": "1",
-            "unit": "6 oz"
+            "unit": "2 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
+            "Dairy",
+            "Corn"
           ],
-          "ingredients": "Sweet Potato Noodles.",
+          "ingredients": "Andouille Pork Sausage (pork, water, sodium lactate, salt, spices, dextrose, flavorings, hydrolyzed corn protein, whey protein concentrate (from milk), sodium phosphates, sodium erythorbate, oleoresin of paprika, sodium nitrite.).",
           "category": "other",
           "featured": false
         },
@@ -3604,7 +3444,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-07T00:57:33.968728Z"
+      "source_last_updated": "2026-12-07T21:59:42.237770Z"
     },
     {
       "location": "Liz's Market",
@@ -3719,25 +3559,22 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Vegetable Couscous (VN)",
-          "calories_kcal": 267.0,
-          "protein_g": 8.0,
-          "carbohydrates_g": 43.0,
-          "fat_g": 7.0,
+          "name": "Couscous",
+          "calories_kcal": 144.0,
+          "protein_g": 4.0,
+          "carbohydrates_g": 23.0,
+          "fat_g": 3.9,
           "serving_size": {
-            "amount": "1",
-            "unit": "6 oz"
+            "amount": "2",
+            "unit": "oz"
           },
           "allergens": null,
           "dietary_icons": [
             "Wheat",
-            "Soy",
-            "Corn",
             "Halal",
-            "Vegan",
-            "Vegetarian"
+            "Vegan"
           ],
-          "ingredients": "Water, Couscous (Wheat flour), Zucchini, Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Carrots, Red Onion, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract).",
+          "ingredients": "Couscous (Wheat flour), Water, Olive Oil (Extra virgin olive oil), Chopped Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.).",
           "category": "side",
           "featured": false
         },
@@ -4456,7 +4293,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-04T20:45:44.429586Z"
+      "source_last_updated": "2026-12-07T21:23:57.578576Z"
     },
     {
       "location": "Rheta's Market",
@@ -4571,11 +4408,11 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Italian Barley (VN)",
-          "calories_kcal": 123.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 25.0,
-          "fat_g": 1.5,
+          "name": "Three Grain Protein Blend",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
             "unit": "4 oz"
@@ -4583,12 +4420,13 @@
           "allergens": null,
           "dietary_icons": [
             "Wheat",
+            "Coconut",
             "Corn",
-            "Halal",
-            "Vegan"
+            "Vegan",
+            "Vegetarian"
           ],
-          "ingredients": "Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Water, Barley Pearls (Pearl barley.), Green Pepper, Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), White Onion, Canola Oil (Canola Oil), Kosher Salt (Salt, yellow prussiate of soda.), Oregano (Dried ground oregano), Garlic Cloves, Black Pepper (Black pepper.), Fresh Basil (Basil).",
-          "category": "side",
+          "ingredients": "Water, Barley Pearls, Bulgur Wheat (Coarse bulgur wheat. Contains wheat.), Dried Lentils, Black Eyed Peas (prepared blackeye peas, water, salt, calcium chloride (firming agent), disodium edta added for color retention), Red Pepper, White Onion, Butternut Squash, Yams, Carrots, Spinach, Green Pepper, Celery, Pumpkin Seeds (Pumpkin seed kernels.), Garlic Cloves, Oil Canola Olive Blend 90/10 (Canola oil, extra virgin olive oil.), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Cayenne Pepper.",
+          "category": "entree",
           "featured": false
         },
         {
@@ -5759,7 +5597,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-07T01:16:37.170034Z"
+      "source_last_updated": "2026-12-07T21:46:57.783394Z"
     }
   ],
   "favorites_configured": true,
