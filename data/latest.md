@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-08 to 2026-12-15
-Updated: 2026-12-08T11:00:07.936108-06:00 (America/Chicago)
+Updated: 2026-12-08T17:30:35.987857-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -24,7 +24,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Fired Up / Build Your Own:** Cajun Rice (dirty) (110 kcal; P 3.0g, C 24.0g, F 0.3g)
 - **Great Greens / Build Your Own:** Garbanzo Beans (35 kcal; P 2.0g, C 6.0g, F 0.7g)
 - **Great Greens / Build Your Own:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Tempeh (160 kcal; P 18.0g, C 12.0g, F 4.5g)
+- **Great Greens / Build Your Own:** Cubed Seitan (54 kcal; P 12.0g, C 3.0g, F 0.0g)
 - **Great Greens / Build Your Own:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
 - **Great Greens / Build Your Own:** Cantaloupe Slices (39 kcal; P 1.0g, C 9.0g, F 0.2g)
 - **Great Greens / Build Your Own:** Watermelon Slices (34 kcal; P 1.0g, C 9.0g, F 0.2g)
@@ -37,17 +37,17 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Three Bean Chili (232 kcal; P 10.0g, C 30.0g, F 4.1g)
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** Pizza Vegan GF Spinach & Mushroom (186 kcal; P 3.0g, C 32.0g, F 4.9g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Macaroni & Cheese (Veg) (432 kcal; P 20.0g, C 48.0g, F 19.0g)
-- **Capital City Pizza / Build Your Own:** Meat Lovers w/ Bacon (Pork) Pizza Slice (440 kcal; P 26.0g, C 43.0g, F 19.0g)
-- **Capital City Pizza / Build Your Own:** Pepperoni Pizza Slice (400 kcal; P 19.0g, C 43.0g, F 17.0g)
 - **Buckingham Bakery / Build Your Own:** Orange Mascarpone Cheesecake Bar (203 kcal; P 3.0g, C 18.0g, F 15.0g)
 - **Buckingham Bakery / Build Your Own:** Cookie Chocolate Chip Vegan - gcp (239 kcal; P 3.0g, C 32.0g, F 13.0g)
 - **Buckingham Bakery / Build Your Own:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
 - **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Morning Glory Muffin (214 kcal; P 3.0g, C 35.0g, F 11.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
+- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Capital City Pizza / Build Your Own:** Vegan GF Cheese Pizza Slice (119 kcal; P 1.0g, C 23.0g, F 2.1g)
+- **Capital City Pizza / Build Your Own:** Pizza Slice Macaroni & Cheese (Veg) (432 kcal; P 20.0g, C 48.0g, F 19.0g)
+- **Capital City Pizza / Build Your Own:** Meat Lovers w/ Bacon (Pork) Pizza Slice (440 kcal; P 26.0g, C 43.0g, F 19.0g)
+- **Capital City Pizza / Build Your Own:** Pepperoni Pizza Slice (400 kcal; P 19.0g, C 43.0g, F 17.0g)
 
 ### Four Lakes Market · Dinner · 16:00–20:30 · available
 - **Create-A-Bowl:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
@@ -102,12 +102,14 @@ Source: official UW–Madison Nutrislice menu API.
 - **Que Rico / Build Your Own:** Build Your Own Que Rico
 
 ### Gordon Avenue Market · Dinner · 16:00–20:30 · available
-- **1849:** Caribbean Vegetable Blend (44 kcal; P 1.0g, C 8.0g, F 0.0g)
+- **1849:** Riviera Vegetable Blend (41 kcal; P 1.0g, C 8.0g, F 0.0g)
 - **1849:** Jamaican Jerk Chicken (332 kcal; P 24.0g, C 4.0g, F 25.0g)
 - **1849:** Vegetable Creole (VN) (48 kcal; P 2.0g, C 8.0g, F 1.3g)
 - **1849:** Island Spiced Mahi Mahi (168 kcal; P 26.0g, C 5.0g, F 6.0g)
 - **1849:** Long Grain Rice (VN) (148 kcal; P 3.0g, C 32.0g, F 0.3g)
 - **1849:** Italian Roasted Normandy Vegetables (46 kcal; P 1.0g, C 6.0g, F 2.0g)
+- **1849:** Chicken Ala King over Biscuit (740 kcal; P 40.0g, C 57.0g, F 38.0g)
+- **1849:** Brown Rice w/ Vegetables (181 kcal; P 3.0g, C 23.0g, F 8.0g)
 - **Gordon Que Rico:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
 - **Gordon Que Rico:** Chicken Tinga (67 kcal; P 7.0g, C 2.0g, F 3.0g)
 - **Gordon Que Rico:** Cilantro Lime White Rice (42 kcal; P 1.0g, C 9.0g, F 0.0g)
@@ -171,8 +173,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **1849:** Sweet and Sour Sauce (62 kcal; P 0.0g, C 12.0g, F 0.9g)
 - **Buckingham Bakery:** Orange Mascarpone Cheesecake Bar (203 kcal; P 3.0g, C 18.0g, F 15.0g)
 - **Buckingham Bakery:** Cookie Chocolate Chip Vegan - gcp (239 kcal; P 3.0g, C 32.0g, F 13.0g)
-- **Buckingham Bakery:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
-- **Buckingham Bakery:** Cookie M&M (188 kcal; P 2.0g, C 26.0g, F 9.0g)
+- **Buckingham Bakery:** Oatmeal Raisin Cookie (178 kcal; P 2.0g, C 26.0g, F 7.0g)
 - **Buckingham Bakery:** Ice Cream (13 kcal; P 0.0g, C 1.0g, F 0.7g)
 - **Buckingham Bakery:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
 - **Delicious:** Tuna Salad (204 kcal; P 11.0g, C 2.0g, F 17.0g)
@@ -255,9 +256,9 @@ Source: official UW–Madison Nutrislice menu API.
 - **Fired Up / Build Your Own:** Straight Cut Fries (161 kcal; P 1.0g, C 20.0g, F 9.0g)
 - **Fired Up / Build Your Own:** Baked Corn Dog (Pork) (314 kcal; P 9.0g, C 32.0g, F 15.0g)
 - **Fired Up / Build Your Own:** Fired Up Condiment (1 kcal; P 0.0g, C 0.0g, F 0.0g)
-- **Global Kitchen / Build Your Own:** Plant Protein Sweet & Sour (178 kcal; P 7.0g, C 21.0g, F 7.0g)
+- **Global Kitchen / Build Your Own:** Tofu & Vegetable Tikka Masala (99 kcal; P 5.0g, C 8.0g, F 3.7g)
 - **Global Kitchen / Build Your Own:** Jasmine Rice (VN) (153 kcal; P 3.0g, C 33.0g, F 0.3g)
-- **Global Kitchen / Build Your Own:** Sweet & Sour Shrimp (178 kcal; P 4.0g, C 24.0g, F 7.0g)
+- **Global Kitchen / Build Your Own:** Tandoori Chicken (167 kcal; P 18.0g, C 2.0g, F 10.0g)
 - **Que Rico / Build Your Own:** Falafel (161 kcal; P 5.0g, C 13.0g, F 11.0g)
 - **Que Rico / Build Your Own:** Beef Mediterranean (162 kcal; P 17.0g, C 2.0g, F 10.0g)
 - **Que Rico / Build Your Own:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
@@ -302,11 +303,6 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Quinoa - Grain (66 kcal; P 2.0g, C 11.0g, F 1.0g)
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** Vegan GF Roasted Vegetable Pizza (166 kcal; P 2.0g, C 32.0g, F 3.2g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Deluxe (Pork) (398 kcal; P 19.0g, C 44.0g, F 17.0g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Philly Cheesesteak (348 kcal; P 16.0g, C 43.0g, F 13.0g)
-- **Capital City Pizza / Build Your Own:** Veggie Pizza 16" (363 kcal; P 17.0g, C 44.0g, F 13.0g)
 - **Buckingham Bakery / Build Your Own:** -Confetti Cake w/ Vanilla Buttercream (193 kcal; P 1.0g, C 23.0g, F 11.0g)
 - **Buckingham Bakery / Build Your Own:** Bread Zucchini Carrot - gcp (202 kcal; P 2.0g, C 31.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Brownie Mocha Vegan - gcp (134 kcal; P 1.0g, C 19.0g, F 6.0g)
@@ -314,6 +310,11 @@ Source: official UW–Madison Nutrislice menu API.
 - **Buckingham Bakery / Build Your Own:** Cookie Smore's (Veg) 1.5 oz - UM (178 kcal; P 2.0g, C 26.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Muffin Bran - gcp (257 kcal; P 4.0g, C 44.0g, F 15.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
+- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Capital City Pizza / Build Your Own:** Vegan GF Roasted Vegetable Pizza (166 kcal; P 2.0g, C 32.0g, F 3.2g)
+- **Capital City Pizza / Build Your Own:** Pizza Slice Deluxe (Pork) (398 kcal; P 19.0g, C 44.0g, F 17.0g)
+- **Capital City Pizza / Build Your Own:** Pizza Slice Philly Cheesesteak (348 kcal; P 16.0g, C 43.0g, F 13.0g)
+- **Capital City Pizza / Build Your Own:** Veggie Pizza 16" (363 kcal; P 17.0g, C 44.0g, F 13.0g)
 
 ### Four Lakes Market · Dinner · 16:00–20:30 · available
 - **Create-A-Bowl / Build Your Own:** Build Your Own Mac & Cheese Bar
@@ -566,17 +567,17 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Salad Bar
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** Vegan GF Cheese Pizza Slice (119 kcal; P 1.0g, C 23.0g, F 2.1g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Cheese Pizza (152 kcal; P 7.0g, C 20.0g, F 4.7g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Tavern Style Pepperoni Pizza (117 kcal; P 5.0g, C 13.0g, F 4.9g)
-- **Capital City Pizza / Build Your Own:** Tavern Style Sausage Pizza (Pork) (116 kcal; P 5.0g, C 13.0g, F 4.8g)
 - **Buckingham Bakery / Build Your Own:** -Coconut Macaroon Bar (188 kcal; P 1.0g, C 20.0g, F 12.0g)
 - **Buckingham Bakery / Build Your Own:** Caramel Upside Down Cake (164 kcal; P 2.0g, C 20.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Double Chocolate Chip Cookie (188 kcal; P 2.0g, C 25.0g, F 10.0g)
 - **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Blueberry Muffin (VN) (211 kcal; P 3.0g, C 34.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
+- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Capital City Pizza / Build Your Own:** Vegan GF Cheese Pizza Slice (119 kcal; P 1.0g, C 23.0g, F 2.1g)
+- **Capital City Pizza / Build Your Own:** Thin Crust Cheese Pizza (152 kcal; P 7.0g, C 20.0g, F 4.7g)
+- **Capital City Pizza / Build Your Own:** Thin Crust Tavern Style Pepperoni Pizza (117 kcal; P 5.0g, C 13.0g, F 4.9g)
+- **Capital City Pizza / Build Your Own:** Tavern Style Sausage Pizza (Pork) (116 kcal; P 5.0g, C 13.0g, F 4.8g)
 
 ### Four Lakes Market · Dinner · 16:00–20:30 · available
 - **Create-A-Bowl:** Bulgogi Beef (55 kcal; P 6.0g, C 2.0g, F 2.5g)
@@ -1608,17 +1609,17 @@ _Nutrislice Lunch schedule marks location closed on this weekday_
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Quinoa - Grain (66 kcal; P 2.0g, C 11.0g, F 1.0g)
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** GF & VNSpicy Pineapple Chili Crisp Pizza (672 kcal; P 6.0g, C 76.0g, F 42.0g)
-- **Capital City Pizza / Build Your Own:** Pizza Pepperoni & Banana Pepper (413 kcal; P 20.0g, C 45.0g, F 17.0g)
-- **Capital City Pizza / Build Your Own:** Cheese Pizza Slice (Veg) (298 kcal; P 15.0g, C 36.0g, F 11.0g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Sausage & Mushroom (375 kcal; P 18.0g, C 43.0g, F 15.0g)
 - **Buckingham Bakery / Build Your Own:** Cake Apple Fritter Coffee - gcp (206 kcal; P 2.0g, C 30.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Choc Cake w/ Choc Frosting (VN) (192 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Mini Pumpkin Cake w/ Mascarpone Mousse (198 kcal; P 3.0g, C 23.0g, F 11.0g)
 - **Buckingham Bakery / Build Your Own:** Double Chocolate Chip Cookie (188 kcal; P 2.0g, C 25.0g, F 10.0g)
 - **Buckingham Bakery / Build Your Own:** Oatmeal Raisin Cookie (178 kcal; P 2.0g, C 26.0g, F 7.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
+- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Capital City Pizza / Build Your Own:** GF & VNSpicy Pineapple Chili Crisp Pizza (672 kcal; P 6.0g, C 76.0g, F 42.0g)
+- **Capital City Pizza / Build Your Own:** Pizza Pepperoni & Banana Pepper (413 kcal; P 20.0g, C 45.0g, F 17.0g)
+- **Capital City Pizza / Build Your Own:** Cheese Pizza Slice (Veg) (298 kcal; P 15.0g, C 36.0g, F 11.0g)
+- **Capital City Pizza / Build Your Own:** Pizza Slice Sausage & Mushroom (375 kcal; P 18.0g, C 43.0g, F 15.0g)
 
 ### Carson's Market · Lunch · 11:00–16:00 · available
 - **Carson's 1849:  Available Between 11am-2pm:** Maple Cider Chicken (198 kcal; P 26.0g, C 12.0g, F 3.7g)

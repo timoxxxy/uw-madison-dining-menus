@@ -9,8 +9,8 @@
     "start": "2026-12-08",
     "end": "2026-12-15"
   },
-  "generated_at": "2026-12-08T11:00:07.936108-06:00",
-  "last_successful_update": "2026-12-08T11:00:07.936108-06:00",
+  "generated_at": "2026-12-08T17:30:35.987857-06:00",
+  "last_successful_update": "2026-12-08T17:30:35.987857-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -33,8 +33,8 @@
         "Fired Up",
         "Great Greens",
         "Delicious",
-        "Capital City Pizza",
-        "Buckingham Bakery"
+        "Buckingham Bakery",
+        "Capital City Pizza"
       ],
       "items": [
         {
@@ -430,23 +430,22 @@
         {
           "section": "Great Greens",
           "station": "Build Your Own",
-          "name": "Tempeh",
-          "calories_kcal": 160.0,
-          "protein_g": 18.0,
-          "carbohydrates_g": 12.0,
-          "fat_g": 4.5,
+          "name": "Cubed Seitan",
+          "calories_kcal": 54.0,
+          "protein_g": 12.0,
+          "carbohydrates_g": 3.0,
+          "fat_g": 0.0,
           "serving_size": {
-            "amount": "1",
-            "unit": "3 oz"
+            "amount": "2",
+            "unit": "oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Wheat",
             "Soy",
-            "Halal",
-            "Vegan",
-            "Vegetarian"
+            "Vegan"
           ],
-          "ingredients": "Tempeh (Organic soybeans, organic brown rice flour, apple cider vinegar, rhizopus oligosporus culture.).",
+          "ingredients": "Seitan (Filtered water, vital wheat gluten, soy sauce (water, soybeans, wheat, salt), defatted soy flour, garbanzo bean flour, garlic.).",
           "category": "other",
           "featured": false
         },
@@ -692,127 +691,6 @@
           "featured": false
         },
         {
-          "section": "Capital City Pizza",
-          "station": "Build Your Own",
-          "name": "Dinner Roll",
-          "calories_kcal": 185.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 31.0,
-          "fat_g": 3.9,
-          "serving_size": {
-            "amount": "1",
-            "unit": "each1.9 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Sesame",
-            "Vegetarian",
-            "Disclaimer"
-          ],
-          "ingredients": "Assorted Dinner Rolls (french dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, sour culture, salt, yeast, semolina. contains: wheat.______seeded french dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, sesame seeds, sour culture, salt, amaranth, poppy seeds, yeast, semolina. contains: wheat.______rustic dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, sour culture, extra virgin olive oil, salt, yeast, semolina, wheat germ. contains: wheat.______wheat dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, whole wheat flour, sour culture, dark rye flour, salt, organic malt powder, yeast, honey, semolina. contains: wheat.  May contain tree nuts, nuts, soy, eggs, milk.).",
-          "category": "grain",
-          "featured": false
-        },
-        {
-          "section": "Capital City Pizza",
-          "station": "Build Your Own",
-          "name": "Pizza Vegan GF Spinach & Mushroom",
-          "calories_kcal": 186.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 32.0,
-          "fat_g": 4.9,
-          "serving_size": {
-            "amount": "1",
-            "unit": "slice"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Corn",
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Disclaimer"
-          ],
-          "ingredients": "Gluten Free Pizza Crust (Deglutenized) (Water, deglutinated wheat flour, corn starch, sugar, extra virgin olive oil olive, salt, brewer's yeast, psyllium seed fibers, chicory fibers (inulin), thickeners (guar gum, hydroxypropyl methylcellulose), corn, flour, rice flour, anti-caking agent: calcium carbonate, maltodextrin.Contain: wheat. May contain milk protein.), Spinach, Pizza Sauce (vine-ripened fresh tomatoes, salt, sugar, extra virgin olive oil, spices, garlic powder.), Mushrooms, Vegan Mozzarella Shredded Cheese (Vegan Mozzarella Style Shred (Filtered Water, Modified Potato Starch, Palm Oil, Sunflower Oil, Cassava Flour, Oat Fiber, Sea Salt, Cellulose Gum, Dextrose [Browning Agent], Tapioca Starch, Yeast Extract, Cellulose Gel, Konjac Powder [Thickener], Cultured Dextrose, Locust Bean Gum, Natural Flavors, Lactic Acid, Beta Carotene [Color]), Powdered Cellulose (To Prevent Caking).), Canola Oil (Canola Oil), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.).",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "Capital City Pizza",
-          "station": "Build Your Own",
-          "name": "Pizza Slice Macaroni & Cheese (Veg)",
-          "calories_kcal": 432.0,
-          "protein_g": 20.0,
-          "carbohydrates_g": 48.0,
-          "fat_g": 19.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "slice"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Wheat",
-            "Soy",
-            "Corn",
-            "Vegetarian",
-            "Disclaimer"
-          ],
-          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Elbow Macaroni Pasta (semolina (wheat), durum wheat flour, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. may contain eggs.), Whole Cooking Milk (Milk, vitamin d3.), Shredded American Cheese (Pasteurized Process American Cheese (Milk, Cream, Water, Sodium Citrate, Salt, Cheese Culture, Sorbic Acid [Preservative], Enzymes, Lactic Acid, Color Added), Potato Starch And Powdered Cellulosed Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor).), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, Annatto, Powdered Cellulose (Anti Caking Agent).), Garlic Salt (Salt, dehydrated garlic, less than 2% of silicon dioxide), Unsalted Butter (pastuerized cream, natural flavorings), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), Olive Oil (Extra virgin olive oil), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "Capital City Pizza",
-          "station": "Build Your Own",
-          "name": "Meat Lovers w/ Bacon (Pork) Pizza Slice",
-          "calories_kcal": 440.0,
-          "protein_g": 26.0,
-          "carbohydrates_g": 43.0,
-          "fat_g": 19.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "slice"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Wheat",
-            "Soy",
-            "Corn",
-            "Disclaimer"
-          ],
-          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Pizza Sauce (vine-ripened fresh tomatoes, salt, sugar, extra virgin olive oil, spices, garlic powder.), Diced Chicken (boneless skinless chicken breast, water, sea salt.), Bacon Bits (Bacon (cured with water, salt, sugar, sodium nitrite. may also contain smoke flavoring, dextrose, brown sugar, sodium phosphates, sodium erythorbate, sodium ascorbate, potassium chloride, flavoring).), Canadian Bacon (pork cured with water, salt, potassium lactate, sugar, sodium phosphates, smoke flavoring, sodium diacetate, sodium erythorbate, sodium nitrite.), Sausage (pork, spices, water, salt, corn syrup solids, flavorings, paprika, sodium phosphates.), Pepperoni (Chicken, Beef, Turkey, Salt, Contains 2% or Less of Water, Dextrose, Spices, Smoke Flavoring, Flavoring, Garlic Powder, Oleoresin of Paprika, Rosemary Extract, Sodium Ascorbate, Spice Extractive, Citric Acid, Lactic Acid Starter Culture, BHA, BHT, Sodium Nitrite.), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Garlic Salt (Salt, dehydrated garlic, less than 2% of silicon dioxide), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
-          "category": "entree",
-          "featured": false
-        },
-        {
-          "section": "Capital City Pizza",
-          "station": "Build Your Own",
-          "name": "Pepperoni Pizza Slice",
-          "calories_kcal": 400.0,
-          "protein_g": 19.0,
-          "carbohydrates_g": 43.0,
-          "fat_g": 17.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "slice"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Wheat",
-            "Soy",
-            "Corn",
-            "Disclaimer"
-          ],
-          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Pizza Sauce (vine-ripened fresh tomatoes, salt, sugar, extra virgin olive oil, spices, garlic powder.), Pepperoni (Chicken, Beef, Turkey, Salt, Contains 2% or Less of Water, Dextrose, Spices, Smoke Flavoring, Flavoring, Garlic Powder, Oleoresin of Paprika, Rosemary Extract, Sodium Ascorbate, Spice Extractive, Citric Acid, Lactic Acid Starter Culture, BHA, BHT, Sodium Nitrite.), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Garlic Salt (Salt, dehydrated garlic, less than 2% of silicon dioxide), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
-          "category": "entree",
-          "featured": false
-        },
-        {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
           "name": "Orange Mascarpone Cheesecake Bar",
@@ -956,6 +834,125 @@
             "Vegetarian"
           ],
           "ingredients": "Popcake Pancake (Enriched bleached wheat flour (niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), sugar, milk powder, wheat starch, egg powder, corn starch, monocalcium phosphate, sodium bicarbonate, salt.  Contains milk, eggs, wheat.), Water.",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "Capital City Pizza",
+          "station": "Build Your Own",
+          "name": "Dinner Roll",
+          "calories_kcal": 185.0,
+          "protein_g": 6.0,
+          "carbohydrates_g": 31.0,
+          "fat_g": 3.9,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each1.9 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Sesame",
+            "Vegetarian",
+            "Disclaimer"
+          ],
+          "ingredients": "Assorted Dinner Rolls (french dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, sour culture, salt, yeast, semolina. contains: wheat.______seeded french dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, sesame seeds, sour culture, salt, amaranth, poppy seeds, yeast, semolina. contains: wheat.______rustic dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, sour culture, extra virgin olive oil, salt, yeast, semolina, wheat germ. contains: wheat.______wheat dinner roll: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, whole wheat flour, sour culture, dark rye flour, salt, organic malt powder, yeast, honey, semolina. contains: wheat.  May contain tree nuts, nuts, soy, eggs, milk.).",
+          "category": "grain",
+          "featured": false
+        },
+        {
+          "section": "Capital City Pizza",
+          "station": "Build Your Own",
+          "name": "Vegan GF Cheese Pizza Slice",
+          "calories_kcal": 119.0,
+          "protein_g": 1.0,
+          "carbohydrates_g": 23.0,
+          "fat_g": 2.1,
+          "serving_size": {
+            "amount": "1",
+            "unit": "slice"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Corn",
+            "Vegan",
+            "Disclaimer"
+          ],
+          "ingredients": "Gluten Free Pizza Crust (Deglutenized) (Water, deglutinated wheat flour, corn starch, sugar, extra virgin olive oil olive, salt, brewer's yeast, psyllium seed fibers, chicory fibers (inulin), thickeners (guar gum, hydroxypropyl methylcellulose), corn, flour, rice flour, anti-caking agent: calcium carbonate, maltodextrin.Contain: wheat. May contain milk protein.), Pizza Sauce (vine-ripened fresh tomatoes, salt, sugar, extra virgin olive oil, spices, garlic powder.), Vegan Mozzarella Shredded Cheese (Vegan Mozzarella Style Shred (Filtered Water, Modified Potato Starch, Palm Oil, Sunflower Oil, Cassava Flour, Oat Fiber, Sea Salt, Cellulose Gum, Dextrose [Browning Agent], Tapioca Starch, Yeast Extract, Cellulose Gel, Konjac Powder [Thickener], Cultured Dextrose, Locust Bean Gum, Natural Flavors, Lactic Acid, Beta Carotene [Color]), Powdered Cellulose (To Prevent Caking).).",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "Capital City Pizza",
+          "station": "Build Your Own",
+          "name": "Pizza Slice Macaroni & Cheese (Veg)",
+          "calories_kcal": 432.0,
+          "protein_g": 20.0,
+          "carbohydrates_g": 48.0,
+          "fat_g": 19.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "slice"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Vegetarian",
+            "Disclaimer"
+          ],
+          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Elbow Macaroni Pasta (semolina (wheat), durum wheat flour, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. may contain eggs.), Whole Cooking Milk (Milk, vitamin d3.), Shredded American Cheese (Pasteurized Process American Cheese (Milk, Cream, Water, Sodium Citrate, Salt, Cheese Culture, Sorbic Acid [Preservative], Enzymes, Lactic Acid, Color Added), Potato Starch And Powdered Cellulosed Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor).), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, Annatto, Powdered Cellulose (Anti Caking Agent).), Garlic Salt (Salt, dehydrated garlic, less than 2% of silicon dioxide), Unsalted Butter (pastuerized cream, natural flavorings), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), Olive Oil (Extra virgin olive oil), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "Capital City Pizza",
+          "station": "Build Your Own",
+          "name": "Meat Lovers w/ Bacon (Pork) Pizza Slice",
+          "calories_kcal": 440.0,
+          "protein_g": 26.0,
+          "carbohydrates_g": 43.0,
+          "fat_g": 19.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "slice"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Disclaimer"
+          ],
+          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Pizza Sauce (vine-ripened fresh tomatoes, salt, sugar, extra virgin olive oil, spices, garlic powder.), Diced Chicken (boneless skinless chicken breast, water, sea salt.), Bacon Bits (Bacon (cured with water, salt, sugar, sodium nitrite. may also contain smoke flavoring, dextrose, brown sugar, sodium phosphates, sodium erythorbate, sodium ascorbate, potassium chloride, flavoring).), Canadian Bacon (pork cured with water, salt, potassium lactate, sugar, sodium phosphates, smoke flavoring, sodium diacetate, sodium erythorbate, sodium nitrite.), Sausage (pork, spices, water, salt, corn syrup solids, flavorings, paprika, sodium phosphates.), Pepperoni (Chicken, Beef, Turkey, Salt, Contains 2% or Less of Water, Dextrose, Spices, Smoke Flavoring, Flavoring, Garlic Powder, Oleoresin of Paprika, Rosemary Extract, Sodium Ascorbate, Spice Extractive, Citric Acid, Lactic Acid Starter Culture, BHA, BHT, Sodium Nitrite.), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Garlic Salt (Salt, dehydrated garlic, less than 2% of silicon dioxide), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "Capital City Pizza",
+          "station": "Build Your Own",
+          "name": "Pepperoni Pizza Slice",
+          "calories_kcal": 400.0,
+          "protein_g": 19.0,
+          "carbohydrates_g": 43.0,
+          "fat_g": 17.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "slice"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Disclaimer"
+          ],
+          "ingredients": "Pizza Dough (Ingredients For U.S. Market: Enriched Unbleached Wheat Flour (Wheat Flour, Niacin, Iron As Ferrous Sulfate, Thiamine Mononitrate, Enzyme, Riboflavin, Folic Acid), Water, Yeast, Contains Less Than 2% Of The Following: Bread Crumbs (Bleached Wheat Flour, Yeast, Sugar, Salt), Sugar, Soybean Oil, Palm Oil, Leavening (Baking Soda, Sodium Aluminum Phosphate), Salt, Buttermilk, Pasteurized Part Skim Milk, Cheddar Cheese (Milk, Cheese Cultures, Salt, Enzymes), Guar Gum, Whey Powder (A Milk Derivative), Xanthan Gum, Garlic Powder, Datem, Malted Barley Flour, Dextrose, Cheese Culture, Sodium Phosphate, Enzymes, Lactic Acid, Ascorbic Acid, Calcium Chloride, Powdered Cellulose, Natamycin (A Natural Mold Inhibitor)., , , Contains: Milk, Wheat, May Contain Soy And Eggs), Mozzarella & Provolone Cheese (Pasteurized milk, cheese culture, salt, enzymes, powdered cellulose and dextrose.), Pizza Sauce (vine-ripened fresh tomatoes, salt, sugar, extra virgin olive oil, spices, garlic powder.), Pepperoni (Chicken, Beef, Turkey, Salt, Contains 2% or Less of Water, Dextrose, Spices, Smoke Flavoring, Flavoring, Garlic Powder, Oleoresin of Paprika, Rosemary Extract, Sodium Ascorbate, Spice Extractive, Citric Acid, Lactic Acid Starter Culture, BHA, BHT, Sodium Nitrite.), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Garlic Salt (Salt, dehydrated garlic, less than 2% of silicon dioxide), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
           "category": "entree",
           "featured": false
         }
@@ -2111,8 +2108,8 @@
         {
           "section": "1849",
           "station": null,
-          "name": "Caribbean Vegetable Blend",
-          "calories_kcal": 44.0,
+          "name": "Riviera Vegetable Blend",
+          "calories_kcal": 41.0,
           "protein_g": 1.0,
           "carbohydrates_g": 8.0,
           "fat_g": 0.0,
@@ -2121,12 +2118,8 @@
             "unit": "4 oz"
           },
           "allergens": null,
-          "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Top 9 Free"
-          ],
-          "ingredients": "Caribbean Vegetable Blend (Broccoli, green beans, yellow carrots, and red peppers.).",
+          "dietary_icons": [],
+          "ingredients": "Green Bean, Wax Bean, Carrot Veg Blend (whole green beans, whole wax beans, and whole baby carrots).",
           "category": "side",
           "featured": false
         },
@@ -2235,6 +2228,50 @@
             "Top 9 Free"
           ],
           "ingredients": "Normandy Vegetable Blend (Broccoli, cauliflower, carrots, zucchini, yellow squash.), Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)).",
+          "category": "side",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": null,
+          "name": "Chicken Ala King over Biscuit",
+          "calories_kcal": 740.0,
+          "protein_g": 40.0,
+          "carbohydrates_g": 57.0,
+          "fat_g": 38.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "14.1 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Wheat",
+            "Corn"
+          ],
+          "ingredients": "Diced Chicken (boneless skinless chicken breast, water, sea salt.), Southern Style BIscuit (enriched flour bleached (wheat flour, niacin, ferrous sulfate, thiamin mononitrate, riboflavin, folic acid), water, palm oil, palm kernel oil, buttermilk, sugar, baking soda, salt, sodium aluminum phosphate, datem, sodium acid pyrophosphate, sodium caseinate, wheat protein isolate, cream, natural flavor.), Water, Whole Cooking Milk (Milk, vitamin d3.), Butter (pasterized cream (milk), salt), All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Chicken Stock (chicken broth, yeast extract, salt, sugar, chicken fat, onion powder, natural flavors, xanthan gum), Green Pepper, Red Pepper, Parsley Sprigs, Black Pepper (Black pepper.), Curry Powder (Spices, turmeric, salt, red pepper, spice extract.), Pulled Chicken (Skinless Boneless Chicken Breast Meat With Rib Meat, Chicken Broth, Salt, Modified Food Starch, Sodium Phosphates, Carrageenan, Natural Flavor.).",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": null,
+          "name": "Brown Rice w/ Vegetables",
+          "calories_kcal": 181.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 23.0,
+          "fat_g": 8.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "4 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Halal",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "Basmati Brown Rice, Canola Oil (Canola Oil), Mushrooms, Celery, White Onion, Carrots, Water.",
           "category": "side",
           "featured": false
         },
@@ -3387,7 +3424,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-08T00:19:35.220304Z"
+      "source_last_updated": "2026-12-08T21:51:44.715161Z"
     },
     {
       "location": "Liz's Market",
@@ -3624,11 +3661,11 @@
         {
           "section": "Buckingham Bakery",
           "station": null,
-          "name": "Cookie Lemon White Choc(Veg) 1.5 oz - UM",
-          "calories_kcal": 198.0,
+          "name": "Oatmeal Raisin Cookie",
+          "calories_kcal": 178.0,
           "protein_g": 2.0,
-          "carbohydrates_g": 25.0,
-          "fat_g": 11.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 7.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
@@ -3639,37 +3676,10 @@
             "Egg",
             "Wheat",
             "Soy",
-            "Corn",
-            "Vegetarian"
-          ],
-          "ingredients": "Lemon White Chocolate Chip Cookie (Sugar, White Chocolate Chips (Sugar, Cocoa Butter, Milk, Soy Lecithin, Vanilla), Wheat Flour (Bleached & Enriched With Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Wheat Flour (Unbleached, Enriched With Thiamine Mononitrate, Riboflavin, Folic Acid), Margarine (Partially Hydrogenated Soybean Oil, Water, Salt, Milk Powder, Soy Lecithin, Mono & Diglycerides, Potassium Sorbate, Beta Carotene For Color, Artificial Flavor, Vitamin A Palmitate), Vegetable Oil Blend ([Soybean, Palm & Olive Oils], Water, Salt, Milk, Mono & Diglycerides, Soy Lecithin, Sodium Benzoate, Natural & Artificial Flavors, Vitamin A Palmitate, Beta Carotene For Color), Unsalted Butter, Pasteurized Whole Eggs, Brown Sugar, Invert Sugar, Salt, All Natural Lemon Oil, Baking Soda contains: Eggs, Milk, Soy, Wheat).",
-          "category": "dessert",
-          "featured": false
-        },
-        {
-          "section": "Buckingham Bakery",
-          "station": null,
-          "name": "Cookie M&M",
-          "calories_kcal": 188.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 26.0,
-          "fat_g": 9.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "1.5 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Egg",
-            "Wheat",
-            "Soy",
-            "Coconut",
-            "Corn",
             "Vegetarian",
             "Disclaimer"
           ],
-          "ingredients": "M&M Choc Chip Cookie Dough (Sugar, enriched wheat flour wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid, chocolate chips sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor, mm'sa candies milk chocolate [sugar, chocolate, skim milk, cocoa butter, lactose, milkfat, soy lecithin, salt, artificial and natural flavors], sugar, cornstarch, less than 1 - corn syrup, dextrin, coloring [includes blue 1 lake, yellow 6, red 40, yellow 5, blue 1, yellow 6 lake, red 40 lake, yellow 5 lake, blue 2 lake, blue 2], carnauba wax, gum acacia, shortening palm oil, wheat flour, margarine palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate, water, molasses, contains less than 2 of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
+          "ingredients": "Oatmeal Raisin Cookie Dough (Sugar, raisins, enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate,riboflavin, folic acid), oats, shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin,sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses,contains less than 2% of baking soda,eggs, natural flavors, salt, soy lecithin, spices *manufactured on equipment that also processes products containing peanuts/tree nuts.).",
           "category": "dessert",
           "featured": false
         },
@@ -5458,26 +5468,25 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Plant Protein Sweet & Sour",
-          "calories_kcal": 178.0,
-          "protein_g": 7.0,
-          "carbohydrates_g": 21.0,
-          "fat_g": 7.0,
+          "name": "Tofu & Vegetable Tikka Masala",
+          "calories_kcal": 99.0,
+          "protein_g": 5.0,
+          "carbohydrates_g": 8.0,
+          "fat_g": 3.7,
           "serving_size": {
             "amount": "1",
-            "unit": "4 oz"
+            "unit": "5 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Wheat",
             "Soy",
             "Coconut",
             "Corn",
+            "Halal",
             "Vegan",
-            "Vegetarian",
-            "Disclaimer"
+            "Vegetarian"
           ],
-          "ingredients": "Sweet & Sour Sauce (Water, sugar, tomatoes (tomatoes, tomato juice, citric acid, calcium chloride), pineapple, vinegar, modified cornstarch, hydrolyzed soy protein, 2% or less of molasses, soybean oil, tomato paste, pineapple juice from concentrate, salt, dried onions, dried green pepper, spices, corn syrup solids, lemon juice concentrate, beet powder (color), dried garlic.), Chick'n Nuggets (Ingredients: Water, Texturized Protein (soy, wheat gluten, wheat starch), Lipi TM (sunflower oil, natural flavoring), Coconut Oil, Thickener (methylcellulose), Oat Fiber, Coating Ingredients: Maize Flour, Wheat Flour, Modified Starches, Breadcrumb (wheat flour, salt, yeast), Wheat Starch, Salt, Tapioca Starch,, Sunflower Oil, White pepper, Dextrose, Raising Agents (E450, E500), Gelling Agent (methylcellulose). Produced in a facility that also processes milk and egg products.).",
+          "ingredients": "Tofu (Water, non-GMO soybeans, calcium sulfate, glucono delta-lactone. Contains: Soy), Green Beans (Green beans), Red Pepper, Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Tikka Masala Paste (Tomato Paste, Expeller Pressed Canola Oil, Granulated Onion, Glycerin, Cane Sugar, Water, Spices, Salt, Vinegar, Curry Paste (Lemongrass, Spices, Garlic, Shallot, Salt, Kaffir Lime Peel, Turmeric), Caramelized Onions (Onions, Expeller Pressed Canola Oil), Ginger, Garlic Powder, Rice Flour, Tapioca Starch, Citric Acid (For Flavor), Jalapeno, Oleoresin Paprika, Glucono Delta Lactone, Lemon Juice Concentrate, Oleoresin Cardamom.), Water.",
           "category": "entree",
           "featured": false
         },
@@ -5506,23 +5515,21 @@
         {
           "section": "Global Kitchen",
           "station": "Build Your Own",
-          "name": "Sweet & Sour Shrimp",
-          "calories_kcal": 178.0,
-          "protein_g": 4.0,
-          "carbohydrates_g": 24.0,
-          "fat_g": 7.0,
+          "name": "Tandoori Chicken",
+          "calories_kcal": 167.0,
+          "protein_g": 18.0,
+          "carbohydrates_g": 2.0,
+          "fat_g": 10.0,
           "serving_size": {
             "amount": "1",
             "unit": "4 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Shellfish",
-            "Corn"
+            "Dairy",
+            "Halal"
           ],
-          "ingredients": "Breaded Shrimp (shrimp, enriched bleached wheat flour (wheat flour,niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid),water, cottonseed and/or soybean oil, salt, bleached wheat flour,modified corn starch, yellow corn flour, sodium tripolyphosphate(to retain moisture), sodium bicarbonate,spices, sodiumaluminum phosphate, hydrolyzed corn protein,paprika extractcolor, dextrose, soybean oil, xanthan gum, sodium metabisulfite (asa preservative).), Sweet & Sour Sauce (Water, sugar, tomatoes (tomatoes, tomato juice, citric acid, calcium chloride), pineapple, vinegar, modified cornstarch, hydrolyzed soy protein, 2% or less of molasses, soybean oil, tomato paste, pineapple juice from concentrate, salt, dried onions, dried green pepper, spices, corn syrup solids, lemon juice concentrate, beet powder (color), dried garlic.), Soybean Oil (hydrogenated soybean oil with tbhq and citric acid added as preservatives, and dimethylpolysiloxane added as an anti-foaming agent).",
+          "ingredients": "Boneless Skinless Chicken Thigh (fryer chicken thighs boneless, skinless Halal certified slaughetered according to islamic rules (contains up to 3% retained water)), Sliced Red Onion, Tandoori Marinade (Low-Fat Plain Yogurt (Cultured Pasteurized Milk, Nonfat Milk Solids, Active Cultures), Water, Canola Oil, Spices, Lime Juice, Garlic, Ginger, Tapioca, Starch, Salt, Cilantro, Jalapeno Pepper, Annatto, Beet Powder, Fenugreek Leaves), Butter (pasterized cream (milk), salt), Fresh Lime Juice (100-percent mild lime juice).",
           "category": "entree",
           "featured": false
         },
