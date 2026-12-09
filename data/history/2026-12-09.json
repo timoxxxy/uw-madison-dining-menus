@@ -9,8 +9,8 @@
     "start": "2026-12-09",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-09T11:21:39.331920-06:00",
-  "last_successful_update": "2026-12-09T11:21:39.331920-06:00",
+  "generated_at": "2026-12-09T17:38:11.536949-06:00",
+  "last_successful_update": "2026-12-09T17:38:11.536949-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -957,24 +957,27 @@
         {
           "section": "Buckingham Bakery",
           "station": "Build Your Own",
-          "name": "Chocolate Chip Cookie (VN)",
-          "calories_kcal": 242.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 32.0,
-          "fat_g": 13.0,
+          "name": "Chocolate Chip Cookie",
+          "calories_kcal": 188.0,
+          "protein_g": 2.0,
+          "carbohydrates_g": 26.0,
+          "fat_g": 9.0,
           "serving_size": {
             "amount": "1",
             "unit": "each"
           },
           "allergens": null,
           "dietary_icons": [
+            "Dairy",
+            "Egg",
             "Wheat",
             "Soy",
+            "Coconut",
             "Corn",
-            "Vegan",
-            "Vegetarian"
+            "Vegetarian",
+            "Disclaimer"
           ],
-          "ingredients": "All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Vegan Chocolate Chips (Unsweetened chocolate, sugar, cocoa butter.), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Granulated Beet Sugar, Light Brown Sugar (sugar, molasses), Garbanzo Beans (Cooked dried chick peas, water, salt, disodium edta (to preserve color).), Vanilla Extract (water, alcohol, propylene glycol, dextrose, caramel color, vanillin, ethyl vanillin), Iodized Salt (salt, sodium silicoaluminate, dextrose, potassium iodine.), Baking Soda (Sodium bicarbonate.).",
+          "ingredients": "Chocolate Chip Cookie Dough (Sugar, chocolate chips (sugar, chocolate liquor, cocoa butter, soy lecithin, artificial flavor), enriched wheat flour (wheat flour, malted barley flour, niacin,reduced iron, thiamine mononitrate, riboflavin, folic acid), shortening (palm oil), margarine (palm oil, water, salt, mono and diglycerides, soy lecithin, sodium benzoate [preservative], artificial flavor, beta-carotene [color], vitamin a palmitate), wheat flour, water, molasses, contains less than 2% of baking soda, eggs, natural flavors, salt, soy lecithin, white chocolate flavored powder (sugar, creamer [coconut oil, corn syrup solids, sodium caseinate {milk}, sugar, tricalcium phosphate, dipotassium phosphate, propylene glycol esters of fatty acids, mono- and diglycerides, salt, artificial flavor], maltodextrin, natural and artificial flavor, guar gum, xanthan gum) *manufactured on equipment that also processes products containing peanuts/tree nuts.*).",
           "category": "dessert",
           "featured": false
         },
@@ -2553,29 +2556,6 @@
           "featured": false
         },
         {
-          "section": "1849",
-          "station": "Build Your Own",
-          "name": "Homestyle Macaroni & Cheese",
-          "calories_kcal": 826.0,
-          "protein_g": 27.0,
-          "carbohydrates_g": 53.0,
-          "fat_g": 57.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "11.5 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Wheat",
-            "Corn",
-            "Vegetarian"
-          ],
-          "ingredients": "Elbow Macaroni Pasta (semolina (wheat), durum wheat flour, niacin, iron (ferrous sulfate), thiamine mononitrate, riboflavin, folic acid. may contain eggs.), Whole Cooking Milk (Milk, vitamin d3.), Shredded American Cheese (Pasteurized Process American Cheese (Milk, Cream, Water, Sodium Citrate, Salt, Cheese Culture, Sorbic Acid [Preservative], Enzymes, Lactic Acid, Color Added), Potato Starch And Powdered Cellulosed Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor).), Unsalted Butter (pastuerized cream, natural flavorings), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Olive Oil (Extra virgin olive oil), Waxy Maize (modified corn starch), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
-          "category": "other",
-          "featured": false
-        },
-        {
           "section": "Great Greens",
           "station": "Build Your Own",
           "name": "Blueberries",
@@ -3738,7 +3718,7 @@
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-09T00:32:58.335774Z"
+      "source_last_updated": "2026-12-09T23:14:58.245119Z"
     }
   ],
   "favorites_configured": true,

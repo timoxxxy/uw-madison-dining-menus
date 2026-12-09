@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-09 to 2026-12-16
-Updated: 2026-12-09T11:21:39.331920-06:00 (America/Chicago)
+Updated: 2026-12-09T17:38:11.536949-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -48,7 +48,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Capital City Pizza / Build Your Own:** Veggie Pizza 16" (363 kcal; P 17.0g, C 44.0g, F 13.0g)
 - **Buckingham Bakery / Build Your Own:** -Confetti Cake w/ Vanilla Buttercream (193 kcal; P 1.0g, C 23.0g, F 11.0g)
 - **Buckingham Bakery / Build Your Own:** Brownie Mocha Vegan - gcp (134 kcal; P 1.0g, C 19.0g, F 6.0g)
-- **Buckingham Bakery / Build Your Own:** Chocolate Chip Cookie (VN) (242 kcal; P 3.0g, C 32.0g, F 13.0g)
+- **Buckingham Bakery / Build Your Own:** Chocolate Chip Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Cookie Smore's (Veg) 1.5 oz - UM (178 kcal; P 2.0g, C 26.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Muffin Bran - gcp (257 kcal; P 4.0g, C 44.0g, F 15.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
@@ -125,7 +125,6 @@ Source: official UW–Madison Nutrislice menu API.
 - **1849:** Chana Saag w/ Tofu (79 kcal; P 4.0g, C 8.0g, F 3.1g)
 - **1849:** Lemon Pepper Cod Fillet (93 kcal; P 20.0g, C 0.0g, F 0.8g)
 - **1849:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
-- **1849 / Build Your Own:** Homestyle Macaroni & Cheese (826 kcal; P 27.0g, C 53.0g, F 57.0g)
 - **Great Greens / Build Your Own:** Blueberries (65 kcal; P 0.0g, C 15.0g, F 0.0g)
 - **Great Greens / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
 - **Great Greens / Build Your Own:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
