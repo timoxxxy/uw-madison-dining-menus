@@ -9,8 +9,8 @@
     "start": "2026-12-10",
     "end": "2026-12-17"
   },
-  "generated_at": "2026-12-10T11:23:07.408667-06:00",
-  "last_successful_update": "2026-12-10T11:23:07.408667-06:00",
+  "generated_at": "2026-12-10T17:47:01.946722-06:00",
+  "last_successful_update": "2026-12-10T17:47:01.946722-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -559,7 +559,30 @@
             "Top 9 Free"
           ],
           "ingredients": "White Basmati Rice, Water.",
-          "category": "other",
+          "category": "side",
+          "featured": false
+        },
+        {
+          "section": "Fired Up",
+          "station": "Build Your Own",
+          "name": "Sauteed Collard Greens",
+          "calories_kcal": 51.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 3.0,
+          "fat_g": 1.4,
+          "serving_size": {
+            "amount": "1",
+            "unit": "4 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Corn",
+            "Halal",
+            "Vegan",
+            "Top 9 Free"
+          ],
+          "ingredients": "Collard Greens, Apple Cider Vinegar (Made from the juice of apples, diluted with water to a uniform pickling and table strength of 5% (50 grains) acidity.), Canola Oil (Canola Oil), Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder), Kosher Salt (Salt, yellow prussiate of soda.).",
+          "category": "side",
           "featured": false
         },
         {
@@ -1447,26 +1470,25 @@
         {
           "section": "Great Greens",
           "station": "Build Your Own",
-          "name": "Bavarian Pretzel Stick",
-          "calories_kcal": 180.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 33.0,
-          "fat_g": 2.0,
+          "name": "Assorted Dinner Roll",
+          "calories_kcal": 120.0,
+          "protein_g": 4.0,
+          "carbohydrates_g": 21.0,
+          "fat_g": 1.5,
           "serving_size": {
             "amount": "1",
-            "unit": "each"
+            "unit": "each1.5 oz"
           },
           "allergens": null,
           "dietary_icons": [
+            "Dairy",
             "Wheat",
             "Soy",
             "Corn",
-            "Halal",
-            "Vegan",
             "Vegetarian"
           ],
-          "ingredients": "Bavarian Pretzel Stick (enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, yeast, vegetable shortening (palm oil and soybean oil), salt, dough conditioner (enzymes, ascorbic acid [vitamin c], soybean oil), bicarbonates and carbonates of soda).",
-          "category": "side",
+          "ingredients": "Assorted Dinner Rolls (Mini Artisan Ciabatta: Wheat Flour, Water, Rye Flour, Canola Oil, Salt, Yeast, Wheat Gluten, Deactivated Yeast, Guar Gum, Fava Bean Flour, Malted Barley Flour, Dextrose, Sugar, Calcium Phosphate, Sunflower Lecithin, Ascorbic Acid, Enzymes. Mini Basil Cheese Square Roll: Wheat Flour, Water, Whole Wheat Flour, Asiago Cheese (Pasteurized Milk, Cheese Cultures, Salt, Enzymes), Rye Flour, Canola Oil, Sea Salt, Raw Cane Sugar, Yeast, Cheese Flavor, Guar Gum, Spices, Minced Garlic, Fava Bean Flour, Malted Barley Flour, Sugar, Salt, Sunflower Lecithin, Malt Extract, Xanthan Gum, Ascorbic Acid, Enzymes. Mini Sunflower & Pumpkin Seed Square: Wheat Flour, Water, Sunflower Seeds, Pumpkin Seeds, Rye Flour, Salt, Yeast, Wheat Gluten, Guar Gum, Dextrose, Malt Extract, Fava Bean Flour, Malted Barley Flour, Sunflower Lecithin, Xanthan Gum, Enzymes, Ascorbic Acid. Whole Grain Finnen Rolls: Water, Wheat Flour, Grain Blend (Pregelatinized Rye Flour, Rye Malt, Rolled Wheat Flakes, Flaxseed, Wheat Gluten, Soy Grits, Sunflower Seeds, Rye Flakes, Rye Sour, Malted Barley Flour, Spices)., White Whole Wheat Flour, Rye Flour, Rolled Oats, Whole Cracked Wheat, Rye Whole Chopped, Salt, Yeast, Wheat Gluten, Spice, Rye Sourdough Culture (Rye Flour, Water, Salt, Starter Cultures), Guar Gum, Fava Bean Flour, Malted Barley Flour, Dextrose, Sugar, Calcium Diphosphate, Sunflower Lecithin, Ascorbic Acid, Enzymes.).",
+          "category": "grain",
           "featured": false
         },
         {
@@ -1962,29 +1984,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Sweet Baby Ray's BBQ Sauce (High Fructose Corn Syrup, Distilled Vinegar, Tomato Paste, Modified Corn Starch, Contains Less Than 2% of Salt, Pineapple Juice Concentrate, Natural Smoke Flavor, Spice, Caramel Color, Molasses, Sodium Benzoate (Preservative), Garlic,* Mustard Flour, Corn Syrup, Sugar, Tamarind, Natural Flavor, Celery Seed. *Dried).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Fired Up",
-          "station": "Build Your Own",
-          "name": "Buffalo Wing Sauce",
-          "calories_kcal": 0.0,
-          "protein_g": 0.0,
-          "carbohydrates_g": 0.0,
-          "fat_g": 0.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "2 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Corn",
-            "Vegan",
-            "Vegetarian"
-          ],
-          "ingredients": "Frank's Buffalo Wing Sauce (distilled vinegar, aged cayenne red peppers, salt, water, canola oil, paprika, xanthan gum, sodium benzoate, natural butter type flavor and garlic powder.).",
-          "category": "other",
+          "category": "condiment",
           "featured": false
         },
         {
@@ -2007,7 +2007,7 @@
             "Top 9 Free"
           ],
           "ingredients": "Sweet Chili Sauce (Water, sugar, jalapeno peppers, distilled vinegar, modified corn starch, salt, contains 2% or less of dehydrated garlic and red pepper, calcium chloride, acetic acid.).",
-          "category": "other",
+          "category": "condiment",
           "featured": false
         },
         {
@@ -2283,22 +2283,19 @@
         {
           "section": "Que Rico",
           "station": "Build Your Own",
-          "name": "Chicken Tinga",
-          "calories_kcal": 67.0,
-          "protein_g": 7.0,
-          "carbohydrates_g": 2.0,
-          "fat_g": 3.0,
+          "name": "Chorizo Sausage",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
-            "unit": "2 oz"
+            "unit": "each"
           },
           "allergens": null,
-          "dietary_icons": [
-            "Corn",
-            "Top 9 Free"
-          ],
-          "ingredients": "Chicken Tinga (chicken breast with rib meat, dark chicken meat, concentrated crushed tomatoes, water, onions, green anaheim peppers, contains 2% or less of cornstarch, dried chicken stock, garlic, salt, smoked paprika, smoked chipotle chili pepper powder, olive oil, sunflower lecithin, spices, flavoring).",
-          "category": "other",
+          "dietary_icons": [],
+          "ingredients": "Pork Sausage Chorizo Link 5:1 (sp event).",
+          "category": "",
           "featured": false
         },
         {
@@ -2551,6 +2548,73 @@
           "featured": false
         },
         {
+          "section": "1849",
+          "station": null,
+          "name": "Brown Basmati Rice",
+          "calories_kcal": 140.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 29.0,
+          "fat_g": 1.1,
+          "serving_size": {
+            "amount": "1",
+            "unit": "4 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Halal",
+            "Vegan",
+            "Top 9 Free"
+          ],
+          "ingredients": "Basmati Brown Rice, Water.",
+          "category": "other",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": null,
+          "name": "Vegetable Creole",
+          "calories_kcal": null,
+          "protein_g": 2.0,
+          "carbohydrates_g": null,
+          "fat_g": 2.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "serving  6 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Corn",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Fresh Mixed Vegetables (Red Onions, Green Bell Peppers, Red Bell Peppers, Yellow Squash, and Zucchini Squash), Water, Black Eyed Peas (prepared blackeye peas, water, salt, calcium chloride (firming agent), disodium edta added for color retention), Celery, White Onion, Chardonnay, Green Pepper, Red Pepper, Okra (okra), Tomato Paste (tomato paste, less than 2% of: salt, citric acid), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Olive Oil (Extra virgin olive oil), Chopped Fresh Parsley, Granulated Beet Sugar, Kosher Salt (Salt, yellow prussiate of soda.), Garlic Cloves, Paprika (paprika and silicon dioxide (added to make free flowing).), Tabasco Sauce (red peppers, distilled vinegar, salt), White Pepper (White pepper), Thyme, Cayenne Pepper, Fresh Basil (Basil).",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "1849",
+          "station": null,
+          "name": "Shrimp Etouffee",
+          "calories_kcal": 104.0,
+          "protein_g": 6.0,
+          "carbohydrates_g": 6.0,
+          "fat_g": 6.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "4 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Wheat",
+            "Soy",
+            "Shellfish",
+            "Corn"
+          ],
+          "ingredients": "Shrimp (Shrimp, water, sodium phosphates, sodium citrate (to retain moisture), salt.), Diced Tomatoes (Vine-ripened tomatoes, tomato juice, sea salt, calcium chloride, naturally derived citric acid.), Beer O'Douls Non-Alcoholic 12 oz (Water, Barley Malt, Corn, Cane Sugar, Hops), White Onion, Red Pepper, Green Onions, All Purpose Flour (Bleached wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid.), Celery, V8 Vegetable Juice 11.5 oz (vegetable juice (water and concentrated juices of tomatoes, carrots, celery, beets, parsley, lettuce, watercress, spinach), salt, vitamin c (ascorbic acid), beta carotene, natural flavoring, citric acid.), Vegan Butter Spread (oil blend (palm, soybean, canola, and olive oils), water, contains less than 2% of salt, enzyme modified soybean lecithin, natural & artificial flavor, potassium sorbate and calcium disodium edta (to preserve freshness), lactic acid, vitamin a palmitate, beta-carotene color), Olive Oil (Extra virgin olive oil), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Canola Oil (Canola Oil), Garlic Cloves, Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder), Chopped Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Cayenne Pepper, Bay Leaves (Bay leaf.).",
+          "category": "entree",
+          "featured": false
+        },
+        {
           "section": "Gordon Que Rico",
           "station": null,
           "name": "Beef Taco Meat",
@@ -2574,22 +2638,19 @@
         {
           "section": "Gordon Que Rico",
           "station": null,
-          "name": "Chicken Tinga",
-          "calories_kcal": 67.0,
-          "protein_g": 7.0,
-          "carbohydrates_g": 2.0,
-          "fat_g": 3.0,
+          "name": "Chorizo Sausage",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
           "serving_size": {
             "amount": "1",
-            "unit": "2 oz"
+            "unit": "each"
           },
           "allergens": null,
-          "dietary_icons": [
-            "Corn",
-            "Top 9 Free"
-          ],
-          "ingredients": "Chicken Tinga (chicken breast with rib meat, dark chicken meat, concentrated crushed tomatoes, water, onions, green anaheim peppers, contains 2% or less of cornstarch, dried chicken stock, garlic, salt, smoked paprika, smoked chipotle chili pepper powder, olive oil, sunflower lecithin, spices, flavoring).",
-          "category": "other",
+          "dietary_icons": [],
+          "ingredients": "Pork Sausage Chorizo Link 5:1 (sp event).",
+          "category": "",
           "featured": false
         },
         {
@@ -2617,23 +2678,22 @@
         {
           "section": "Gordon Que Rico",
           "station": null,
-          "name": "Pinto Beans",
-          "calories_kcal": 101.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 18.0,
-          "fat_g": 0.0,
+          "name": "Black Beans",
+          "calories_kcal": 52.0,
+          "protein_g": 3.0,
+          "carbohydrates_g": 10.0,
+          "fat_g": 0.2,
           "serving_size": {
-            "amount": "4",
+            "amount": "2",
             "unit": "oz"
           },
           "allergens": null,
           "dietary_icons": [
             "Halal",
             "Vegan",
-            "Vegetarian",
             "Top 9 Free"
           ],
-          "ingredients": "Pinto Beans (Pinto beans, water, salt, calcium chloride, calcium disodium edta (to preserve color).), White Onion, Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Fresh Cilantro, Cumin (Cumin.).",
+          "ingredients": "Black Beans (prepared black beans, water, salt, and calcium chloride.).",
           "category": "side",
           "featured": false
         },
@@ -3122,24 +3182,23 @@
         {
           "section": "Great Greens",
           "station": "Build Your Own",
-          "name": "Curried Pumpkin Soup",
-          "calories_kcal": 321.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 31.0,
-          "fat_g": 21.0,
+          "name": "Indian Lentil Soup",
+          "calories_kcal": 211.0,
+          "protein_g": 10.0,
+          "carbohydrates_g": 32.0,
+          "fat_g": 4.8,
           "serving_size": {
             "amount": "1",
             "unit": "cup12 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Soy",
-            "Coconut",
             "Corn",
             "Vegan",
-            "Vegetarian"
+            "Vegetarian",
+            "Top 9 Free"
           ],
-          "ingredients": "Pumpkin (Pumpkin.), Coconut Milk (coconut milk, water, polysorbate 60, guar gum, sodium carboxyl methyl cellulose, sodium metabisulfite (preservative).), Butternut Squash, White Onion, Carrots, Red Curry Paste (Red Chili Pepper, Garlic, Soybean Oil, Lemongrass, Galangal (Thai Ginger), Salt Shallot, Spices, Kaffir Lime.), Garlic Cloves, Olive Oil (Extra virgin olive oil), Fresh Lime Juice (100-percent mild lime juice), Ginger (Ginger and citric acid), Vegetable Stock (Tomato juice from concentrate, salt, yeast extract, sugar, xanthan gum, carrot extract, natural flavors, onion extract), Fresh Basil (Basil), Miso (water, orgainic soybeans, organic rice, salt, yeast, koji culture. made in a facility that also processes fish, wheat, and soy.), Chinese Five Spice Powder (anise seed, fennel, cinnamon, cloves, black peppercorn), Kosher Salt (Salt, yellow prussiate of soda.).",
+          "ingredients": "Water, White Onion, Lentils Red, Carrots, Tomato Puree (tomato puree (water, tomato paste), citric acid), Celery, Tomato Paste, Canola Oil (Canola Oil), Garlic Cloves, Kosher Salt (Salt, yellow prussiate of soda.), Garam Masala Seasoning (spices (coriander, cumin, cinnamin, cloves), turmeric, canola oil), Cumin (Cumin.), Coriander.",
           "category": "side",
           "featured": false
         },
@@ -3444,6 +3503,52 @@
           "featured": false
         },
         {
+          "section": "Global Kitchen",
+          "station": "Build Your Own",
+          "name": "Cajun Rice w/ Pork & Black Eyed Peas",
+          "calories_kcal": 252.0,
+          "protein_g": 7.0,
+          "carbohydrates_g": 28.0,
+          "fat_g": 12.0,
+          "serving_size": {
+            "amount": "6",
+            "unit": "oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Corn"
+          ],
+          "ingredients": "Long Grain White Rice, Black Eyed Peas (prepared blackeye peas, water, salt, calcium chloride (firming agent), disodium edta added for color retention), Andouille Pork Sausage (pork, water, sodium lactate, salt, spices, dextrose, flavorings, hydrolyzed corn protein, whey protein concentrate (from milk), sodium phosphates, sodium erythorbate, oleoresin of paprika, sodium nitrite.), White Onion, Green Pepper, Red Pepper, Canola Oil (Canola Oil), Garlic Cloves, Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.), Water.",
+          "category": "entree",
+          "featured": false
+        },
+        {
+          "section": "Global Kitchen",
+          "station": "Build Your Own",
+          "name": "Naan Bread",
+          "calories_kcal": 134.0,
+          "protein_g": 4.0,
+          "carbohydrates_g": 22.0,
+          "fat_g": 3.1,
+          "serving_size": {
+            "amount": "1",
+            "unit": "each"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Soy",
+            "Corn",
+            "Disclaimer"
+          ],
+          "ingredients": "Enriched Wheat Flour (Wheat Flour, Niacin, Reduced Iron, Ascorbic Acid Added As A Dough Conditioner, Thiamine Mononitrate, Riboflavin, Enzyme, Folic Acid), Buttermilk (Nonfat Milk, Dry Buttermilk, Bacterial Culture), Water, Soybean Oil, Eggs, Sugar, Baking Powder (Sodium Acid Pyrophosphate, Baking Soda, Cornstarch, Monocalcium Phosphate), Salt, Cultured Wheat Flour, Ghee (Clarified Butter), Wheat Gluten, Yeast, Enzyme., Contains: Wheat, Milk And Eggs. May Contain: Soy And Sesame..",
+          "category": "other",
+          "featured": false
+        },
+        {
           "section": "Buona Cucina",
           "station": "Build Your Own",
           "name": "Beef & Chicken Meatballs",
@@ -3608,28 +3713,6 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Roasted Red Pepper Alfredo Sauce",
-          "calories_kcal": 132.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 6.0,
-          "fat_g": 10.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "3 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Corn",
-            "Vegetarian"
-          ],
-          "ingredients": "Whole Cooking Milk (Milk, vitamin d3.), Roasted Red Peppers (Roasted peppers, water, salt, citric acid), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Fresh Shredded Parmesan Cheese (Pasteurized skim milk, cheese culture, salt, enzymes, powdered cellulose added to prevent caking), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Waxy Maize (modified corn starch), Balsamic Vinegar (Wine vinegar (sulfites), concentrated grape must, caramel color.), Unsalted Butter (Pasterized cream, natural flavorings.), Shredded Asiago Cheese (pasteurized cow's milk, cheese cultures, salt, enzymes, powdered cellulose.), Garlic Cloves, Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), White Pepper (White pepper), Nutmeg (Nutmeg.).",
-          "category": "condiment",
-          "featured": false
-        },
-        {
-          "section": "Buona Cucina",
-          "station": "Build Your Own",
           "name": "Andouille Sausage",
           "calories_kcal": 254.0,
           "protein_g": 9.0,
@@ -3674,28 +3757,71 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Sweet Potato Noodles",
-          "calories_kcal": 153.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 34.0,
-          "fat_g": 0.0,
+          "name": "Italian Meat Sauce",
+          "calories_kcal": 78.0,
+          "protein_g": 4.0,
+          "carbohydrates_g": 6.0,
+          "fat_g": 4.1,
           "serving_size": {
             "amount": "1",
-            "unit": "6 oz"
+            "unit": "3 oz"
           },
           "allergens": null,
           "dietary_icons": [
-            "Halal",
-            "Vegan",
-            "Vegetarian",
-            "Top 9 Free"
+            "Corn"
           ],
-          "ingredients": "Sweet Potato Noodles.",
+          "ingredients": "Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), Ground Beef (Ground beef), Tomato Paste, Water, White Onion, Garlic Cloves, Fresh Basil (Basil), Olive Oil (Extra virgin olive oil), Fresh Parsley, Kosher Salt (Salt, yellow prussiate of soda.), Italian Seasoning (Spices (oregano, thyme, basil, rosemary, and sage)), Black Pepper (Black pepper.), Oregano.",
+          "category": "condiment",
+          "featured": false
+        },
+        {
+          "section": "Buona Cucina",
+          "station": "Build Your Own",
+          "name": "Red Pepper Sauce",
+          "calories_kcal": 211.0,
+          "protein_g": 7.0,
+          "carbohydrates_g": 31.0,
+          "fat_g": 9.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "lbs"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Corn",
+            "Vegan",
+            "Vegetarian"
+          ],
+          "ingredients": "Enchilada Sauce (Tomato puree (water, tomato paste), chili powder, distilled vinegar, modified corn starch, canola oil, salt, dehydrated garlic, sugar, cumin, citric acid), Green Pepper, Red Pepper, White Onion.",
           "category": "other",
+          "featured": false
+        },
+        {
+          "section": "Buona Cucina",
+          "station": "Build Your Own",
+          "name": "Cheese Stuffed Shells w/Sauce",
+          "calories_kcal": 263.0,
+          "protein_g": 12.0,
+          "carbohydrates_g": 29.0,
+          "fat_g": 11.0,
+          "serving_size": {
+            "amount": "1",
+            "unit": "8 oz"
+          },
+          "allergens": null,
+          "dietary_icons": [
+            "Dairy",
+            "Egg",
+            "Wheat",
+            "Corn",
+            "Vegetarian"
+          ],
+          "ingredients": "Cheese Stuffed Pasta Shell, Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturally derived citric acid), Tomatoes (fresh vine-ripened california tomatoes, sea salt, naturall derived citric acid), White Onion, Fresh Basil (Basil), Garlic Cloves, Olive Oil (Extra virgin olive oil), Kosher Salt (Salt, yellow prussiate of soda.), Black Pepper (Black pepper.).",
+          "category": "entree",
           "featured": false
         }
       ],
-      "source_last_updated": "2026-12-09T16:08:01.958107Z"
+      "source_last_updated": "2026-12-10T22:08:16.855853Z"
     },
     {
       "location": "Liz's Market",
@@ -4526,94 +4652,6 @@
           "dietary_icons": [],
           "ingredients": null,
           "category": "",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Poke Chicken (Sauced)",
-          "calories_kcal": 38.0,
-          "protein_g": 5.0,
-          "carbohydrates_g": 3.0,
-          "fat_g": 0.7,
-          "serving_size": {
-            "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Sesame",
-            "Corn"
-          ],
-          "ingredients": "Diced Chicken (boneless skinless chicken breast, water, sea salt.), Poke Sauce (Soy Sauce (Water, Wheat, Soybeans, Salt), Sugar, Sriracha Hot Chili Sauce, (Chili Pepper, Vinegar, Garlic, Sugar, Salt, Water, Natural Flavors, Xanthan Gum), Sesame Oil, Water, Vinegar, Xanthan Gum.).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Poke Tofu",
-          "calories_kcal": 37.0,
-          "protein_g": 2.0,
-          "carbohydrates_g": 3.0,
-          "fat_g": 1.4,
-          "serving_size": {
-            "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Sesame",
-            "Corn"
-          ],
-          "ingredients": "Tofu (Water, non-GMO soybeans, calcium sulfate, glucono delta-lactone. Contains: Soy), Poke Sauce (Soy Sauce (Water, Wheat, Soybeans, Salt), Sugar, Sriracha Hot Chili Sauce, (Chili Pepper, Vinegar, Garlic, Sugar, Salt, Water, Natural Flavors, Xanthan Gum), Sesame Oil, Water, Vinegar, Xanthan Gum.).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Poke Tuna",
-          "calories_kcal": 36.0,
-          "protein_g": 6.0,
-          "carbohydrates_g": 3.0,
-          "fat_g": 0.3,
-          "serving_size": {
-            "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Wheat",
-            "Soy",
-            "Fish",
-            "Sesame",
-            "Corn"
-          ],
-          "ingredients": "Poke Tuna (*Raw) (Yellowfin Tuna), Poke Sauce (Soy Sauce (Water, Wheat, Soybeans, Salt), Sugar, Sriracha Hot Chili Sauce, (Chili Pepper, Vinegar, Garlic, Sugar, Salt, Water, Natural Flavors, Xanthan Gum), Sesame Oil, Water, Vinegar, Xanthan Gum.).",
-          "category": "other",
-          "featured": false
-        },
-        {
-          "section": "Global Kitchen",
-          "station": "Build Your Own",
-          "name": "Sushi Rice",
-          "calories_kcal": 40.0,
-          "protein_g": 1.0,
-          "carbohydrates_g": 9.0,
-          "fat_g": 0.1,
-          "serving_size": {
-            "amount": "1",
-            "unit": "oz"
-          },
-          "allergens": null,
-          "dietary_icons": [],
-          "ingredients": "Water, Sushi Rice (California milled medium grain calrose rice.).",
-          "category": "other",
           "featured": false
         }
       ],
