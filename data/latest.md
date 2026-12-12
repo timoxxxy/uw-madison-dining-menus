@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-12 to 2026-12-19
-Updated: 2026-12-12T02:02:21.018427-06:00 (America/Chicago)
+Updated: 2026-12-12T10:34:03.739868-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -238,7 +238,6 @@ _Nutrislice Lunch schedule marks location closed on this weekday_
 - **Buona Cucina / Build Your Own:** Whole Grain Pasta (VN) (306 kcal; P 5.0g, C 60.0g, F 5.0g)
 - **Buona Cucina / Build Your Own:** Gluten Free Rotini (222 kcal; P 5.0g, C 51.0g, F 1.2g)
 - **Buona Cucina / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
-- **Buona Cucina / Build Your Own:** Cajun Alfredo Sauce (196 kcal; P 3.0g, C 11.0g, F 16.0g)
 - **Buona Cucina / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
 - **Buona Cucina / Build Your Own:** Andouille Sausage (254 kcal; P 9.0g, C 1.0g, F 23.0g)
 - **Buona Cucina / Build Your Own:** Veg Mix Roasted for Buona Cucina (VN) (35 kcal; P 1.0g, C 4.0g, F 1.6g)

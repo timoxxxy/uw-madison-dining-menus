@@ -9,8 +9,8 @@
     "start": "2026-12-12",
     "end": "2026-12-19"
   },
-  "generated_at": "2026-12-12T02:02:21.018427-06:00",
-  "last_successful_update": "2026-12-12T02:02:21.018427-06:00",
+  "generated_at": "2026-12-12T10:34:03.739868-06:00",
+  "last_successful_update": "2026-12-12T10:34:03.739868-06:00",
   "location_count": 5,
   "fetch_failures": [],
   "menus": [
@@ -4987,28 +4987,6 @@
         {
           "section": "Buona Cucina",
           "station": "Build Your Own",
-          "name": "Cajun Alfredo Sauce",
-          "calories_kcal": 196.0,
-          "protein_g": 3.0,
-          "carbohydrates_g": 11.0,
-          "fat_g": 16.0,
-          "serving_size": {
-            "amount": "1",
-            "unit": "4 oz"
-          },
-          "allergens": null,
-          "dietary_icons": [
-            "Dairy",
-            "Corn",
-            "Vegetarian"
-          ],
-          "ingredients": "Whole Cooking Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, milk, contains less than 0.5% of: carrageenan, mono and diglycerides, polysorbate 80.), Green Pepper, Red Pepper, White Onion, Dijon Mustard (water, vinegar, mustard seed, salt, white wine, fruit pectin, citric acid, tartaric acid sugar, spice), Fresh Lemon Juice (100% freshly squeezed Lemon Juice extracted by mechanical process from sound, mature lemons,, with no added sweeteners, acidulants, or preservatives.), Olive Oil (Extra virgin olive oil), Fresh Shredded Parmesan Cheese (Pasteurized skim milk, cheese culture, salt, enzymes, powdered cellulose added to prevent caking), Parmesan Cheese Grated (Parmesan Cheese (Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes), Powdered Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor). Contains: Milk.), Waxy Maize (modified corn starch), Unsalted Butter (Pasterized cream, natural flavorings.), Garlic Cloves, Red Hot Sauce (Aged cayenne red pepper, distilled vinegar, water, salt, garlic powder), Shredded Asiago Cheese (pasteurized cow's milk, cheese cultures, salt, enzymes, powdered cellulose.), Kosher Salt (Salt, yellow prussiate of soda.), Paprika (paprika and silicon dioxide (added to make free flowing).), Garlic Powder (Dehydrated garlic.), Onion Powder (Dehydrated onion.), Black Pepper (Black pepper.), Cayenne Pepper, Thyme, White Pepper (White pepper), Nutmeg (Nutmeg.).",
-          "category": "condiment",
-          "featured": false
-        },
-        {
-          "section": "Buona Cucina",
-          "station": "Build Your Own",
           "name": "Homestyle Marinara Sauce",
           "calories_kcal": 41.0,
           "protein_g": 1.0,
@@ -5047,7 +5025,7 @@
             "Corn"
           ],
           "ingredients": "Andouille Pork Sausage (pork, water, sodium lactate, salt, spices, dextrose, flavorings, hydrolyzed corn protein, whey protein concentrate (from milk), sodium phosphates, sodium erythorbate, oleoresin of paprika, sodium nitrite.).",
-          "category": "side",
+          "category": "other",
           "featured": false
         },
         {
