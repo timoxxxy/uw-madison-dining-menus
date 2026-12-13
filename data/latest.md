@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-13 to 2026-12-20
-Updated: 2026-12-13T00:14:28.106506-06:00 (America/Chicago)
+Updated: 2026-12-13T03:45:02.882234-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
