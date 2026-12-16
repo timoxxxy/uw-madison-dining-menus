@@ -1,275 +1,7 @@
-# UW–Madison Lunch & Dinner Menus: 2026-12-15 to 2026-12-22
-Updated: 2026-12-15T10:11:33.606974-06:00 (America/Chicago)
+# UW–Madison Lunch & Dinner Menus: 2026-12-16 to 2026-12-23
+Updated: 2026-12-16T01:37:27.416705-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
-
-## 2026-12-15
-
-### Carson's Market · Dinner · 16:00–20:00 · available
-- **Global:** Portabella Mediterranean (89 kcal; P 3.0g, C 7.0g, F 6.0g)
-- **Global:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
-- **Global:** Mediterranean Beef (162 kcal; P 17.0g, C 2.0g, F 10.0g)
-- **Global:** Mediterranean Chicken (196 kcal; P 23.0g, C 4.0g, F 11.0g)
-- **Global:** Fried Falafel Crisps (817 kcal; P 24.0g, C 66.0g, F 55.0g)
-- **Global / Build Your Own:** Build Your Own Mediterranean Bar - Carson's
-- **1849 / Build Your Own:** Texas BBQ Sliced Beef Brisket (93 kcal; P 13.0g, C 4.0g, F 2.6g)
-- **1849 / Build Your Own:** Blackened Green Beans (94 kcal; P 3.0g, C 13.0g, F 5.0g)
-- **1849 / Build Your Own:** Homestyle Mac & Cheese (287 kcal; P 9.0g, C 18.0g, F 20.0g)
-- **1849 / Build Your Own:** Stuffed Green Peppers (247 kcal; P 7.0g, C 30.0g, F 12.0g)
-- **1849 / Build Your Own:** Baked Potato (224 kcal; P 6.0g, C 51.0g, F 0.2g)
-- **Fired Up / Build Your Own:** Sesame Chicken (240 kcal; P 7.0g, C 25.0g, F 12.0g)
-- **Fired Up / Build Your Own:** Mixed Vegetable Curry (41 kcal; P 1.0g, C 6.0g, F 1.8g)
-- **Fired Up / Build Your Own:** Ancient Grains & Kale Blend (143 kcal; P 4.0g, C 23.0g, F 4.0g)
-- **Fired Up / Build Your Own:** Peas & Carrots (69 kcal; P 4.0g, C 13.0g, F 0.3g)
-- **Fired Up / Build Your Own:** Broccoli Florets (VN) (35 kcal; P 3.0g, C 7.0g, F 0.4g)
-- **Fired Up / Build Your Own:** White Basmati Rice (148 kcal; P 3.0g, C 32.0g, F 0.3g)
-- **Great Greens / Build Your Own:** Garbanzo Beans (35 kcal; P 2.0g, C 6.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Tempeh (160 kcal; P 18.0g, C 12.0g, F 4.5g)
-- **Great Greens / Build Your Own:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens / Build Your Own:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
-- **Great Greens / Build Your Own:** Cantaloupe Slices (39 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens / Build Your Own:** Watermelon Slices (34 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens / Build Your Own:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Chicken Dumpling Soup (214 kcal; P 15.0g, C 28.0g, F 4.3g)
-- **Great Greens / Build Your Own:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
-- **Great Greens / Build Your Own:** Build Your Own Salad Bar
-- **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
-- **Great Greens / Build Your Own:** Three Bean Chili (232 kcal; P 10.0g, C 30.0g, F 4.1g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** Pizza Vegan GF Spinach & Mushroom (186 kcal; P 3.0g, C 32.0g, F 4.9g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Macaroni & Cheese (Veg) (432 kcal; P 20.0g, C 48.0g, F 19.0g)
-- **Capital City Pizza / Build Your Own:** Meat Lovers w/ Bacon (Pork) Pizza Slice (440 kcal; P 26.0g, C 43.0g, F 19.0g)
-- **Capital City Pizza / Build Your Own:** Pepperoni Pizza Slice (400 kcal; P 19.0g, C 43.0g, F 17.0g)
-- **Buckingham Bakery / Build Your Own:** Cookies & Cream Brownie (172 kcal; P 1.0g, C 26.0g, F 7.0g)
-- **Buckingham Bakery / Build Your Own:** Cake Carrot w/ Cream Cheese Frost - gcp (208 kcal; P 2.0g, C 32.0g, F 8.0g)
-- **Buckingham Bakery / Build Your Own:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
-- **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
-- **Buckingham Bakery / Build Your Own:** Lemon Poppy Seed Muffin (245 kcal; P 3.0g, C 35.0g, F 11.0g)
-- **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-
-### Four Lakes Market · Dinner · 16:00–20:30 · available
-- **Create-A-Bowl:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
-- **Create-A-Bowl:** Mediterranean Beef (162 kcal; P 17.0g, C 2.0g, F 10.0g)
-- **Create-A-Bowl:** Mediterranean Chicken (196 kcal; P 23.0g, C 4.0g, F 11.0g)
-- **Create-A-Bowl:** Fried Falafel Crisps (817 kcal; P 24.0g, C 66.0g, F 55.0g)
-- **Create-A-Bowl / Build Your Own:** Build Your Own Mediterranean Bar - Four Lakes & Liz
-- **Delicious / Build Your Own:** Lemon Pepper Chicken Salad (245 kcal; P 8.0g, C 1.0g, F 23.0g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Buckingham Bakery / Build Your Own:** Cookies & Cream Brownie (172 kcal; P 1.0g, C 26.0g, F 7.0g)
-- **Buckingham Bakery / Build Your Own:** Cake Carrot w/ Cream Cheese Frost - gcp (208 kcal; P 2.0g, C 32.0g, F 8.0g)
-- **Buckingham Bakery / Build Your Own:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
-- **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
-- **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Great Greens / Build Your Own:** Garbanzo Beans (35 kcal; P 2.0g, C 6.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Great Greens / Build Your Own:** Tempeh (160 kcal; P 18.0g, C 12.0g, F 4.5g)
-- **Great Greens / Build Your Own:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens / Build Your Own:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
-- **Great Greens / Build Your Own:** Pineapple Slices (24 kcal; P 0.0g, C 6.0g, F 0.1g)
-- **Great Greens / Build Your Own:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Chicken Dumpling Soup (214 kcal; P 15.0g, C 28.0g, F 4.3g)
-- **Great Greens / Build Your Own:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
-- **Great Greens / Build Your Own:** Build Your Own Salad Bar
-- **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
-- **Great Greens / Build Your Own:** Three Bean Chili (232 kcal; P 10.0g, C 30.0g, F 4.1g)
-- **1849 / Build Your Own:** Steamed Broccoli (60 kcal; P 6.0g, C 10.0g, F 0.0g)
-- **1849 / Build Your Own:** Smoked Chicken Quarters - 2 pc (445 kcal; P 54.0g, C 36.0g, F 8.0g)
-- **1849 / Build Your Own:** Corn (125 kcal; P 4.0g, C 26.0g, F 0.6g)
-- **1849 / Build Your Own:** Blackened Mahi Mahi (115 kcal; P 25.0g, C 4.0g, F 1.1g)
-- **1849 / Build Your Own:** Homemade Mashed Potatoes (130 kcal; P 2.0g, C 18.0g, F 5.0g)
-- **1849 / Build Your Own:** Yakisoba w/Tofu (498 kcal; P 22.0g, C 76.0g, F 11.0g)
-- **1849 / Build Your Own:** White Basmati Rice (148 kcal; P 3.0g, C 32.0g, F 0.3g)
-- **Fired Up / Build Your Own:** Seasoned Curly Fries (189 kcal; P 1.0g, C 21.0g, F 11.0g)
-- **Fired Up / Build Your Own:** Blackened Beyond Burger (447 kcal; P 25.0g, C 41.0g, F 22.0g)
-- **Fired Up / Build Your Own:** Shrimp Po-Boy Sandwich (296 kcal; P 6.0g, C 26.0g, F 18.0g)
-- **Fired Up / Build Your Own:** Fired Up Condiment (1 kcal; P 0.0g, C 0.0g, F 0.0g)
-- **Global Kitchen / Build Your Own:** Bavarian Pretzel Stick (180 kcal; P 6.0g, C 33.0g, F 2.0g)
-- **Global Kitchen / Build Your Own:** Tempeh (107 kcal; P 12.0g, C 8.0g, F 3.0g)
-- **Global Kitchen / Build Your Own:** Italian Chicken (113 kcal; P 17.0g, C 1.0g, F 4.6g)
-- **Global Kitchen / Build Your Own:** Pasta (VN) (270 kcal; P 9.0g, C 53.0g, F 3.3g)
-- **Global Kitchen / Build Your Own:** Whole Grain Pasta (VN) (306 kcal; P 5.0g, C 60.0g, F 5.0g)
-- **Global Kitchen / Build Your Own:** Gluten Free Rotini (VN) (222 kcal; P 5.0g, C 51.0g, F 1.2g)
-- **Global Kitchen / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
-- **Global Kitchen / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
-- **Global Kitchen / Build Your Own:** Roasted Red Pepper Alfredo Sauce (132 kcal; P 3.0g, C 6.0g, F 10.0g)
-- **Global Kitchen / Build Your Own:** Broccoli Florets (VN) (35 kcal; P 3.0g, C 7.0g, F 0.4g)
-- **Que Rico / Build Your Own:** Refried Beans (108 kcal; P 5.0g, C 17.0g, F 1.8g)
-- **Que Rico / Build Your Own:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
-- **Que Rico / Build Your Own:** Cilantro Lime White Rice (42 kcal; P 1.0g, C 9.0g, F 0.0g)
-- **Que Rico / Build Your Own:** Pork Carnita (81 kcal; P 11.0g, C 0.0g, F 4.1g)
-- **Que Rico / Build Your Own:** Taco Filling Chickpea (VN) Top 9 Free (91 kcal; P 1.0g, C 6.0g, F 8.0g)
-- **Que Rico / Build Your Own:** Build Your Own Que Rico
-
-### Gordon Avenue Market · Dinner · 16:00–20:30 · available
-- **1849:** Texas BBQ Sliced Beef Brisket (324 kcal; P 22.0g, C 0.0g, F 26.0g)
-- **1849:** Baked BBQ Chicken (351 kcal; P 24.0g, C 16.0g, F 22.0g)
-- **1849:** Corn & Okra (89 kcal; P 3.0g, C 19.0g, F 0.4g)
-- **1849:** Beef Gravy (60 kcal; P 1.0g, C 4.0g, F 4.1g)
-- **1849:** Mashed Potatoes (85 kcal; P 2.0g, C 18.0g, F 0.5g)
-- **1849:** Cajun Rice (dirty) (110 kcal; P 3.0g, C 24.0g, F 0.3g)
-- **1849:** Pan Seared Swiss Chard (VN) (81 kcal; P 2.0g, C 4.0g, F 7.0g)
-- **1849:** Tempeh w/Red Peppers & Broc Rabe (102 kcal; P 8.0g, C 9.0g, F 4.6g)
-- **Gordon Que Rico:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
-- **Gordon Que Rico:** Black Beans (89 kcal; P 4.0g, C 16.0g, F 0.8g)
-- **Gordon Que Rico:** Spanish Rice (47 kcal; P 1.0g, C 9.0g, F 0.7g)
-- **Gordon Que Rico:** Taco Filling Chickpea (VN) Top 9 Free (91 kcal; P 1.0g, C 6.0g, F 8.0g)
-- **Gordon Que Rico:** Turkey Barbacoa (Heated) (79 kcal; P 11.0g, C 2.0g, F 2.8g)
-- **Gordon Que Rico / Build Your Own:** Build Your Own Que Rico
-- **Gordon Que Rico / Build Your Own:** Salsa Verde (12 kcal; P 1.0g, C 3.0g, F 0.0g)
-- **King's Hawaiian / Build Your Own:** Crinkle Cut French Fries (151 kcal; P 1.0g, C 17.0g, F 8.0g)
-- **King's Hawaiian / Build Your Own:** King's Hawaiian Sand Brat (450 kcal; P 19.0g, C 27.0g, F 30.0g)
-- **King's Hawaiian / Build Your Own:** Pineapple Pico De Gallo (15 kcal; P 0.0g, C 4.0g, F 0.0g)
-- **King's Hawaiian / Build Your Own:** Beyond Brat (VN) (271 kcal; P 14.0g, C 31.0g, F 11.0g)
-- **Buckingham Bakery / Build Your Own:** Cookies & Cream Brownie (172 kcal; P 1.0g, C 26.0g, F 7.0g)
-- **Buckingham Bakery / Build Your Own:** Cake Carrot w/ Cream Cheese Frost - gcp (208 kcal; P 2.0g, C 32.0g, F 8.0g)
-- **Buckingham Bakery / Build Your Own:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
-- **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
-- **Buckingham Bakery / Build Your Own:** Chocolate Ice Cream (Soft Serve) (168 kcal; P 4.0g, C 27.0g, F 6.0g)
-- **Buckingham Bakery / Build Your Own:** Vanilla Ice Cream (Soft Serve) (168 kcal; P 4.0g, C 25.0g, F 6.0g)
-- **Great Greens / Build Your Own:** Garbanzo Beans (35 kcal; P 2.0g, C 6.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Tempeh (160 kcal; P 18.0g, C 12.0g, F 4.5g)
-- **Great Greens / Build Your Own:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
-- **Great Greens / Build Your Own:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
-- **Great Greens / Build Your Own:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens / Build Your Own:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
-- **Great Greens / Build Your Own:** Pineapple Slices (24 kcal; P 0.0g, C 6.0g, F 0.1g)
-- **Great Greens / Build Your Own:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Chicken Dumpling Soup (214 kcal; P 15.0g, C 28.0g, F 4.3g)
-- **Great Greens / Build Your Own:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
-- **Great Greens / Build Your Own:** Build Your Own Salad Bar
-- **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
-- **Great Greens / Build Your Own:** Three Bean Chili (232 kcal; P 10.0g, C 30.0g, F 4.1g)
-- **Delicious / Build Your Own:** Tuna Salad (204 kcal; P 11.0g, C 2.0g, F 17.0g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Capital City Pizza / Build Your Own:** Gluten Free Cheese Pizza Quarter (299 kcal; P 9.0g, C 44.0g, F 8.0g)
-- **Capital City Pizza / Build Your Own:** Cheese Pizza Slice (Veg) (298 kcal; P 15.0g, C 36.0g, F 11.0g)
-- **Capital City Pizza / Build Your Own:** Chicken Bacon (Pork) Ranch Pizza (372 kcal; P 20.0g, C 36.0g, F 17.0g)
-- **Capital City Pizza / Build Your Own:** Pepperoni Pizza Slice (400 kcal; P 19.0g, C 43.0g, F 17.0g)
-- **Global Kitchen / Build Your Own:** Beef Harissa w/Couscous (643 kcal; P 32.0g, C 77.0g, F 23.0g)
-- **Global Kitchen / Build Your Own:** Couscous (144 kcal; P 4.0g, C 23.0g, F 3.9g)
-- **Global Kitchen / Build Your Own:** Garbanzo Bean Stew - Moroccan (105 kcal; P 3.0g, C 22.0g, F 3.9g)
-- **Buona Cucina / Build Your Own:** Beef & Chicken Meatballs (128 kcal; P 9.0g, C 3.0g, F 9.0g)
-- **Buona Cucina / Build Your Own:** Garlic Roll (174 kcal; P 4.0g, C 29.0g, F 7.0g)
-- **Buona Cucina / Build Your Own:** Diced Chicken Breast (61 kcal; P 13.0g, C 0.0g, F 1.0g)
-- **Buona Cucina / Build Your Own:** Jackfruit Meatballs (118 kcal; P 6.0g, C 6.0g, F 8.0g)
-- **Buona Cucina / Build Your Own:** Pasta (VN) (270 kcal; P 9.0g, C 53.0g, F 3.3g)
-- **Buona Cucina / Build Your Own:** Whole Grain Pasta (VN) (306 kcal; P 5.0g, C 60.0g, F 5.0g)
-- **Buona Cucina / Build Your Own:** Gluten Free Rotini (VN) (222 kcal; P 5.0g, C 51.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
-- **Buona Cucina / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Pesto Alfredo Sauce (no pine nuts) (161 kcal; P 4.0g, C 5.0g, F 14.0g)
-- **Buona Cucina / Build Your Own:** Spinach & Mushroom (122 kcal; P 5.0g, C 6.0g, F 9.0g)
-- **Buona Cucina / Build Your Own:** Zucchini Noodles (26 kcal; P 2.0g, C 5.0g, F 0.0g)
-
-### Liz's Market · Dinner · 16:00–20:00 · available
-- **1849:** Vegetable Spring Rolls w/ Sauce (204 kcal; P 2.0g, C 19.0g, F 13.0g)
-- **1849:** Beef Broccoli Stir Fry (104 kcal; P 9.0g, C 9.0g, F 4.3g)
-- **1849:** Kung Pao Brussel Sprouts (102 kcal; P 4.0g, C 12.0g, F 5.0g)
-- **1849:** Dill Carrots (88 kcal; P 1.0g, C 9.0g, F 6.0g)
-- **1849:** Thai Style Red Quinoa & Vegetables (125 kcal; P 4.0g, C 18.0g, F 4.2g)
-- **1849:** Jasmine Rice (VN) (153 kcal; P 3.0g, C 33.0g, F 0.3g)
-- **1849:** Tofu & Broccoli Stir Fry (109 kcal; P 5.0g, C 12.0g, F 4.0g)
-- **Buckingham Bakery:** Cookies & Cream Brownie (172 kcal; P 1.0g, C 26.0g, F 7.0g)
-- **Buckingham Bakery:** Cake Carrot w/ Cream Cheese Frost - gcp (208 kcal; P 2.0g, C 32.0g, F 8.0g)
-- **Buckingham Bakery:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
-- **Buckingham Bakery:** Cookie M&M (188 kcal; P 2.0g, C 26.0g, F 9.0g)
-- **Buckingham Bakery:** Ice Cream (13 kcal; P 0.0g, C 1.0g, F 0.7g)
-- **Buckingham Bakery:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Delicious:** Tuna Salad (204 kcal; P 11.0g, C 2.0g, F 17.0g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich
-- **Great Greens / Build Your Own:** Garbanzo Beans (35 kcal; P 2.0g, C 6.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Great Greens / Build Your Own:** Tempeh (160 kcal; P 18.0g, C 12.0g, F 4.5g)
-- **Great Greens / Build Your Own:** Build Your Own Green Dragon Bowl (20 kcal; P 1.0g, C 3.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
-- **Great Greens / Build Your Own:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
-- **Great Greens / Build Your Own:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens / Build Your Own:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
-- **Great Greens / Build Your Own:** Pineapple Slices (24 kcal; P 0.0g, C 6.0g, F 0.1g)
-- **Great Greens / Build Your Own:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Chicken Dumpling Soup (214 kcal; P 15.0g, C 28.0g, F 4.3g)
-- **Great Greens / Build Your Own:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Waffle with Compote & Whip Cream (702 kcal; P 7.0g, C 101.0g, F 28.0g)
-- **Great Greens / Build Your Own:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
-- **Great Greens / Build Your Own:** Build Your Own Green Dragon Bowl
-- **Great Greens / Build Your Own:** Build Your Own Salad Bar
-- **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
-- **Great Greens / Build Your Own:** Three Bean Chili (232 kcal; P 10.0g, C 30.0g, F 4.1g)
-- **Global Kitchen / Build Your Own:** Cauliflower Roasted (39 kcal; P 2.0g, C 6.0g, F 1.5g)
-- **Global Kitchen / Build Your Own:** Cucumber Avocado Roll - FujiSan (119 kcal; P 2.0g, C 21.0g, F 3.0g)
-- **Global Kitchen / Build Your Own:** Salmon Philly Roll - FujiSan (136 kcal; P 6.0g, C 18.0g, F 4.3g)
-- **Global Kitchen / Build Your Own:** Salmon Spicy Roll - FujiSan (161 kcal; P 6.0g, C 18.0g, F 6.0g)
-- **Global Kitchen / Build Your Own:** Thin Crust Cheese Pizza (152 kcal; P 7.0g, C 20.0g, F 4.7g)
-- **Global Kitchen / Build Your Own:** Thin Crust Tavern Style Margarita Pizza (121 kcal; P 5.0g, C 15.0g, F 4.6g)
-- **Global Kitchen / Build Your Own:** Build Your Own Thali Station
-
-### Rheta's Market · Dinner · 16:00–20:00 · available
-- **1849:** Curry Mango - Pork (252 kcal; P 18.0g, C 4.0g, F 18.0g)
-- **1849:** Gochujang Cabbage Roasted (156 kcal; P 2.0g, C 17.0g, F 9.0g)
-- **1849:** Lemon Grass Tofu (175 kcal; P 6.0g, C 7.0g, F 13.0g)
-- **1849:** Jasmine Rice (VN) (153 kcal; P 3.0g, C 33.0g, F 0.3g)
-- **1849:** Ginger Glazed Salmon (296 kcal; P 24.0g, C 13.0g, F 16.0g)
-- **1849:** Sesame Spinach (68 kcal; P 4.0g, C 6.0g, F 2.0g)
-- **Great Greens:** Garbanzo Beans (35 kcal; P 2.0g, C 6.0g, F 0.7g)
-- **Great Greens:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Great Greens:** Tempeh (160 kcal; P 18.0g, C 12.0g, F 4.5g)
-- **Great Greens:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
-- **Great Greens:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
-- **Great Greens:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens:** Four Bean Salad (46 kcal; P 2.0g, C 6.0g, F 0.9g)
-- **Great Greens:** Cantaloupe Slices (39 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens:** Watermelon Slices (34 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens:** Chicken Dumpling Soup (214 kcal; P 15.0g, C 28.0g, F 4.3g)
-- **Great Greens:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
-- **Great Greens:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
-- **Great Greens / Build Your Own:** Build Your Own Salad Bar
-- **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
-- **Great Greens / Build Your Own:** Three Bean Chili (232 kcal; P 10.0g, C 30.0g, F 4.1g)
-- **Buckingham Bakery / Build Your Own:** Cookies & Cream Brownie (172 kcal; P 1.0g, C 26.0g, F 7.0g)
-- **Buckingham Bakery / Build Your Own:** Cake Carrot w/ Cream Cheese Frost - gcp (208 kcal; P 2.0g, C 32.0g, F 8.0g)
-- **Buckingham Bakery / Build Your Own:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
-- **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
-- **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Buona Cucina / Build Your Own:** Beef & Chicken Meatballs (128 kcal; P 9.0g, C 3.0g, F 9.0g)
-- **Buona Cucina / Build Your Own:** Breadstick (184 kcal; P 4.0g, C 22.0g, F 8.0g)
-- **Buona Cucina / Build Your Own:** Caribbean Vegetable Blend (44 kcal; P 1.0g, C 8.0g, F 0.0g)
-- **Buona Cucina / Build Your Own:** Plant Based Chicken Strips (74 kcal; P 14.0g, C 2.0g, F 1.1g)
-- **Buona Cucina / Build Your Own:** Pasta (VN) (270 kcal; P 9.0g, C 53.0g, F 3.3g)
-- **Buona Cucina / Build Your Own:** Whole Grain Pasta (VN) (306 kcal; P 5.0g, C 60.0g, F 5.0g)
-- **Buona Cucina / Build Your Own:** Gluten Free Rotini (222 kcal; P 5.0g, C 51.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Portabella Mushroom Ravioli Plain (148 kcal; P 6.0g, C 22.0g, F 4.1g)
-- **Buona Cucina / Build Your Own:** Sun Dried Tomato Alfredo Sauce (152 kcal; P 3.0g, C 11.0g, F 9.0g)
-- **Buona Cucina / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Roasted Red Pepper Alfredo Sauce (132 kcal; P 3.0g, C 6.0g, F 10.0g)
-- **Buona Cucina / Build Your Own:** Zucchini Noodles (26 kcal; P 2.0g, C 5.0g, F 0.0g)
-- **Capital City Pizza / Build Your Own:** Vegan GF Roasted Vegetable Pizza (166 kcal; P 2.0g, C 32.0g, F 3.2g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Cheese Pizza (152 kcal; P 7.0g, C 20.0g, F 4.7g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Tavern Style Margarita Pizza (121 kcal; P 5.0g, C 15.0g, F 4.6g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Tavern Style Pepperoni Pizza (117 kcal; P 5.0g, C 13.0g, F 4.9g)
-- **Delicious / Build Your Own:** Lemon Pepper Chicken Salad (245 kcal; P 8.0g, C 1.0g, F 23.0g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
-- **Fired Up / Build Your Own:** Straight Cut Fries (161 kcal; P 1.0g, C 20.0g, F 9.0g)
-- **Fired Up / Build Your Own:** BBQ Beyond Burger (VN) (393 kcal; P 27.0g, C 41.0g, F 16.0g)
-- **Fired Up / Build Your Own:** Spicy Crispy Chicken Sandwich (388 kcal; P 24.0g, C 45.0g, F 12.0g)
-- **Fired Up / Build Your Own:** Fired Up Condiment (1 kcal; P 0.0g, C 0.0g, F 0.0g)
-- **Global Kitchen / Build Your Own:** Brown Stew w/ Chicken (204 kcal; P 14.0g, C 9.0g, F 13.0g)
-- **Global Kitchen / Build Your Own:** Brown Stew w/ Tofu - 25 (196 kcal; P 10.0g, C 12.0g, F 11.0g)
-- **Global Kitchen / Build Your Own:** White Basmati Rice (148 kcal; P 3.0g, C 32.0g, F 0.3g)
-- **Que Rico / Build Your Own:** Falafel (161 kcal; P 5.0g, C 13.0g, F 11.0g)
-- **Que Rico / Build Your Own:** Beef Mediterranean (162 kcal; P 17.0g, C 2.0g, F 10.0g)
-- **Que Rico / Build Your Own:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
-- **Que Rico / Build Your Own:** Mediterranean Chicken (196 kcal; P 23.0g, C 4.0g, F 11.0g)
-- **Que Rico / Build Your Own:** Build Your Own Mediterranean Bar - Rhetas
 
 ## 2026-12-16
 
@@ -441,28 +173,28 @@ Source: official UW–Madison Nutrislice menu API.
 - **Buckingham Bakery:** Ice Cream (13 kcal; P 0.0g, C 1.0g, F 0.7g)
 - **Buckingham Bakery:** Caramel Espresso Mousse (120 kcal; P 0.0g, C 12.0g, F 8.0g)
 - **Buckingham Bakery:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Delicious:** Egg Salad Filling (124 kcal; P 10.0g, C 2.0g, F 9.0g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich
-- **Great Greens / Build Your Own:** Blueberries (65 kcal; P 0.0g, C 15.0g, F 0.0g)
-- **Great Greens / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Great Greens / Build Your Own:** Build Your Own Green Dragon Bowl (20 kcal; P 1.0g, C 3.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
-- **Great Greens / Build Your Own:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
-- **Great Greens / Build Your Own:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens / Build Your Own:** Cantaloupe Slices (39 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens / Build Your Own:** Watermelon Slices (34 kcal; P 1.0g, C 9.0g, F 0.2g)
-- **Great Greens / Build Your Own:** Mango Chunks (18 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Cubed Seitan (54 kcal; P 12.0g, C 3.0g, F 0.0g)
-- **Great Greens / Build Your Own:** Beef Chili (300 kcal; P 18.0g, C 16.0g, F 14.0g)
-- **Great Greens / Build Your Own:** Creamy Tomato Soup (360 kcal; P 3.0g, C 23.0g, F 28.0g)
-- **Great Greens / Build Your Own:** Edamame (67 kcal; P 7.0g, C 5.0g, F 3.0g)
-- **Great Greens / Build Your Own:** Waffle with Compote & Whip Cream (702 kcal; P 7.0g, C 101.0g, F 28.0g)
-- **Great Greens / Build Your Own:** Strawberry Greek Yogurt (160 kcal; P 11.0g, C 18.0g, F 3.0g)
+- **Great Greens:** Blueberries (65 kcal; P 0.0g, C 15.0g, F 0.0g)
+- **Great Greens:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Great Greens:** Build Your Own Green Dragon Bowl (20 kcal; P 1.0g, C 3.0g, F 0.7g)
+- **Great Greens:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
+- **Great Greens:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
+- **Great Greens:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
+- **Great Greens:** Cantaloupe Slices (39 kcal; P 1.0g, C 9.0g, F 0.2g)
+- **Great Greens:** Watermelon Slices (34 kcal; P 1.0g, C 9.0g, F 0.2g)
+- **Great Greens:** Mango Chunks (18 kcal; P 0.0g, C 4.0g, F 0.1g)
+- **Great Greens:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
+- **Great Greens:** Cubed Seitan (54 kcal; P 12.0g, C 3.0g, F 0.0g)
+- **Great Greens:** Beef Chili (300 kcal; P 18.0g, C 16.0g, F 14.0g)
+- **Great Greens:** Creamy Tomato Soup (360 kcal; P 3.0g, C 23.0g, F 28.0g)
+- **Great Greens:** Edamame (67 kcal; P 7.0g, C 5.0g, F 3.0g)
+- **Great Greens:** Waffle with Compote & Whip Cream (702 kcal; P 7.0g, C 101.0g, F 28.0g)
+- **Great Greens:** Strawberry Greek Yogurt (160 kcal; P 11.0g, C 18.0g, F 3.0g)
 - **Great Greens / Build Your Own:** Build Your Own Green Dragon Bowl
 - **Great Greens / Build Your Own:** Build Your Own Salad Bar
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Quinoa - Grain (66 kcal; P 2.0g, C 11.0g, F 1.0g)
+- **Delicious / Build Your Own:** Egg Salad Filling (124 kcal; P 10.0g, C 2.0g, F 9.0g)
+- **Delicious / Build Your Own:** Build Your Own Sandwich
 - **Global Kitchen / Build Your Own:** Chicken Madras (129 kcal; P 14.0g, C 3.0g, F 7.0g)
 - **Global Kitchen / Build Your Own:** Samosas (159 kcal; P 3.0g, C 16.0g, F 9.0g)
 - **Global Kitchen / Build Your Own:** Beef Vindaloo (181 kcal; P 18.0g, C 6.0g, F 10.0g)
@@ -702,41 +434,34 @@ Source: official UW–Madison Nutrislice menu API.
 - **Buona Cucina / Build Your Own:** Sweet Potato Noodles (153 kcal; P 3.0g, C 34.0g, F 0.0g)
 
 ### Liz's Market · Dinner · 16:00–20:00 · available
-- **1849:** Buttermilk Biscuit (263 kcal; P 5.0g, C 35.0g, F 11.0g)
-- **1849:** Plant-Based Chicken & Gravy (VN) (92 kcal; P 10.0g, C 4.0g, F 4.9g)
-- **1849:** Chicken Pot Pie w/Biscuit (420 kcal; P 14.0g, C 43.0g, F 21.0g)
-- **1849:** Cheesy Grits (143 kcal; P 4.0g, C 15.0g, F 8.0g)
-- **1849:** Baby Baker Potatoes (124 kcal; P 4.0g, C 21.0g, F 2.1g)
-- **1849:** Steamed Baby Spinach (28 kcal; P 3.0g, C 4.0g, F 0.5g)
-- **1849:** Country Fried Steak (378 kcal; P 17.0g, C 26.0g, F 23.0g)
 - **Buckingham Bakery:** Bar Cheesecake Chocolate Chip - gcp (156 kcal; P 2.0g, C 17.0g, F 9.0g)
 - **Buckingham Bakery:** Triple Berry Buckle (176 kcal; P 2.0g, C 29.0g, F 6.0g)
 - **Buckingham Bakery:** Double Chocolate Chip Cookie (188 kcal; P 2.0g, C 25.0g, F 10.0g)
 - **Buckingham Bakery:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
 - **Buckingham Bakery:** Ice Cream (13 kcal; P 0.0g, C 1.0g, F 0.7g)
 - **Buckingham Bakery:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Delicious:** Egg Salad Filling (124 kcal; P 10.0g, C 2.0g, F 9.0g)
-- **Delicious / Build Your Own:** Build Your Own Sandwich
-- **Great Greens / Build Your Own:** Black Beans (52 kcal; P 3.0g, C 10.0g, F 0.2g)
-- **Great Greens / Build Your Own:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Great Greens / Build Your Own:** Build Your Own Green Dragon Bowl (20 kcal; P 1.0g, C 3.0g, F 0.7g)
-- **Great Greens / Build Your Own:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
-- **Great Greens / Build Your Own:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
-- **Great Greens / Build Your Own:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
-- **Great Greens / Build Your Own:** Fruit Grapes Whole (40 kcal; P 0.0g, C 10.0g, F 0.3g)
-- **Great Greens / Build Your Own:** Honeydew Melon Slices (14 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Steamed Pearled Barley (17 kcal; P 0.0g, C 4.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Chicken Noodle Soup (203 kcal; P 14.0g, C 26.0g, F 4.4g)
-- **Great Greens / Build Your Own:** Curried Pumpkin Soup (321 kcal; P 3.0g, C 31.0g, F 21.0g)
-- **Great Greens / Build Your Own:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
-- **Great Greens / Build Your Own:** Tofu (90 kcal; P 8.0g, C 3.0g, F 4.0g)
-- **Great Greens / Build Your Own:** Waffle with Compote & Whip Cream (702 kcal; P 7.0g, C 101.0g, F 28.0g)
-- **Great Greens / Build Your Own:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
+- **Great Greens:** Black Beans (52 kcal; P 3.0g, C 10.0g, F 0.2g)
+- **Great Greens:** Blueberries (16 kcal; P 0.0g, C 4.0g, F 0.1g)
+- **Great Greens:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Great Greens:** Build Your Own Green Dragon Bowl (20 kcal; P 1.0g, C 3.0g, F 0.7g)
+- **Great Greens:** Baby Carrots (2 kcal; P 0.0g, C 1.0g, F 0.0g)
+- **Great Greens:** Celery Sticks (64 kcal; P 3.0g, C 13.0g, F 0.8g)
+- **Great Greens:** Diced Chicken (30 kcal; P 6.0g, C 0.0g, F 0.5g)
+- **Great Greens:** Fruit Grapes Whole (40 kcal; P 0.0g, C 10.0g, F 0.3g)
+- **Great Greens:** Honeydew Melon Slices (14 kcal; P 0.0g, C 4.0g, F 0.1g)
+- **Great Greens:** OrderIt Hummus Black Bean (VN) - gcp (27 kcal; P 2.0g, C 5.0g, F 0.1g)
+- **Great Greens:** Steamed Pearled Barley (17 kcal; P 0.0g, C 4.0g, F 0.1g)
+- **Great Greens:** Chicken Noodle Soup (203 kcal; P 14.0g, C 26.0g, F 4.4g)
+- **Great Greens:** Curried Pumpkin Soup (321 kcal; P 3.0g, C 31.0g, F 21.0g)
+- **Great Greens:** Strawberries (9 kcal; P 0.0g, C 2.0g, F 0.1g)
+- **Great Greens:** Tofu (90 kcal; P 8.0g, C 3.0g, F 4.0g)
+- **Great Greens:** Waffle with Compote & Whip Cream (702 kcal; P 7.0g, C 101.0g, F 28.0g)
+- **Great Greens:** Yogurt Greek Peach Odyssey (160 kcal; P 12.0g, C 17.0g, F 3.0g)
 - **Great Greens / Build Your Own:** Build Your Own Green Dragon Bowl
 - **Great Greens / Build Your Own:** Build Your Own Salad Bar
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
+- **Delicious / Build Your Own:** Egg Salad Filling (124 kcal; P 10.0g, C 2.0g, F 9.0g)
+- **Delicious / Build Your Own:** Build Your Own Sandwich
 - **Global Kitchen / Build Your Own:** Caribbean Vegetable Blend (44 kcal; P 1.0g, C 8.0g, F 0.0g)
 - **Global Kitchen / Build Your Own:** Kung Pao Chicken (95 kcal; P 9.0g, C 10.0g, F 2.5g)
 - **Global Kitchen / Build Your Own:** Ginger Glazed Salmon (296 kcal; P 24.0g, C 13.0g, F 16.0g)
@@ -1060,6 +785,26 @@ _Nutrislice returned the requested date but no menu items_
 _Nutrislice returned the requested date but no menu items_
 
 ## 2026-12-22
+
+### Carson's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Four Lakes Market · Dinner · 16:00–20:30 · available
+- Closed for Winter Break. Academic Year Service Resumes 1/16/2027
+
+### Gordon Avenue Market · Dinner · 16:00–20:30 · available
+- Closed for Winter Break. Academic Year Service Resumes 1/16/2027
+
+### Liz's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Rheta's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+## 2026-12-23
 
 ### Carson's Market · Dinner · 16:00–20:00 · no_menu
 
