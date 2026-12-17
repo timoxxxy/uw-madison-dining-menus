@@ -1,5 +1,5 @@
 # UW–Madison Lunch & Dinner Menus: 2026-12-16 to 2026-12-23
-Updated: 2026-12-16T16:54:34.285949-06:00 (America/Chicago)
+Updated: 2026-12-16T20:44:10.035535-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
 
@@ -41,17 +41,19 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Quinoa - Grain (66 kcal; P 2.0g, C 11.0g, F 1.0g)
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
+- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Capital City Pizza / Build Your Own:** Vegan GF Roasted Vegetable Pizza (166 kcal; P 2.0g, C 32.0g, F 3.2g)
+- **Capital City Pizza / Build Your Own:** Pizza Slice Deluxe (Pork) (398 kcal; P 19.0g, C 44.0g, F 17.0g)
+- **Capital City Pizza / Build Your Own:** Pizza Slice Philly Cheesesteak (348 kcal; P 16.0g, C 43.0g, F 13.0g)
+- **Capital City Pizza / Build Your Own:** Veggie Pizza 16" (363 kcal; P 17.0g, C 44.0g, F 13.0g)
 - **Buckingham Bakery / Build Your Own:** Chocolate Ginger Bar (VN) (160 kcal; P 2.0g, C 23.0g, F 7.0g)
 - **Buckingham Bakery / Build Your Own:** Chocolate Chip Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Oatmeal Raisin Cookie (178 kcal; P 2.0g, C 26.0g, F 7.0g)
 - **Buckingham Bakery / Build Your Own:** Caramel Espresso Mousse (120 kcal; P 0.0g, C 12.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Blueberry Muffin (VN) (211 kcal; P 3.0g, C 34.0g, F 8.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** Vegan GF Roasted Vegetable Pizza (166 kcal; P 2.0g, C 32.0g, F 3.2g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Deluxe (Pork) (398 kcal; P 19.0g, C 44.0g, F 17.0g)
-- **Capital City Pizza / Build Your Own:** Pizza Slice Philly Cheesesteak (348 kcal; P 16.0g, C 43.0g, F 13.0g)
-- **Capital City Pizza / Build Your Own:** Veggie Pizza 16" (363 kcal; P 17.0g, C 44.0g, F 13.0g)
+- **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
+- **Buckingham Bakery / Build Your Own:** -Carrot Cake with Cream Cheese Frosting (207 kcal; P 2.0g, C 34.0g, F 8.0g)
 
 ### Four Lakes Market · Dinner · 16:00–20:30 · available
 - **Delicious:** Tuna Salad (204 kcal; P 11.0g, C 2.0g, F 17.0g)
@@ -78,8 +80,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Great Greens / Build Your Own:** Quinoa - Grain (66 kcal; P 2.0g, C 11.0g, F 1.0g)
 - **1849 / Build Your Own:** Beef Stroganoff Creamy (296 kcal; P 23.0g, C 30.0g, F 9.0g)
-- **1849 / Build Your Own:** Dill Carrots (88 kcal; P 1.0g, C 9.0g, F 6.0g)
-- **1849 / Build Your Own:** Cauliflower Roasted (39 kcal; P 2.0g, C 6.0g, F 1.5g)
+- **1849 / Build Your Own:** Caribbean Vegetable Blend (44 kcal; P 1.0g, C 8.0g, F 0.0g)
 - **1849 / Build Your Own:** Wide Egg Noodles (147 kcal; P 5.0g, C 31.0g, F 0.7g)
 - **1849 / Build Your Own:** Potato Wedges w/ Chives (105 kcal; P 2.0g, C 17.0g, F 3.6g)
 - **1849 / Build Your Own:** Spicy Quinoa w/ Sweet Potatoes (133 kcal; P 3.0g, C 21.0g, F 4.0g)
@@ -91,19 +92,20 @@ Source: official UW–Madison Nutrislice menu API.
 - **Global Kitchen / Build Your Own:** Plant-Based Nuggets (146 kcal; P 10.0g, C 10.0g, F 8.0g)
 - **Que Rico / Build Your Own:** Beef Barbacoa (88 kcal; P 11.0g, C 1.0g, F 4.7g)
 - **Que Rico / Build Your Own:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
-- **Que Rico / Build Your Own:** Cilantro Lime White Rice (42 kcal; P 1.0g, C 9.0g, F 0.0g)
+- **Que Rico / Build Your Own:** Cilantro Lime Brown Rice (95 kcal; P 2.0g, C 17.0g, F 1.9g)
 - **Que Rico / Build Your Own:** Vegetable Fajita (347 kcal; P 10.0g, C 49.0g, F 13.0g)
 - **Que Rico / Build Your Own:** Pinto Beans (101 kcal; P 6.0g, C 18.0g, F 0.0g)
 - **Que Rico / Build Your Own:** Build Your Own Que Rico
 
 ### Gordon Avenue Market · Dinner · 16:00–20:30 · available
-- **1849:** Baked BBQ Chicken (351 kcal; P 24.0g, C 16.0g, F 22.0g)
 - **1849:** Thai Veggie Meatballs w/ Green Curry (324 kcal; P 10.0g, C 26.0g, F 20.0g)
 - **1849:** Sauteed Zucchini (82 kcal; P 3.0g, C 4.0g, F 7.0g)
 - **1849:** Green Beans (38 kcal; P 2.0g, C 9.0g, F 0.3g)
 - **1849:** Sugar Snap Peas (VN) (75 kcal; P 3.0g, C 8.0g, F 2.8g)
 - **1849:** Brown Basmati Rice (140 kcal; P 3.0g, C 29.0g, F 1.1g)
 - **1849:** Naan Bread (134 kcal; P 4.0g, C 22.0g, F 3.1g)
+- **1849:** Caramel Apple Empanada (220 kcal; P 3.0g, C 38.0g, F 6.0g)
+- **1849:** Pork Chop (1) (176 kcal; P 13.0g, C 0.0g, F 14.0g)
 - **Gordon Que Rico:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
 - **Gordon Que Rico:** Black Beans (89 kcal; P 4.0g, C 16.0g, F 0.8g)
 - **Gordon Que Rico:** Spanish Rice (47 kcal; P 1.0g, C 9.0g, F 0.7g)
@@ -139,13 +141,12 @@ Source: official UW–Madison Nutrislice menu API.
 - **Delicious / Build Your Own:** Tuna Salad (204 kcal; P 11.0g, C 2.0g, F 17.0g)
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
 - **Buona Cucina / Build Your Own:** Beef & Chicken Meatballs (128 kcal; P 9.0g, C 3.0g, F 9.0g)
-- **Buona Cucina / Build Your Own:** Italian Meat Sauce (78 kcal; P 4.0g, C 6.0g, F 4.1g)
+- **Buona Cucina / Build Your Own:** Sauteed Spinach & Mushroom (131 kcal; P 4.0g, C 6.0g, F 9.0g)
 - **Buona Cucina / Build Your Own:** Diced Chicken Breast (61 kcal; P 13.0g, C 0.0g, F 1.0g)
 - **Buona Cucina / Build Your Own:** Jackfruit Meatballs (118 kcal; P 6.0g, C 6.0g, F 8.0g)
 - **Buona Cucina / Build Your Own:** Pasta (230 kcal; P 7.0g, C 41.0g, F 3.3g)
 - **Buona Cucina / Build Your Own:** Whole Grain Pasta (VN) (305 kcal; P 6.0g, C 62.0g, F 4.6g)
 - **Buona Cucina / Build Your Own:** Gluten Free Rotini (222 kcal; P 5.0g, C 51.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Cheese Jumbo Ravioli Plain (289 kcal; P 12.0g, C 35.0g, F 11.0g)
 - **Buona Cucina / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
 - **Buona Cucina / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
 - **Buona Cucina / Build Your Own:** Italian Roasted Normandy Vegetables (46 kcal; P 1.0g, C 6.0g, F 2.0g)
@@ -223,7 +224,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Buona Cucina / Build Your Own:** Pasta (230 kcal; P 7.0g, C 41.0g, F 3.3g)
 - **Buona Cucina / Build Your Own:** Whole Grain Pasta (VN) (305 kcal; P 6.0g, C 62.0g, F 4.6g)
 - **Buona Cucina / Build Your Own:** Gluten Free Rotini (222 kcal; P 5.0g, C 51.0g, F 1.2g)
-- **Buona Cucina / Build Your Own:** Spinach & Cheese Tortellini (257 kcal; P 10.0g, C 40.0g, F 7.0g)
+- **Buona Cucina / Build Your Own:** Beef Ravioli Plain (367 kcal; P 15.0g, C 60.0g, F 7.0g)
 - **Buona Cucina / Build Your Own:** Italian Pork Sausage (304 kcal; P 14.0g, C 3.0g, F 26.0g)
 - **Buona Cucina / Build Your Own:** Homemade Alfredo Sauce (146 kcal; P 4.0g, C 5.0g, F 12.0g)
 - **Buona Cucina / Build Your Own:** Homestyle Marinara Sauce (41 kcal; P 1.0g, C 7.0g, F 1.2g)
@@ -243,7 +244,7 @@ Source: official UW–Madison Nutrislice menu API.
 - **Global Kitchen / Build Your Own:** Jasmine Rice (VN) (153 kcal; P 3.0g, C 33.0g, F 0.3g)
 - **Global Kitchen / Build Your Own:** VEGAN Thai Chick'n w/ Green Curry (VN) (178 kcal; P 16.0g, C 8.0g, F 9.0g)
 - **Que Rico / Build Your Own:** Pinto Beans (105 kcal; P 6.0g, C 18.0g, F 0.0g)
-- **Que Rico / Build Your Own:** Pork Carnita (81 kcal; P 11.0g, C 0.0g, F 4.1g)
+- **Que Rico / Build Your Own:** Beef Fajita (393 kcal; P 24.0g, C 39.0g, F 15.0g)
 - **Que Rico / Build Your Own:** Beef Taco Meat (151 kcal; P 9.0g, C 3.0g, F 10.0g)
 - **Que Rico / Build Your Own:** Fajita Chicken (91 kcal; P 19.0g, C 0.0g, F 1.5g)
 - **Que Rico / Build Your Own:** Cilantro Lime White Rice (42 kcal; P 1.0g, C 9.0g, F 0.0g)
@@ -292,17 +293,17 @@ Source: official UW–Madison Nutrislice menu API.
 - **Great Greens / Build Your Own:** Build Your Own Salad Bar
 - **Great Greens / Build Your Own:** Build Your Own Yogurt Bar
 - **Delicious / Build Your Own:** Build Your Own Sandwich & Breakfast Sandwich
+- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
+- **Capital City Pizza / Build Your Own:** Vegan GF Cheese Pizza Slice (119 kcal; P 1.0g, C 23.0g, F 2.1g)
+- **Capital City Pizza / Build Your Own:** Thin Crust Cheese Pizza (152 kcal; P 7.0g, C 20.0g, F 4.7g)
+- **Capital City Pizza / Build Your Own:** Thin Crust Tavern Style Pepperoni Pizza (117 kcal; P 5.0g, C 13.0g, F 4.9g)
+- **Capital City Pizza / Build Your Own:** Tavern Style Sausage Pizza (Pork) (116 kcal; P 5.0g, C 13.0g, F 4.8g)
 - **Buckingham Bakery / Build Your Own:** Bar Cheesecake Chocolate Chip - gcp (156 kcal; P 2.0g, C 17.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Triple Berry Buckle (176 kcal; P 2.0g, C 29.0g, F 6.0g)
 - **Buckingham Bakery / Build Your Own:** Cookie Lemon White Choc(Veg) 1.5 oz - UM (198 kcal; P 2.0g, C 25.0g, F 11.0g)
 - **Buckingham Bakery / Build Your Own:** M&M Cookie (188 kcal; P 2.0g, C 26.0g, F 9.0g)
 - **Buckingham Bakery / Build Your Own:** Double Chocolate Chip Muffin (300 kcal; P 4.0g, C 36.0g, F 17.0g)
 - **Buckingham Bakery / Build Your Own:** Popcake Pancake (71 kcal; P 2.0g, C 13.0g, F 1.1g)
-- **Capital City Pizza / Build Your Own:** Dinner Roll (185 kcal; P 6.0g, C 31.0g, F 3.9g)
-- **Capital City Pizza / Build Your Own:** Vegan GF Cheese Pizza Slice (119 kcal; P 1.0g, C 23.0g, F 2.1g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Cheese Pizza (152 kcal; P 7.0g, C 20.0g, F 4.7g)
-- **Capital City Pizza / Build Your Own:** Thin Crust Tavern Style Pepperoni Pizza (117 kcal; P 5.0g, C 13.0g, F 4.9g)
-- **Capital City Pizza / Build Your Own:** Tavern Style Sausage Pizza (Pork) (116 kcal; P 5.0g, C 13.0g, F 4.8g)
 
 ### Four Lakes Market · Dinner · 16:00–20:30 · available
 - **Create-A-Bowl:** Bulgogi Beef (55 kcal; P 6.0g, C 2.0g, F 2.5g)
