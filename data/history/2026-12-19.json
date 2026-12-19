@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "organization": "UW–Madison Housing Dining",
+  "source": "https://wisc-housingdining.nutrislice.com/menu",
+  "api_base": "https://wisc-housingdining.api.nutrislice.com",
+  "timezone": "America/Chicago",
+  "requested_start_date": "2026-12-19",
+  "date_range": {
+    "start": "2026-12-19",
+    "end": "2026-12-26"
+  },
+  "generated_at": "2026-12-19T13:30:13.189790-06:00",
+  "last_successful_update": "2026-12-19T13:30:13.189790-06:00",
+  "location_count": 5,
+  "fetch_failures": [],
+  "menus": [
+    {
+      "location": "Carson's Market",
+      "location_slug": "carsons-market",
+      "location_id": 45370,
+      "date": "2026-12-19",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "closed",
+      "reason": "Nutrislice Dinner schedule marks location closed on this weekday",
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T13:50:49.980646Z"
+    },
+    {
+      "location": "Carson's Market",
+      "location_slug": "carsons-market",
+      "location_id": 45370,
+      "date": "2026-12-19",
+      "meal": "Lunch",
+      "service_time": {
+        "start": "11:00:00",
+        "end": "16:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "closed",
+      "reason": "Nutrislice Lunch schedule marks location closed on this weekday",
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T13:50:49.980551Z"
+    },
+    {
+      "location": "Four Lakes Market",
+      "location_slug": "four-lakes-market",
+      "location_id": 45371,
+      "date": "2026-12-19",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:30:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T14:37:22.461778Z"
+    },
+    {
+      "location": "Four Lakes Market",
+      "location_slug": "four-lakes-market",
+      "location_id": 45371,
+      "date": "2026-12-19",
+      "meal": "Lunch",
+      "service_time": {
+        "start": "11:00:00",
+        "end": "14:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T14:30:02.032570Z"
+    },
+    {
+      "location": "Gordon Avenue Market",
+      "location_slug": "gordon-avenue-market",
+      "location_id": 45372,
+      "date": "2026-12-19",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:30:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T14:37:22.461778Z"
+    },
+    {
+      "location": "Gordon Avenue Market",
+      "location_slug": "gordon-avenue-market",
+      "location_id": 45372,
+      "date": "2026-12-19",
+      "meal": "Lunch",
+      "service_time": {
+        "start": "11:00:00",
+        "end": "14:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T14:30:02.032570Z"
+    },
+    {
+      "location": "Liz's Market",
+      "location_slug": "lizs-market",
+      "location_id": 45373,
+      "date": "2026-12-19",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "19:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T13:50:49.980646Z"
+    },
+    {
+      "location": "Liz's Market",
+      "location_slug": "lizs-market",
+      "location_id": 45373,
+      "date": "2026-12-19",
+      "meal": "Lunch",
+      "service_time": {
+        "start": "11:00:00",
+        "end": "14:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T13:50:49.980551Z"
+    },
+    {
+      "location": "Rheta's Market",
+      "location_slug": "rhetas-market",
+      "location_id": 45375,
+      "date": "2026-12-19",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "closed",
+      "reason": "Nutrislice Dinner schedule marks location closed on this weekday",
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T13:50:49.980646Z"
+    },
+    {
+      "location": "Rheta's Market",
+      "location_slug": "rhetas-market",
+      "location_id": 45375,
+      "date": "2026-12-19",
+      "meal": "Lunch",
+      "service_time": {
+        "start": "11:00:00",
+        "end": "16:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "closed",
+      "reason": "Nutrislice Lunch schedule marks location closed on this weekday",
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Academic Year Service Resumes 1/16/2027",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-18T13:50:49.980551Z"
+    }
+  ],
+  "favorites_configured": true,
+  "favorite_matches": []
+}
