@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "organization": "UW–Madison Housing Dining",
+  "source": "https://wisc-housingdining.nutrislice.com/menu",
+  "api_base": "https://wisc-housingdining.api.nutrislice.com",
+  "timezone": "America/Chicago",
+  "requested_start_date": "2026-12-23",
+  "date_range": {
+    "start": "2026-12-23",
+    "end": "2026-12-30"
+  },
+  "generated_at": "2026-12-23T15:04:32.174607-06:00",
+  "last_successful_update": "2026-12-23T15:04:32.174607-06:00",
+  "location_count": 5,
+  "fetch_failures": [],
+  "menus": [
+    {
+      "location": "Carson's Market",
+      "location_slug": "carsons-market",
+      "location_id": 45370,
+      "date": "2026-12-23",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "no_menu",
+      "reason": "Nutrislice returned the requested date but no menu items",
+      "stations": [],
+      "items": [],
+      "source_last_updated": null
+    },
+    {
+      "location": "Four Lakes Market",
+      "location_slug": "four-lakes-market",
+      "location_id": 45371,
+      "date": "2026-12-23",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:30:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Limited Meal Service Starts on 1/10/27",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-22T14:18:53.104691Z"
+    },
+    {
+      "location": "Gordon Avenue Market",
+      "location_slug": "gordon-avenue-market",
+      "location_id": 45372,
+      "date": "2026-12-23",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:30:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "available",
+      "reason": null,
+      "stations": [],
+      "items": [
+        {
+          "section": null,
+          "station": null,
+          "name": "Closed for Winter Break. Limited Meal Service Starts on 1/10/27",
+          "calories_kcal": null,
+          "protein_g": null,
+          "carbohydrates_g": null,
+          "fat_g": null,
+          "serving_size": {
+            "amount": null,
+            "unit": null
+          },
+          "allergens": null,
+          "dietary_icons": [],
+          "ingredients": null,
+          "category": null,
+          "featured": false
+        }
+      ],
+      "source_last_updated": "2026-12-22T14:18:53.104691Z"
+    },
+    {
+      "location": "Liz's Market",
+      "location_slug": "lizs-market",
+      "location_id": 45373,
+      "date": "2026-12-23",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "no_menu",
+      "reason": "Nutrislice returned the requested date but no menu items",
+      "stations": [],
+      "items": [],
+      "source_last_updated": null
+    },
+    {
+      "location": "Rheta's Market",
+      "location_slug": "rhetas-market",
+      "location_id": 45375,
+      "date": "2026-12-23",
+      "meal": "Dinner",
+      "service_time": {
+        "start": "16:00:00",
+        "end": "20:00:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "no_menu",
+      "reason": "Nutrislice returned the requested date but no menu items",
+      "stations": [],
+      "items": [],
+      "source_last_updated": null
+    }
+  ],
+  "favorites_configured": true,
+  "favorite_matches": []
+}
