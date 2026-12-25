@@ -1,27 +1,7 @@
-# UW–Madison Lunch & Dinner Menus: 2026-12-24 to 2026-12-31
-Updated: 2026-12-24T20:43:59.466273-06:00 (America/Chicago)
+# UW–Madison Lunch & Dinner Menus: 2026-12-25 to 2027-01-01
+Updated: 2026-12-25T15:06:45.423603-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
-
-## 2026-12-24
-
-### Carson's Market · Dinner · 16:00–20:00 · no_menu
-
-_Nutrislice returned the requested date but no menu items_
-
-### Four Lakes Market · Dinner · 16:00–20:30 · available
-- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
-
-### Gordon Avenue Market · Dinner · 16:00–20:30 · available
-- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
-
-### Liz's Market · Dinner · 16:00–20:00 · no_menu
-
-_Nutrislice returned the requested date but no menu items_
-
-### Rheta's Market · Dinner · 16:00–20:00 · no_menu
-
-_Nutrislice returned the requested date but no menu items_
 
 ## 2026-12-25
 
@@ -228,6 +208,50 @@ _Nutrislice returned the requested date but no menu items_
 _Nutrislice returned the requested date but no menu items_
 
 ### Rheta's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+## 2027-01-01
+
+### Carson's Market · Dinner · 16:00–20:00 · closed
+
+_Nutrislice Dinner schedule marks location closed on this weekday_
+
+### Carson's Market · Lunch · 11:00–16:00 · closed
+
+_Nutrislice Lunch schedule marks location closed on this weekday_
+
+### Four Lakes Market · Dinner · 16:00–20:30 · closed
+
+_Nutrislice Dinner schedule marks location closed on this weekday_
+- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
+
+### Four Lakes Market · Lunch · 11:00–12:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Gordon Avenue Market · Dinner · 16:00–20:30 · closed
+
+_Nutrislice Dinner schedule marks location closed on this weekday_
+- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
+
+### Gordon Avenue Market · Lunch · 11:00–14:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Liz's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Liz's Market · Lunch · 11:00–14:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Rheta's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Rheta's Market · Lunch · 11:00–16:00 · no_menu
 
 _Nutrislice returned the requested date but no menu items_
 
