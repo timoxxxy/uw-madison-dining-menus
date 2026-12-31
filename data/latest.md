@@ -1,27 +1,7 @@
-# UW–Madison Lunch & Dinner Menus: 2026-12-30 to 2027-01-06
-Updated: 2026-12-30T20:58:07.123087-06:00 (America/Chicago)
+# UW–Madison Lunch & Dinner Menus: 2026-12-31 to 2027-01-07
+Updated: 2026-12-31T15:42:51.399641-06:00 (America/Chicago)
 
 Source: official UW–Madison Nutrislice menu API.
-
-## 2026-12-30
-
-### Carson's Market · Dinner · 16:00–20:00 · no_menu
-
-_Nutrislice returned the requested date but no menu items_
-
-### Four Lakes Market · Dinner · 16:00–20:30 · available
-- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
-
-### Gordon Avenue Market · Dinner · 16:00–20:30 · available
-- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
-
-### Liz's Market · Dinner · 16:00–20:00 · no_menu
-
-_Nutrislice returned the requested date but no menu items_
-
-### Rheta's Market · Dinner · 16:00–20:00 · no_menu
-
-_Nutrislice returned the requested date but no menu items_
 
 ## 2026-12-31
 
@@ -212,6 +192,26 @@ _Nutrislice returned the requested date but no menu items_
 _Nutrislice returned the requested date but no menu items_
 
 ## 2027-01-06
+
+### Carson's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Four Lakes Market · Dinner · 16:00–20:30 · available
+- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
+
+### Gordon Avenue Market · Dinner · 16:00–20:30 · available
+- Closed for Winter Break. Limited Meal Service Starts on 1/10/27
+
+### Liz's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+### Rheta's Market · Dinner · 16:00–20:00 · no_menu
+
+_Nutrislice returned the requested date but no menu items_
+
+## 2027-01-07
 
 ### Carson's Market · Dinner · 16:00–20:00 · no_menu
 
